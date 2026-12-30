@@ -3,7 +3,7 @@
 // It downloads code to read it. It never runs it.
 import { readFile, writeFile } from 'node:fs/promises';
 import { fingerprint, scriptSources, signals } from '../lib/inspect.mjs';
-import { installHooks, manifest, packument, pool, tarball } from '../lib/registry.mjs';
+import { answers, installHooks, manifest, packument, pool, tarball } from '../lib/registry.mjs';
 import { compareVersions } from '../lib/check.mjs';
 import { mergeReviews } from '../lib/merge.mjs';
 import { readTarball } from '../lib/tar.mjs';
@@ -24,6 +24,9 @@ const changes = await load('changes.json', []);
 const retired = await load('retired.json', []);
 const known = new Map(before.packages.map((p) => [p.name, p]));
 
+const started = Date.now();
+const progress = (done) => console.log(`${done} of ${watched.length} checked after ${Math.round((Date.now() - started) / 1000)} s ${JSON.stringify(answers)}`);
+let done = 0;
 const failed = [];
 const manifests = new Map();
 await pool(watched, 25, async ({ name }) => {
@@ -32,6 +35,7 @@ await pool(watched, 25, async ({ name }) => {
   } catch {
     failed.push(name);
   }
+  if (++done % 2000 === 0) progress(done);
 });
 if (failed.length > watched.length * 0.01) {
   console.error(`The registry did not answer for ${failed.length} packages. Nothing was written.`);
