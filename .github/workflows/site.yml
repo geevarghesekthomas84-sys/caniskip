@@ -9,16 +9,14 @@ permissions:
 concurrency:
   group: pages
 jobs:
-  deploy:
+  build:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     permissions:
       contents: read
-      pages: write
-      id-token: write
-    environment:
-      name: github-pages
-      url: ${{ steps.deploy.outputs.page_url }}
+      pages: read
+    outputs:
+      pages: ${{ steps.pages.outputs.state }}
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
@@ -28,9 +26,44 @@ jobs:
         with:
           node-version: 24
       - run: node scripts/build.mjs
-      - uses: actions/configure-pages@45bfe0192ca1faeb007ade9deae92b16b8254a0d # v6.0.0
-      - uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5.0.1
+      # GitHub Pages is a repository setting. While it is off there is nowhere to deploy to,
+      # so the deploy is skipped with a note. Any other answer than "on" or "off" is an error.
+      - id: pages
+        name: Is GitHub Pages on?
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          code=$(curl -sS -o pages.json -w '%{http_code}' -H "Authorization: Bearer $GH_TOKEN" "$GITHUB_API_URL/repos/$GITHUB_REPOSITORY/pages")
+          if [ "$code" = 404 ]; then
+            echo "state=off" >> "$GITHUB_OUTPUT"
+            note='The website was built but not deployed, because GitHub Pages is off. Turn it on in Settings, Pages, Source: GitHub Actions. Then run this workflow again.'
+            echo "::notice title=Website not deployed::$note"
+            echo "$note" >> "$GITHUB_STEP_SUMMARY"
+          elif [ "$code" != 200 ]; then
+            echo "::error::GitHub answered $code when asked about Pages."
+            exit 1
+          elif [ "$(jq -r .build_type pages.json)" != workflow ]; then
+            echo "::error::GitHub Pages is on, but its source is a branch. Set it in Settings, Pages, Source: GitHub Actions."
+            exit 1
+          else
+            echo "state=on" >> "$GITHUB_OUTPUT"
+          fi
+      - if: steps.pages.outputs.state == 'on'
+        uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5.0.1
         with:
           path: dist
+
+  deploy:
+    needs: build
+    if: needs.build.outputs.pages == 'on'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
       - id: deploy
         uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1
