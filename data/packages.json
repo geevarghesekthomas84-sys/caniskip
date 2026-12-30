@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T07:05:26.591Z",
+ "updated": "2026-12-30T07:19:25.712Z",
  "checked": 20000,
  "packages": [
   {
@@ -306,7 +306,15 @@
    "kind": "download",
    "does": "Downloads the Prisma schema engine.",
    "without": "The first Prisma command downloads it. Allow it for offline or locked-down builds.",
-   "review": "current"
+   "review": "current",
+   "tested": {
+    "result": "fails",
+    "version": "7.10.1",
+    "date": "2026-12-30",
+    "node": "24.24.0",
+    "platform": "linux-x64",
+    "error": "Error: Command failed: node_modules/.bin/prisma version"
+   }
   },
   {
    "name": "es5-ext",
@@ -1450,7 +1458,14 @@
    "kind": "download",
    "does": "Downloads geckodriver only if you set an auto-install variable.",
    "without": "The driver is downloaded when you first start it.",
-   "review": "current"
+   "review": "current",
+   "tested": {
+    "result": "works",
+    "version": "8.0.0",
+    "date": "2026-12-30",
+    "node": "24.24.0",
+    "platform": "linux-x64"
+   }
   },
   {
    "name": "secp256k1",
@@ -4023,9 +4038,9 @@
    "review": "current",
    "tested": {
     "result": "works",
-    "version": "1.16.50",
+    "version": "1.16.51",
     "date": "2026-12-30",
-    "node": "22.24.0",
+    "node": "24.24.0",
     "platform": "linux-x64"
    }
   },
