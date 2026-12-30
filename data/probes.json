@@ -110,10 +110,9 @@
  },
  "@prisma/engines": {
   "version": "7.10.1",
-  "result": "fails",
-  "error": "Error: Command failed: node_modules/.bin/prisma version",
+  "result": "works",
   "date": "2026-12-30",
-  "node": "24.24.0",
+  "node": "22.24.0",
   "platform": "linux-x64"
  },
  "@railway/cli": {

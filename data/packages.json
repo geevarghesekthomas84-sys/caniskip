@@ -308,12 +308,11 @@
    "without": "The first Prisma command downloads it. Allow it for offline or locked-down builds.",
    "review": "current",
    "tested": {
-    "result": "fails",
+    "result": "works",
     "version": "7.10.1",
     "date": "2026-12-30",
-    "node": "24.24.0",
-    "platform": "linux-x64",
-    "error": "Error: Command failed: node_modules/.bin/prisma version"
+    "node": "22.24.0",
+    "platform": "linux-x64"
    }
   },
   {
