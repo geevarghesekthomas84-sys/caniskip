@@ -29,9 +29,15 @@ const progress = (done) => console.log(`${done} of ${watched.length} checked aft
 let done = 0;
 const failed = [];
 const manifests = new Map();
-await pool(watched, 25, async ({ name }) => {
+await pool(watched, 15, async ({ name }) => {
   try {
-    manifests.set(name, await manifest(name));
+    const doc = await packument(name);
+    const version = doc?.['dist-tags']?.latest;
+    const short = doc?.versions?.[version];
+    if (!short) manifests.set(name, null);
+    // The short form only says that there is a script. The full manifest says which one.
+    else if (!short.hasInstallScript) manifests.set(name, { version });
+    else manifests.set(name, known.get(name)?.version === version ? { version, unchanged: true } : await manifest(name, version));
   } catch {
     failed.push(name);
   }
@@ -55,7 +61,7 @@ await pool(watched, 10, async ({ name, downloads, rank }) => {
     return;
   }
   const m = manifests.get(name);
-  const hooks = m ? installHooks(m) : {};
+  const hooks = m?.unchanged ? old.hooks : m ? installHooks(m) : {};
   if (!Object.keys(hooks).length) {
     if (old) {
       note({ type: 'removed', name, from: old.version, version: m?.version ?? 'unpublished' });
@@ -81,7 +87,7 @@ await pool(watched, 10, async ({ name, downloads, rank }) => {
     version: m.version,
     rank,
     downloads,
-    ...(m.deprecated ? { deprecated: true } : {}),
+    ...((m.unchanged ? old.deprecated : m.deprecated) ? { deprecated: true } : {}),
     hooks: facts.hooks,
     files: facts.files,
     signals: facts.signals,
