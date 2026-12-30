@@ -1,0 +1,5178 @@
+{
+ "updated": "2026-12-30T06:37:52.783Z",
+ "checked": 20000,
+ "packages": [
+  {
+   "name": "esbuild",
+   "version": "0.28.2",
+   "rank": 51,
+   "downloads": 1085389356,
+   "hooks": {
+    "postinstall": "node install.js"
+   },
+   "files": [
+    "install.js"
+   ],
+   "signals": [
+    "network",
+    "spawns",
+    "writes",
+    "environment"
+   ],
+   "fingerprint": "31df06fc5264daed",
+   "verdict": "skip",
+   "kind": "speed-up",
+   "does": "Swaps the small JavaScript launcher for the real binary, so the command starts a little faster.",
+   "without": "Works through the launcher, using the binary from the optional dependency.",
+   "review": "current",
+   "tested": {
+    "result": "works",
+    "version": "0.28.2",
+    "date": "2026-12-30",
+    "node": "22.24.0",
+    "platform": "linux-x64"
+   }
+  },
+  {
+   "name": "pnpm",
+   "version": "12.31.0",
+   "rank": 185,
+   "downloads": 643437838,
+   "hooks": {
+    "preinstall": "node install.js",
+    "postinstall": "node install.js"
+   },
+   "files": [
+    "install.js",
+    "native-binary.mjs"
+   ],
+   "signals": [
+    "spawns",
+    "writes",
+    "environment"
+   ],
+   "fingerprint": "352c3aa75704701d",
+   "verdict": "skip",
+   "kind": "speed-up",
+   "does": "Links the pnpm binary into place ahead of time.",
+   "without": "Works. The binary comes from the optional dependency.",
+   "review": "current",
+   "tested": {
+    "result": "works",
+    "version": "12.31.0",
+    "date": "2026-12-30",
+    "node": "22.24.0",
+    "platform": "linux-x64"
+   }
+  },
+  {
+   "name": "core-js",
+   "version": "3.52.0",
+   "rank": 717,
+   "downloads": 279406512,
+   "hooks": {
+    "postinstall": "node -e \"try{require('./postinstall')}catch(e){}\""
+   },
+   "files": [
+    "postinstall.js"
+   ],
+   "signals": [
+    "writes",
+    "environment"
+   ],
+   "fingerprint": "f5ad975ec61a19bd",
+   "verdict": "skip",
+   "kind": "message",
+   "does": "Prints a thank-you or funding message.",
+   "without": "Nothing changes.",
+   "review": "current",
+   "tested": {
+    "result": "works",
+    "version": "3.52.0",
+    "date": "2026-12-30",
+    "node": "22.24.0",
+    "platform": "linux-x64"
+   }
+  },
+  {
+   "name": "@swc/core",
+   "version": "1.16.32",
+   "rank": 1389,
+   "downloads": 162689741,
+   "hooks": {
+    "postinstall": "node postinstall.js"
+   },
+   "files": [
+    "postinstall.js",
+    "binding.js"
+   ],
+   "signals": [
+    "spawns",
+    "writes",
+    "environment"
+   ],
+   "fingerprint": "07d9ff3ec7684d9f",
+   "verdict": "skip",
+   "kind": "native check",
+   "does": "Checks that the compiled file for your platform is there, and falls back to WebAssembly if it is not.",
+   "without": "Works from the optional dependency.",
+   "review": "current",
+   "tested": {
+    "result": "works",
+    "version": "1.16.32",
+    "date": "2026-12-30",
+    "node": "22.24.0",
+    "platform": "linux-x64"
+   }
+  },
+  {
+   "name": "fsevents",
+   "version": "2.3.3",
+   "rank": 1584,
+   "downloads": 135412132,
+   "hooks": {
+    "install": "node-gyp rebuild"
+   },
+   "files": [],
+   "signals": [
+    "native build"
+   ],
+   "fingerprint": "6d600ac03f2558aa",
+   "verdict": "skip",
+   "kind": "native build",
+   "does": "Compiles the macOS file watcher. A compiled copy is already in the package.",
+   "without": "Works from that copy on macOS. It is not used on other systems.",
+   "review": "current"
+  },
+  {
+   "name": "@parcel/watcher",
+   "version": "2.6.0",
+   "rank": 1667,
+   "downloads": 124100442,
+   "hooks": {
+    "install": "node scripts/build-from-source.js"
+   },
+   "files": [
+    "scripts/build-from-source.js"
+   ],
+   "signals": [
+    "spawns",
+    "environment"
+   ],
+   "fingerprint": "6ec0ef5e9642ef95",
+   "verdict": "skip",
+   "kind": "native check",
+   "does": "Does nothing unless you asked npm to build from source.",
+   "without": "Works from the optional dependency.",
+   "review": "current",
+   "tested": {
+    "result": "works",
+    "version": "2.6.0",
+    "date": "2026-12-30",
+    "node": "22.24.0",
+    "platform": "linux-x64"
+   }
+  },
+  {
+   "name": "msgpackr-extract",
+   "version": "3.0.7",
+   "rank": 1750,
+   "downloads": 113713554,
+   "hooks": {
+    "install": "node-gyp-build-optional-packages"
+   },
+   "files": [],
+   "signals": [
+    "native build"
+   ],
+   "fingerprint": "61267b3b12f04930",
+   "verdict": "skip",
+   "kind": "native check",
+   "does": "Checks that the compiled file for your platform arrived as an optional dependency.",
+   "without": "Works from the optional dependency. Allow it only if you install with optional dependencies turned off.",
+   "review": "current",
+   "tested": {
+    "result": "works",
+    "version": "3.0.7",
+    "date": "2026-12-30",
+    "node": "22.24.0",
+    "platform": "linux-x64"
+   }
+  },
+  {
+   "name": "workerd",
+   "version": "1.20261227.1",
+   "rank": 2129,
+   "downloads": 82886638,
+   "hooks": {
+    "postinstall": "node install.js"
+   },
+   "files": [
+    "install.js"
+   ],
+   "signals": [
+    "network",
+    "spawns",
+    "writes",
+    "environment"
+   ],
+   "fingerprint": "ac6aaff0684bc3c8",
+   "verdict": "skip",
+   "kind": "speed-up",
+   "does": "Swaps the small JavaScript launcher for the real binary, so the command starts a little faster.",
+   "without": "Works through the launcher, using the binary from the optional dependency.",
+   "review": "current",
+   "tested": {
+    "result": "works",
+    "version": "1.20261227.1",
+    "date": "2026-12-30",
+    "node": "22.24.0",
+    "platform": "linux-x64"
+   }
+  },
+  {
+   "name": "@firebase/util",
+   "version": "1.15.4",
+   "rank": 2255,
+   "downloads": 75839907,
+   "hooks": {
+    "postinstall": "node ./postinstall.js"
+   },
+   "files": [
+    "postinstall.js"
+   ],
+   "signals": [
+    "network",
+    "writes",
+    "environment"
+   ],
+   "fingerprint": "153840d03e3b5ed0",
+   "verdict": "skip",
+   "kind": "setup",
+   "does": "Writes your Firebase web config into the package, if FIREBASE_WEBAPP_CONFIG is set.",
+   "without": "Works. Allow it only if you use that variable, as Firebase App Hosting does.",
+   "review": "current",
+   "tested": {
+    "result": "works",
+    "version": "1.15.4",
+    "date": "2026-12-30",
+    "node": "22.24.0",
+    "platform": "linux-x64"
+   }
+  },
+  {
+   "name": "core-js-pure",
+   "version": "3.52.0",
+   "rank": 2402,
+   "downloads": 71057117,
+   "hooks": {
+    "postinstall": "node -e \"try{require('./postinstall')}catch(e){}\""
+   },
+   "files": [
+    "postinstall.js"
+   ],
+   "signals": [
+    "writes",
+    "environment"
+   ],
+   "fingerprint": "f5ad975ec61a19bd",
+   "verdict": "skip",
+   "kind": "message",
+   "does": "Prints a thank-you or funding message.",
+   "without": "Nothing changes.",
+   "review": "current",
+   "tested": {
+    "result": "works",
+    "version": "3.52.0",
+    "date": "2026-12-30",
+    "node": "22.24.0",
+    "platform": "linux-x64"
+   }
+  },
+  {
+   "name": "@prisma/engines",
+   "version": "7.10.1",
+   "rank": 2538,
+   "downloads": 65666302,
+   "hooks": {
+    "postinstall": "node scripts/postinstall.js"
+   },
+   "files": [
+    "scripts/postinstall.js"
+   ],
+   "signals": [],
+   "fingerprint": "b9047b3f49c69cef",
+   "verdict": "depends",
+   "kind": "download",
+   "does": "Downloads the Prisma schema engine.",
+   "without": "The first Prisma command downloads it. Allow it for offline or locked-down builds.",
+   "review": "current"
+  },
+  {
+   "name": "es5-ext",
+   "version": "0.10.64",
+   "rank": 2852,
+   "downloads": 54433515,
+   "hooks": {
+    "postinstall": " node -e \"try{require('./_postinstall')}catch(e){}\" || exit 0"
+   },
+   "files": [
+    "_postinstall.js"
+   ],
+   "signals": [],
+   "fingerprint": "780389e99c213c38",
+   "verdict": "skip",
+   "kind": "message",
+   "does": "Prints an anti-war message, only in Russian time zones.",
+   "without": "Nothing changes.",
+   "review": "current",
+   "tested": {
+    "result": "works",
+    "version": "0.10.64",
+    "date": "2026-12-30",
+    "node": "22.24.0",
+    "platform": "linux-x64"
+   }
+  },
+  {
+   "name": "@anthropic-ai/claude-code",
+   "version": "2.1.358",
+   "rank": 2883,
+   "downloads": 53364532,
+   "hooks": {
+    "postinstall": "node -e \"require('./install.cjs')\""
+   },
+   "files": [
+    "install.cjs"
+   ],
+   "signals": [
+    "spawns",
+    "writes",
+    "environment"
+   ],
+   "fingerprint": "e2fd3c35058cda91",
+   "verdict": "allow",
+   "kind": "download",
+   "does": "Moves the real binary into place of a placeholder.",
+   "without": "The command stops and tells you the install script did not run.",
+   "review": "current",
+   "tested": {
+    "result": "fails",
+    "version": "2.1.358",
+    "date": "2026-12-30",
+    "node": "22.24.0",
+    "platform": "linux-x64",
+    "error": "Error: Command failed: node_modules/.bin/claude --version"
+   }
+  },
+  {
+   "name": "@scarf/scarf",
+   "version": "1.4.0",
+   "rank": 2983,
+   "downloads": 50354876,
+   "hooks": {
+    "postinstall": "node ./report.js"
+   },
+   "files": [
+    "report.js"
+   ],
+   "signals": [
+    "network",
+    "spawns",
+    "writes",
+    "environment"
+   ],
+   "fingerprint": "6023dde1996cec6b",
+   "verdict": "skip",
+   "kind": "telemetry",
+   "does": "Sends install statistics to scarf.sh.",
+   "without": "Nothing changes, and the report is not sent.",
+   "review": "current",
+   "tested": {
+    "result": "works",
+    "version": "1.4.0",
+    "date": "2026-12-30",
+    "node": "22.24.0",
+    "platform": "linux-x64"
+   }
+  },
+  {
+   "name": "puppeteer",
+   "version": "26.3.0",
+   "rank": 3097,
+   "downloads": 47795759,
+   "hooks": {
+    "postinstall": "node install.mjs"
+   },
+   "files": [
+    "install.mjs"
+   ],
+   "signals": [
+    "environment"
+   ],
+   "fingerprint": "a9f2552352ac95da",
+   "verdict": "depends",
+   "kind": "download",
+   "does": "Downloads Chrome.",
+   "without": "You get no browser. Skip it if you use your own Chrome or run \"npx puppeteer browsers install\".",
+   "review": "current",
+   "tested": {
+    "result": "fails",
+    "version": "26.3.0",
+    "date": "2026-12-30",
+    "node": "22.24.0",
+    "platform": "linux-x64",
+    "error": "Error: Could not find Chrome (ver. 160.0.8195.19). This can occur if either"
+   }
+  },
+  {
+   "name": "ssh2",
+   "version": "2.0.0",
+   "rank": 3164,
+   "downloads": 45864200,
+   "hooks": {
+    "install": "node install.js"
+   },
+   "files": [
+    "install.js"
+   ],
+   "signals": [
+    "spawns",
+    "environment"
+   ],
+   "fingerprint": "b5fa19ebb91e69d8",
+   "verdict": "skip",
+   "kind": "speed-up",
+   "does": "Compiles an optional crypto add-on.",
+   "without": "Works with Node's own crypto. Some transfers may be slower.",
+   "review": "current",
+   "tested": {
+    "result": "works",
+    "version": "2.0.0",
+    "date": "2026-12-30",
+    "node": "22.24.0",
+    "platform": "linux-x64"
+   }
+  },
+  {
+   "name": "cpu-features",
+   "version": "0.0.10",
+   "rank": 3274,
+   "downloads": 43183668,
+   "hooks": {
+    "install": "node buildcheck.js > buildcheck.gypi && node-gyp rebuild"
+   },
+   "files": [
+    "buildcheck.js"
+   ],
+   "signals": [
+    "native build"
+   ],
+   "fingerprint": "fa69c668990d9fa0",
+   "verdict": "depends",
+   "kind": "native build",
+   "does": "Compiles a CPU detection add-on.",
+   "without": "Does not load by itself. If it is only here because of ssh2, skip it: ssh2 works without it.",
+   "review": "current",
+   "tested": {
+    "result": "fails",
+    "version": "0.0.10",
+    "date": "2026-12-30",
+    "node": "22.24.0",
+    "platform": "linux-x64",
+    "error": "Error: Cannot find module '../build/Release/cpufeatures.node'"
+   }
+  },
+  {
+   "name": "nx",
+   "version": "24.2.1",
+   "rank": 3341,
+   "downloads": 41527792,
+   "hooks": {
+    "postinstall": "node -e \"try{require('./dist/bin/post-install')}catch(e){}\""
+   },
+   "files": [
+    "dist/bin/post-install.js",
+    "dist/src/utils/workspace-root.js",
+    "dist/src/utils/fileutils.js",
+    "dist/src/utils/json.js",
+    "dist/src/utils/owned-private-dir.js",
+    "dist/src/native/assert-supported-platform.js",
+    "dist/src/utils/output.js",
+    "dist/src/native/index.js",
+    "dist/src/utils/versions.js",
+    "dist/src/native/native-file-cache-location.js",
+    "dist/src/native/native-bindings.js",
+    "dist/src/utils/workspace-context.js",
+    "dist/src/nx-cloud/update-manager.js",
+    "dist/src/nx-cloud/utilities/nx-cloud-http-client.js",
+    "dist/src/utils/http-client.js",
+    "dist/src/nx-cloud/utilities/environment.js",
+    "dist/src/utils/logger.js",
+    "dist/src/nx-cloud/debug-logger.js",
+    "dist/src/utils/cache-directory.js",
+    "dist/src/config/nx-json.js",
+    "dist/src/utils/nx-tmp-dir.js",
+    "dist/src/utils/shared-data-roots.js",
+    "dist/src/utils/workspace-id.js",
+    "dist/src/utils/is-ci.js",
+    "dist/src/nx-cloud/utilities/get-cloud-options.js",
+    "dist/src/tasks-runner/run-command.js",
+    "dist/src/utils/is-errno-exception.js",
+    "dist/src/utils/perf-logging-mode.js",
+    "dist/src/tasks-runner/native-task-orchestrator.js",
+    "dist/src/utils/prompt-helpers.js",
+    "dist/src/daemon/client.js",
+    "dist/src/utils/spinner.js",
+    "dist/src/hasher/create-task-hasher.js",
+    "dist/src/hasher/task-hasher.js",
+    "dist/src/hasher/hash-task.js",
+    "dist/src/native/transform-objects.js",
+    "dist/src/project-graph/plugins/tasks-execution-hooks.js",
+    "dist/src/project-graph/project-graph.js",
+    "dist/src/utils/handle-errors.js",
+    "dist/src/utils/nx-cloud-utils.js",
+    "dist/src/ultracache/overrides.js",
+    "dist/src/ultracache/report.js",
+    "dist/src/ultracache/store.js",
+    "dist/src/ai/configure-ai-agents-disclaimer.js",
+    "dist/src/utils/sync-generators.js",
+    "dist/src/tasks-runner/create-task-graph.js",
+    "dist/src/tasks-runner/is-tui-enabled.js",
+    "dist/src/tasks-runner/life-cycle.js",
+    "dist/src/tasks-runner/life-cycles/dynamic-run-many-terminal-output-life-cycle.js",
+    "dist/src/tasks-runner/life-cycles/dynamic-run-one-terminal-output-life-cycle.js",
+    "dist/src/tasks-runner/life-cycles/static-run-many-terminal-output-life-cycle.js",
+    "dist/src/tasks-runner/life-cycles/static-run-one-terminal-output-life-cycle.js",
+    "dist/src/tasks-runner/life-cycles/summary-terminal-output-life-cycle.js",
+    "dist/src/tasks-runner/life-cycles/store-run-information-life-cycle.js",
+    "dist/src/tasks-runner/life-cycles/task-history-life-cycle.js",
+    "dist/src/tasks-runner/life-cycles/task-profiling-life-cycle.js",
+    "dist/src/tasks-runner/life-cycles/performance-life-cycle.js",
+    "dist/src/tasks-runner/life-cycles/performance-report.js",
+    "dist/src/tasks-runner/life-cycles/task-results-life-cycle.js",
+    "dist/src/tasks-runner/life-cycles/rust-terminal-output-life-cycle.js",
+    "dist/src/tasks-runner/life-cycles/rust-dynamic-output-life-cycle.js",
+    "dist/src/tasks-runner/life-cycles/rust-tui-summary-life-cycle.js",
+    "dist/src/tasks-runner/life-cycles/native-output.js",
+    "dist/src/tasks-runner/life-cycles/task-telemetry-life-cycle.js",
+    "dist/src/tasks-runner/life-cycles/task-timings-life-cycle.js",
+    "dist/src/tasks-runner/life-cycles/tui-summary-life-cycle.js",
+    "dist/src/tasks-runner/readiness/ready-when.js",
+    "dist/src/tasks-runner/task-graph-utils.js",
+    "dist/src/tasks-runner/utils.js",
+    "dist/src/tasks-runner/run-outcome.js",
+    "dist/src/utils/handle-import.js",
+    "dist/src/utils/installation-directory.js",
+    "dist/src/nx-cloud/nx-cloud-tasks-runner-shell.js",
+    "dist/src/utils/package-json.js",
+    "dist/src/generators/utils/json.js",
+    "dist/src/utils/catalog/index.js",
+    "dist/src/utils/catalog/manager-factory.js",
+    "dist/src/utils/has-nx-js-plugin.js",
+    "dist/src/utils/path.js",
+    "dist/src/utils/package-manager.js",
+    "dist/src/config/configuration.js",
+    "dist/src/project-graph/file-utils.js",
+    "dist/src/utils/redact-url-credentials.js",
+    "dist/src/utils/shell-quoting.js",
+    "dist/src/utils/host-value.js",
+    "dist/src/utils/yarn-syml/index.js",
+    "dist/src/utils/registry-config/index.js",
+    "dist/src/project-graph/utils/project-configuration/target-merging.js",
+    "dist/src/project-graph/utils/project-configuration/source-maps.js",
+    "dist/src/project-graph/utils/project-configuration/utils.js",
+    "dist/src/project-graph/utils/project-configuration-utils.js",
+    "dist/src/project-graph/utils/project-configuration/project-nodes-manager.js",
+    "dist/src/project-graph/utils/project-configuration/target-normalization.js",
+    "dist/src/utils/plugin-progress-text.js",
+    "dist/src/utils/progress-topics.js",
+    "dist/src/project-graph/error-types.js",
+    "dist/src/project-graph/plugins/create-nodes-handoff.js",
+    "dist/src/project-graph/utils/project-configuration/target-defaults.js",
+    "dist/src/utils/delayed-spinner.js"
+   ],
+   "signals": [
+    "network",
+    "spawns",
+    "writes",
+    "environment"
+   ],
+   "fingerprint": "ac702e4dd32ff5f6",
+   "verdict": "skip",
+   "kind": "speed-up",
+   "does": "Warms up the Nx cache and cloud client for the workspace.",
+   "without": "Works. The first command does that work itself.",
+   "review": "current",
+   "tested": {
+    "result": "works",
+    "version": "24.2.1",
+    "date": "2026-12-30",
+    "node": "22.24.0",
+    "platform": "linux-x64"
+   }
+  },
+  {
+   "name": "yarn",
+   "version": "1.22.22",
+   "rank": 3426,
+   "downloads": 39600154,
+   "hooks": {
+    "preinstall": ":; (node ./preinstall.js > /dev/null 2>&1 || true)"
+   },
+   "files": [
+    "preinstall.js"
+   ],
+   "signals": [
+    "spawns",
+    "writes",
+    "environment"
+   ],
+   "fingerprint": "70ec239e1a0b5df8",
+   "verdict": "skip",
+   "kind": "setup",
+   "does": "Cleans up an older global Yarn before a global install.",
+   "without": "Works.",
+   "review": "current",
+   "tested": {
+    "result": "works",
+    "version": "1.22.22",
+    "date": "2026-12-30",
+    "node": "22.24.0",
+    "platform": "linux-x64"
+   }
+  },
+  {
+   "name": "aws-sdk",
+   "version": "2.1693.0",
+   "rank": 3502,
+   "downloads": 38210020,
+   "deprecated": true,
+   "hooks": {
+    "postinstall": "node scripts/warn-maintenance-mode.js"
+   },
+   "files": [
+    "scripts/warn-maintenance-mode.js"
+   ],
+   "signals": [],
+   "fingerprint": "e33be6fecfa21f3a",
+   "verdict": "skip",
+   "kind": "message",
+   "does": "Prints a deprecation or setup notice.",
+   "without": "Nothing changes.",
+   "review": "current",
+   "tested": {
+    "result": "works",
+    "version": "2.1693.0",
+    "date": "2026-12-30",
+    "node": "22.24.0",
+    "platform": "linux-x64"
+   }
+  },
+  {
+   "name": "@pnpm/exe",
+   "version": "12.31.0",
+   "rank": 3638,
+   "downloads": 35980873,
+   "hooks": {
+    "preinstall": "node install.js",
+    "postinstall": "node install.js"
+   },
+   "files": [
+    "install.js",
+    "native-binary.mjs"
+   ],
+   "signals": [
+    "spawns",
+    "writes",
+    "environment"
+   ],
+   "fingerprint": "352c3aa75704701d",
+   "verdict": "skip",
+   "kind": "speed-up",
+   "does": "Links the pnpm binary into place ahead of time.",
+   "without": "Works. The binary comes from the optional dependency.",
+   "review": "current",
+   "tested": {
+    "result": "works",
+    "version": "12.31.0",
+    "date": "2026-12-30",
+    "node": "22.24.0",
+    "platform": "linux-x64"
+   }
+  },
+  {
+   "name": "vue-demi",
+   "version": "0.14.10",
+   "rank": 3792,
+   "downloads": 33439924,
+   "hooks": {
+    "postinstall": "node -e \"try{require('./scripts/postinstall.js')}catch(e){}\""
+   },
+   "files": [
+    "scripts/postinstall.js",
+    "scripts/utils.js"
+   ],
+   "signals": [
+    "writes"
+   ],
+   "fingerprint": "a426f1ba25b9e91b",
+   "verdict": "depends",
+   "kind": "setup",
+   "does": "Points the package at Vue 2 or Vue 3, whichever you have.",
+   "without": "Works with Vue 3. On Vue 2, allow it.",
+   "review": "current",
+   "tested": {
+    "result": "works",
+    "version": "0.14.10",
+    "date": "2026-12-30",
+    "node": "22.24.0",
+    "platform": "linux-x64"
+   }
+  },
+  {
+   "name": "canvas",
+   "version": "3.2.5",
+   "rank": 3813,
+   "downloads": 33173597,
+   "hooks": {
+    "install": "prebuild-install -r napi || node-gyp rebuild"
+   },
+   "files": [],
+   "signals": [
+    "native build"
+   ],
+   "fingerprint": "db4904e152d3472c",
+   "verdict": "allow",
+   "kind": "native build",
+   "does": "Downloads a prebuilt file, or compiles one.",
+   "without": "Does not load: the compiled file is missing.",
+   "review": "current",
+   "tested": {
+    "result": "fails",
+    "version": "3.2.5",
+    "date": "2026-12-30",
+    "node": "22.24.0",
+    "platform": "linux-x64",
+    "error": "Error: Cannot find module '../build/Release/canvas.node'"
+   }
+  },
+  {
+   "name": "cypress",
+   "version": "16.7.0",
+   "rank": 4021,
+   "downloads": 30314690,
+   "hooks": {
+    "postinstall": "node dist/index.js --exec install"
+   },
+   "files": [
+    "dist/index.js",
+    "dist/xvfb-BBPCxnT5.js",
+    "dist/cli-D4c3RBgC.js",
+    "dist/spawn-CNsAMa8I.js",
+    "dist/tap-DPuSZG6h.js",
+    "dist/cypress-BON5beuX.js"
+   ],
+   "signals": [
+    "network",
+    "spawns",
+    "writes",
+    "environment"
+   ],
+   "fingerprint": "1f23965bbe9f685b",
+   "verdict": "allow",
+   "kind": "download",
+   "does": "Downloads the binary.",
+   "without": "No Cypress app. \"npx cypress install\" also fetches it.",
+   "review": "current",
+   "tested": {
+    "result": "fails",
+    "version": "16.7.0",
+    "date": "2026-12-30",
+    "node": "22.24.0",
+    "platform": "linux-x64",
+    "error": "Error: Command failed: node_modules/.bin/cypress verify"
+   }
+  },
+  {
+   "name": "union",
+   "version": "0.6.0",
+   "rank": 4103,
+   "downloads": 29182005,
+   "hooks": {
+    "preinstall": "npx npm-force-resolutions"
+   },
+   "files": [],
+   "signals": [],
+   "fingerprint": "eb9ea90811123d2e",
+   "verdict": "unsettled",
+   "kind": "setup",
+   "does": "Runs an old tool that edits your lockfile.",
+   "without": "Not tested yet. It fetches a separate package with npx, so read it before you allow it.",
+   "review": "current"
+  },
+  {
+   "name": "bufferutil",
+   "version": "4.3.0",
+   "rank": 4133,
+   "downloads": 28706796,
+   "hooks": {
+    "install": "node-gyp-build"
+   },
+   "files": [],
+   "signals": [
+    "native build"
+   ],
+   "fingerprint": "cac6fd22c1521f99",
+   "verdict": "skip",
+   "kind": "native check",
+   "does": "Checks that the compiled file already inside the package loads. Compiles from source only if it does not.",
+   "without": "Works from the compiled file in the package. On a platform with no prebuilt file, allow it.",
+   "review": "current",
+   "tested": {
+    "result": "works",
+    "version": "4.3.0",
+    "date": "2026-12-30",
+    "node": "22.24.0",
+    "platform": "linux-x64"
+   }
+  },
+  {
+   "name": "utf-8-validate",
+   "version": "6.2.0",
+   "rank": 4247,
+   "downloads": 26780831,
+   "hooks": {
+    "install": "node-gyp-build"
+   },
+   "files": [],
+   "signals": [
+    "native build"
+   ],
+   "fingerprint": "cac6fd22c1521f99",
+   "verdict": "skip",
+   "kind": "native check",
+   "does": "Checks that the compiled file already inside the package loads. Compiles from source only if it does not.",
+   "without": "Works from the compiled file in the package. On a platform with no prebuilt file, allow it.",
+   "review": "current",
+   "tested": {
+    "result": "works",
+    "version": "6.2.0",
+    "date": "2026-12-30",
+    "node": "22.24.0",
+    "platform": "linux-x64"
+   }
+  },
+  {
+   "name": "lmdb",
+   "version": "3.5.12",
+   "rank": 4330,
+   "downloads": 25726890,
+   "hooks": {
+    "install": "node-gyp-build-optional-packages"
+   },
+   "files": [],
+   "signals": [
+    "native build"
+   ],
+   "fingerprint": "61267b3b12f04930",
+   "verdict": "skip",
+   "kind": "native check",
+   "does": "Checks that the compiled file for your platform arrived as an optional dependency.",
+   "without": "Works from the optional dependency. Allow it only if you install with optional dependencies turned off.",
+   "review": "current",
+   "tested": {
+    "result": "works",
+    "version": "3.5.12",
+    "date": "2026-12-30",
+    "node": "22.24.0",
+    "platform": "linux-x64"
+   }
+  },
+  {
+   "name": "bcrypt",
+   "version": "6.0.0",
+   "rank": 4514,
+   "downloads": 23530073,
+   "hooks": {
+    "install": "node-gyp-build"
+   },
+   "files": [],
+   "signals": [
+    "native build"
+   ],
+   "fingerprint": "cac6fd22c1521f99",
+   "verdict": "skip",
+   "kind": "native check",
+   "does": "Checks that the compiled file already inside the package loads. Compiles from source only if it does not.",
+   "without": "Works from the compiled file in the package. On a platform with no prebuilt file, allow it.",
+   "review": "current",
+   "tested": {
+    "result": "works",
+    "version": "6.0.0",
+    "date": "2026-12-30",
+    "node": "22.24.0",
+    "platform": "linux-x64"
+   }
+  },
+  {
+   "name": "onnxruntime-node",
+   "version": "1.31.1",
+   "rank": 4578,
+   "downloads": 22667583,
+   "hooks": {
+    "postinstall": "node ./script/install"
+   },
+   "files": [
+    "script/install.js",
+    "script/install-utils.js",
+    "script/install-metadata.js",
+    "script/install-metadata-versions.js"
+   ],
+   "signals": [
+    "network",
+    "spawns",
+    "writes",
+    "environment"
+   ],
+   "fingerprint": "4428a5a292a6c92a",
+   "verdict": "depends",
+   "kind": "download",
+   "does": "Downloads GPU libraries on Linux when installed globally or when you ask for them.",
+   "without": "CPU use works. Allow it if you need CUDA on Linux.",
+   "review": "current",
+   "tested": {
+    "result": "works",
+    "version": "1.31.1",
+    "date": "2026-12-30",
+    "node": "22.24.0",
+    "platform": "linux-x64"
+   }
+  },
+  {
+   "name": "node-pty",
+   "version": "1.1.0",
+   "rank": 4854,
+   "downloads": 19863917,
+   "hooks": {
+    "install": "node scripts/prebuild.js || node-gyp rebuild",
+    "postinstall": "node scripts/post-install.js"
+   },
+   "files": [
+    "scripts/prebuild.js",
+    "scripts/post-install.js"
+   ],
+   "signals": [
+    "native build",
+    "writes",
+    "environment"
+   ],
+   "fingerprint": "1a45feb27aa3d5bf",
+   "verdict": "depends",
+   "kind": "native build",
+   "does": "Uses prebuilt files on macOS and Windows. Compiles on Linux.",
+   "without": "Works on macOS and Windows. On Linux it does not load.",
+   "review": "current",
+   "tested": {
+    "result": "fails",
+    "version": "1.1.0",
+    "date": "2026-12-30",
+    "node": "22.24.0",
+    "platform": "linux-x64",
+    "error": "Error: Failed to load native module: pty.node, checked: build/Release, build/Debug, prebuilds/linux-x64: Error: Cannot find module './prebuilds/linux-x64//pty.node'"
+   }
+  },
+  {
+   "name": "tree-sitter-bash",
+   "version": "0.25.1",
+   "rank": 4857,
+   "downloads": 19838820,
+   "hooks": {
+    "install": "node-gyp-build"
+   },
+   "files": [],
+   "signals": [
+    "native build"
+   ],
+   "fingerprint": "cac6fd22c1521f99",
+   "verdict": "skip",
+   "kind": "native check",
+   "does": "Checks that the compiled file already inside the package loads. Compiles from source only if it does not.",
+   "without": "Works from the compiled file in the package. On a platform with no prebuilt file, allow it.",
+   "review": "current",
+   "tested": {
+    "result": "works",
+    "version": "0.25.1",
+    "date": "2026-12-30",
+    "node": "22.24.0",
+    "platform": "linux-x64"
+   }
+  },
+  {
+   "name": "@apollo/protobufjs",
+   "version": "1.2.8",
+   "rank": 5187,
+   "downloads": 17393708,
+   "hooks": {
+    "postinstall": "node scripts/postinstall"
+   },
+   "files": [
+    "scripts/postinstall.js"
+   ],
+   "signals": [],
+   "fingerprint": "dce77ce27338a739",
+   "verdict": "skip",
+   "kind": "setup",
+   "does": "Copies the protobufjs command-line folder and checks version ranges.",
+   "without": "The library works.",
+   "review": "current",
+   "tested": {
+    "result": "works",
+    "version": "1.2.8",
+    "date": "2026-12-30",
+    "node": "22.24.0",
+    "platform": "linux-x64"
+   }
+  },
+  {
+   "name": "lefthook",
+   "version": "2.3.3",
+   "rank": 5487,
+   "downloads": 15578844,
+   "hooks": {
+    "postinstall": "node postinstall.js"
+   },
+   "files": [
+    "postinstall.js",
+    "get-exe.js"
+   ],
+   "signals": [
+    "spawns",
+    "environment"
+   ],
+   "fingerprint": "3e33ce0054a7b4e2",
+   "verdict": "depends",
+   "kind": "git hooks",
+   "does": "Installs the Git hooks for your repository.",
+   "without": "The command works, but your hooks are not set up. Run \"npx lefthook install\" once, or allow it.",
+   "review": "current",
+   "tested": {
+    "result": "works",
+    "version": "2.3.3",
+    "date": "2026-12-30",
+    "node": "22.24.0",
+    "platform": "linux-x64"
+   }
+  },
+  {
+   "name": "koffi",
+   "version": "3.6.0",
+   "rank": 5566,
+   "downloads": 15068533,
+   "hooks": {
+    "install": "node ./cnoke.cjs -P . -D src/koffi --prebuild --release"
+   },
+   "files": [
+    "cnoke.cjs",
+    "src/koffi/index.js",
+    "src/koffi/src/static.js"
+   ],
+   "signals": [
+    "spawns",
+    "writes",
+    "environment"
+   ],
+   "fingerprint": "7cf5728bc70f8f82",
+   "verdict": "skip",
+   "kind": "native check",
+   "does": "Looks for the prebuilt library and compiles it only if missing.",
+   "without": "Works from the optional dependency.",
+   "review": "current",
+   "tested": {
+    "result": "works",
+    "version": "3.6.0",
+    "date": "2026-12-30",
+    "node": "22.24.0",
+    "platform": "linux-x64"
+   }
+  },
+  {
+   "name": "dtrace-provider",
+   "version": "0.8.8",
+   "rank": 5717,
+   "downloads": 14333148,
+   "hooks": {
+    "install": "node-gyp rebuild || node suppress-error.js"
+   },
+   "files": [
+    "suppress-error.js"
+   ],
+   "signals": [
+    "native build",
+    "environment"
+   ],
+   "fingerprint": "3a95e66e6ba71f6d",
+   "verdict": "skip",
+   "kind": "native build",
+   "does": "Tries to compile DTrace support.",
+   "without": "Falls back to a stub that does nothing.",
+   "review": "current"
+  },
+  {
+   "name": "unix-dgram",
+   "version": "2.0.7",
+   "rank": 5751,
+   "downloads": 14159180,
+   "hooks": {
+    "install": "node-gyp rebuild"
+   },
+   "files": [],
+   "signals": [
+    "native build"
+   ],
+   "fingerprint": "6d600ac03f2558aa",
+   "verdict": "allow",
+   "kind": "native build",
+   "does": "Compiles the add-on on your machine.",
+   "without": "Does not load: the compiled file is missing.",
+   "review": "current",
+   "tested": {
+    "result": "fails",
+    "version": "2.0.7",
+    "date": "2026-12-30",
+    "node": "22.24.0",
+    "platform": "linux-x64",
+    "error": "Error: Could not locate the bindings file. Tried:"
+   }
+  },
+  {
+   "name": "re2",
+   "version": "1.28.0",
+   "rank": 5865,
+   "downloads": 13648772,
+   "hooks": {
+    "install": "install-from-cache --artifact build/Release/re2.node --host-var RE2_DOWNLOAD_MIRROR --skip-path-var RE2_DOWNLOAD_SKIP_PATH --skip-ver-var RE2_DOWNLOAD_SKIP_VER --force-build-var RE2_DOWNLOAD_FORCE_BUILD || node-gyp -j max rebuild"
+   },
+   "files": [],
+   "signals": [
+    "native build"
+   ],
+   "fingerprint": "14cba422d1cd0867",
+   "verdict": "allow",
+   "kind": "native build",
+   "does": "Downloads a prebuilt file, or compiles one.",
+   "without": "Does not load: the compiled file is missing.",
+   "review": "current",
+   "tested": {
+    "result": "fails",
+    "version": "1.28.0",
+    "date": "2026-12-30",
+    "node": "22.24.0",
+    "platform": "linux-x64",
+    "error": "Error: Cannot find module './build/Release/re2.node'"
+   }
+  },
+  {
+   "name": "tree-sitter",
+   "version": "0.25.1",
+   "rank": 5968,
+   "downloads": 13161586,
+   "hooks": {
+    "install": "node-gyp-build"
+   },
+   "files": [],
+   "signals": [
+    "native build"
+   ],
+   "fingerprint": "cac6fd22c1521f99",
+   "verdict": "skip",
+   "kind": "native check",
+   "does": "Checks that the compiled file already inside the package loads. Compiles from source only if it does not.",
+   "without": "Works from the compiled file in the package. On a platform with no prebuilt file, allow it.",
+   "review": "current",
+   "tested": {
+    "result": "works",
+    "version": "0.25.1",
+    "date": "2026-12-30",
+    "node": "22.24.0",
+    "platform": "linux-x64"
+   }
+  },
+  {
+   "name": "bun",
+   "version": "1.5.0",
+   "rank": 6140,
+   "downloads": 12433250,
+   "hooks": {
+    "postinstall": "node install.js"
+   },
+   "files": [
+    "install.js"
+   ],
+   "signals": [
+    "network",
+    "spawns",
+    "writes",
+    "environment"
+   ],
+   "fingerprint": "39f6d966fc17f266",
+   "verdict": "allow",
+   "kind": "download",
+   "does": "Moves the real binary into place of a placeholder.",
+   "without": "The command stops and tells you the install script did not run.",
+   "review": "current",
+   "tested": {
+    "result": "fails",
+    "version": "1.5.0",
+    "date": "2026-12-30",
+    "node": "22.24.0",
+    "platform": "linux-x64",
+    "error": "Error: Command failed: node_modules/.bin/bun --version"
+   }
+  },
+  {
+   "name": "keytar",
+   "version": "7.9.0",
+   "rank": 6205,
+   "downloads": 12140761,
+   "hooks": {
+    "install": "prebuild-install || npm run build"
+   },
+   "files": [],
+   "signals": [
+    "native build"
+   ],
+   "fingerprint": "0dc4f0cbb1f07a89",
+   "verdict": "allow",
+   "kind": "native build",
+   "does": "Downloads a prebuilt file, or compiles one.",
+   "without": "Does not load: the compiled file is missing.",
+   "review": "current",
+   "tested": {
+    "result": "fails",
+    "version": "7.9.0",
+    "date": "2026-12-30",
+    "node": "22.24.0",
+    "platform": "linux-x64",
+    "error": "Error: Cannot find module '../build/Release/keytar.node'"
+   }
+  },
+  {
+   "name": "openclaw",
+   "version": "2026.12.24",
+   "rank": 6206,
+   "downloads": 12140050,
+   "hooks": {
+    "preinstall": "node scripts/preinstall-package-manager-warning.mjs",
+    "postinstall": "node scripts/postinstall-bundled-plugins.mjs"
+   },
+   "files": [
+    "scripts/preinstall-package-manager-warning.mjs",
+    "node-version.mjs",
+    "cli-root-options.mjs",
+    "runtime-process-scripts.generated.mjs",
+    "scripts/lib/package-lifecycle-marker.mjs",
+    "scripts/postinstall-bundled-plugins.mjs",
+    "scripts/lib/fs-safe-prebuild.mjs",
+    "runtime-process-bootstrap.generated.mjs",
+    "scripts/windows-cmd-helpers.mjs",
+    "scripts/lib/fs-safe-npm-cli-preload.generated.mjs",
+    "scripts/lib/fs-safe-npm-cli-protocol.mjs"
+   ],
+   "signals": [
+    "spawns",
+    "writes",
+    "environment"
+   ],
+   "fingerprint": "1fb67fcfc84629a0",
+   "verdict": "unsettled",
+   "kind": "setup",
+   "does": "Checks your package manager and sets up bundled plugins.",
+   "without": "Not tested yet.",
+   "review": "current"
+  },
+  {
+   "name": "electron-winstaller",
+   "version": "5.4.4",
+   "rank": 6460,
+   "downloads": 11047268,
+   "hooks": {
+    "install": "node ./script/select-7z-arch.js"
+   },
+   "files": [
+    "script/select-7z-arch.js"
+   ],
+   "signals": [
+    "writes"
+   ],
+   "fingerprint": "2e24d09694f3dc69",
+   "verdict": "allow",
+   "kind": "setup",
+   "does": "Copies the right 7-Zip for your CPU into place.",
+   "without": "Packaging fails because vendor/7z.exe is missing.",
+   "review": "current",
+   "tested": {
+    "result": "fails",
+    "version": "5.4.4",
+    "date": "2026-12-30",
+    "node": "22.24.0",
+    "platform": "linux-x64",
+    "error": "AssertionError [ERR_ASSERTION]: vendor/7z.exe is missing"
+   }
+  },
+  {
+   "name": "tesseract.js",
+   "version": "7.0.0",
+   "rank": 6568,
+   "downloads": 10674192,
+   "hooks": {
+    "postinstall": "opencollective-postinstall || true"
+   },
+   "files": [],
+   "signals": [],
+   "fingerprint": "da6ae9ea5dfb0a0d",
+   "verdict": "skip",
+   "kind": "message",
+   "does": "Prints a thank-you or funding message.",
+   "without": "Nothing changes.",
+   "review": "current",
+   "tested": {
+    "result": "works",
+    "version": "7.0.0",
+    "date": "2026-12-30",
+    "node": "22.24.0",
+    "platform": "linux-x64"
+   }
+  },
+  {
+   "name": "sqlite3",
+   "version": "6.0.1",
+   "rank": 6607,
+   "downloads": 10528622,
+   "hooks": {
+    "install": "prebuild-install -r napi || node-gyp rebuild"
+   },
+   "files": [],
+   "signals": [
+    "native build"
+   ],
+   "fingerprint": "db4904e152d3472c",
+   "verdict": "allow",
+   "kind": "native build",
+   "does": "Downloads a prebuilt file, or compiles one.",
+   "without": "Does not load: the compiled file is missing.",
+   "review": "current",
+   "tested": {
+    "result": "fails",
+    "version": "6.0.1",
+    "date": "2026-12-30",
+    "node": "22.24.0",
+    "platform": "linux-x64",
+    "error": "Error: Could not locate the bindings file. Tried:"
+   }
+  },
+  {
+   "name": "browser-tabs-lock",
+   "version": "1.3.0",
+   "rank": 6608,
+   "downloads": 10517844,
+   "hooks": {
+    "postinstall": "node scripts/postinstall.js"
+   },
+   "files": [
+    "scripts/postinstall.js"
+   ],
+   "signals": [],
+   "fingerprint": "498601a1fd0bbf84",
+   "verdict": "skip",
+   "kind": "message",
+   "does": "Prints a thank-you or funding message.",
+   "without": "Nothing changes.",
+   "review": "current",
+   "tested": {
+    "result": "works",
+    "version": "1.3.0",
+    "date": "2026-12-30",
+    "node": "22.24.0",
+    "platform": "linux-x64"
+   }
+  },
+  {
+   "name": "opencode-ai",
+   "version": "1.19.6",
+   "rank": 6668,
+   "downloads": 10280722,
+   "hooks": {
+    "postinstall": "node ./postinstall.mjs"
+   },
+   "files": [
+    "postinstall.mjs"
+   ],
+   "signals": [
+    "spawns",
+    "writes"
+   ],
+   "fingerprint": "c7b0c726e412fdad",
+   "verdict": "allow",
+   "kind": "download",
+   "does": "Moves the real binary into place of a placeholder.",
+   "without": "The command stops and tells you the install script did not run.",
+   "review": "current",
+   "tested": {
+    "result": "fails",
+    "version": "1.19.6",
+    "date": "2026-12-30",
+    "node": "22.24.0",
+    "platform": "linux-x64",
+    "error": "Error: Command failed: node_modules/.bin/opencode --version"
+   }
+  },
+  {
+   "name": "geckodriver",
+   "version": "8.0.0",
+   "rank": 6774,
+   "downloads": 9914642,
+   "hooks": {
+    "postinstall": "node -e \"if (require('fs').existsSync('./dist/install.js')) { process.exit(1) } console.log('Skipping install, project not built!')\" || node ./dist/install.js || echo Skipping install, the driver download failed."
+   },
+   "files": [
+    "dist/install.js",
+    "dist/constants.js",
+    "dist/utils.js"
+   ],
+   "signals": [
+    "network",
+    "writes",
+    "environment"
+   ],
+   "fingerprint": "56623d9ceedec2af",
+   "verdict": "skip",
+   "kind": "download",
+   "does": "Downloads geckodriver only if you set an auto-install variable.",
+   "without": "The driver is downloaded when you first start it.",
+   "review": "current"
+  },
+  {
+   "name": "secp256k1",
+   "version": "5.0.2",
+   "rank": 6798,
+   "downloads": 9831850,
+   "hooks": {
+    "install": "node-gyp-build || exit 0"
+   },
+   "files": [],
+   "signals": [
+    "native build"
+   ],
+   "fingerprint": "c93037aff2ca0c86",
+   "verdict": "skip",
+   "kind": "native check",
+   "does": "Checks that the compiled file already inside the package loads. Compiles from source only if it does not.",
+   "without": "Works from the compiled file in the package. On a platform with no prebuilt file, allow it.",
+   "review": "current",
+   "tested": {
+    "result": "works",
+    "version": "5.0.2",
+    "date": "2026-12-30",
+    "node": "22.24.0",
+    "platform": "linux-x64"
+   }
+  },
+  {
+   "name": "@bufbuild/buf",
+   "version": "1.76.0",
+   "rank": 7017,
+   "downloads": 9217269,
+   "hooks": {
+    "postinstall": "node ./install.js"
+   },
+   "files": [
+    "install.js"
+   ],
+   "signals": [
+    "spawns",
+    "writes",
+    "environment"
+   ],
+   "fingerprint": "e58b60e0b032952b",
+   "verdict": "skip",
+   "kind": "speed-up",
+   "does": "Swaps the small JavaScript launcher for the real binary, so the command starts a little faster.",
+   "without": "Works through the launcher, using the binary from the optional dependency.",
+   "review": "current",
+   "tested": {
+    "result": "works",
+    "version": "1.76.0",
+    "date": "2026-12-30",
+    "node": "22.24.0",
+    "platform": "linux-x64"
+   }
+  },
+  {
+   "name": "edgedriver",
+   "version": "8.0.0",
+   "rank": 7250,
+   "downloads": 8629401,
+   "hooks": {
+    "postinstall": "node -e \"if (require('fs').existsSync('./dist/install.js')) { process.exit(1) } console.log('Skipping install, project not built!')\" || node ./dist/install.js || echo Skipping install, the driver download failed."
+   },
+   "files": [
+    "dist/install.js",
+    "dist/finder.js",
+    "dist/utils.js",
+    "dist/constants.js"
+   ],
+   "signals": [
+    "network",
+    "spawns",
+    "writes",
+    "environment"
+   ],
+   "fingerprint": "e23c2ea678cf9710",
+   "verdict": "skip",
+   "kind": "download",
+   "does": "Downloads Edge's driver only if you set an auto-install variable.",
+   "without": "The driver is downloaded when you first start it.",
+   "review": "current"
+  },
+  {
+   "name": "argon2",
+   "version": "0.45.3",
+   "rank": 7387,
+   "downloads": 8339874,
+   "hooks": {
+    "install": "cross-env ZERO_AR_DATE=1 node-gyp-build"
+   },
+   "files": [],
+   "signals": [
+    "native build"
+   ],
+   "fingerprint": "40134340ef15d062",
+   "verdict": "skip",
+   "kind": "native check",
+   "does": "Checks that the compiled file already inside the package loads. Compiles from source only if it does not.",
+   "without": "Works from the compiled file in the package. On a platform with no prebuilt file, allow it.",
+   "review": "current",
+   "tested": {
+    "result": "works",
+    "version": "0.45.3",
+    "date": "2026-12-30",
+    "node": "22.24.0",
+    "platform": "linux-x64"
+   }
+  },
+  {
+   "name": "baileys",
+   "version": "7.3.1",
+   "rank": 7503,
+   "downloads": 8059428,
+   "hooks": {
+    "preinstall": "node ./engine-requirements.js"
+   },
+   "files": [
+    "engine-requirements.js"
+   ],
+   "signals": [],
+   "fingerprint": "f7f6abbe67f5ca6f",
+   "verdict": "skip",
+   "kind": "guard",
+   "does": "Checks your Node.js version and stops if it is too old.",
+   "without": "Nothing changes on a supported Node.js.",
+   "review": "current"
+  },
+  {
+   "name": "keccak",
+   "version": "3.0.4",
+   "rank": 7551,
+   "downloads": 7972112,
+   "hooks": {
+    "install": "node-gyp-build || exit 0"
+   },
+   "files": [],
+   "signals": [
+    "native build"
+   ],
+   "fingerprint": "c93037aff2ca0c86",
+   "verdict": "skip",
+   "kind": "native check",
+   "does": "Checks that the compiled file already inside the package loads. Compiles from source only if it does not.",
+   "without": "Works from the compiled file in the package. On a platform with no prebuilt file, allow it.",
+   "review": "current",
+   "tested": {
+    "result": "works",
+    "version": "3.0.4",
+    "date": "2026-12-30",
+    "node": "22.24.0",
+    "platform": "linux-x64"
+   }
+  },
+  {
+   "name": "@matrix-org/matrix-sdk-crypto-nodejs",
+   "version": "0.8.0",
+   "rank": 7583,
+   "downloads": 7894662,
+   "hooks": {
+    "postinstall": "node download-lib.js"
+   },
+   "files": [
+    "download-lib.js"
+   ],
+   "signals": [
+    "writes",
+    "environment"
+   ],
+   "fingerprint": "6bb26b96dc18dba9",
+   "verdict": "allow",
+   "kind": "download",
+   "does": "Downloads the binary.",
+   "without": "The native library is missing.",
+   "review": "current"
+  },
+  {
+   "name": "mongodb-memory-server",
+   "version": "12.1.0",
+   "rank": 7588,
+   "downloads": 7874254,
+   "hooks": {
+    "postinstall": "node ./postinstall.js"
+   },
+   "files": [
+    "postinstall.js"
+   ],
+   "signals": [],
+   "fingerprint": "f43334cd67c02c26",
+   "verdict": "skip",
+   "kind": "download",
+   "does": "Downloads the MongoDB binary ahead of time.",
+   "without": "The binary is downloaded when the first test starts.",
+   "review": "current",
+   "tested": {
+    "result": "works",
+    "version": "12.1.0",
+    "date": "2026-12-30",
+    "node": "22.24.0",
+    "platform": "linux-x64"
+   }
+  },
+  {
+   "name": "@tloncorp/tlon-skill",
+   "version": "0.9.2",
+   "rank": 7591,
+   "downloads": 7863902,
+   "hooks": {
+    "postinstall": "node scripts/postinstall.js"
+   },
+   "files": [
+    "scripts/postinstall.js"
+   ],
+   "signals": [
+    "writes"
+   ],
+   "fingerprint": "68ccd756806505c0",
+   "verdict": "unsettled",
+   "kind": "setup",
+   "does": "Makes a terminal helper executable.",
+   "without": "Not tested yet.",
+   "review": "current"
+  },
+  {
+   "name": "tldjs",
+   "version": "2.3.2",
+   "rank": 7610,
+   "downloads": 7815480,
+   "hooks": {
+    "postinstall": "node ./bin/postinstall.js"
+   },
+   "files": [
+    "bin/postinstall.js",
+    "bin/update.js"
+   ],
+   "signals": [
+    "environment"
+   ],
+   "fingerprint": "5f4914e1fc4033d9",
+   "verdict": "skip",
+   "kind": "download",
+   "does": "Updates the domain rules only if you set a config flag.",
+   "without": "You get the rules as published.",
+   "review": "current",
+   "tested": {
+    "result": "works",
+    "version": "2.3.2",
+    "date": "2026-12-30",
+    "node": "22.24.0",
+    "platform": "linux-x64"
+   }
+  },
+  {
+   "name": "cbor-extract",
+   "version": "2.2.3",
+   "rank": 7973,
+   "downloads": 7110392,
+   "hooks": {
+    "install": "node-gyp-build-optional-packages"
+   },
+   "files": [],
+   "signals": [
+    "native build"
+   ],
+   "fingerprint": "61267b3b12f04930",
+   "verdict": "skip",
+   "kind": "native check",
+   "does": "Checks that the compiled file for your platform arrived as an optional dependency.",
+   "without": "Works from the optional dependency. Allow it only if you install with optional dependencies turned off.",
+   "review": "current",
+   "tested": {
+    "result": "works",
+    "version": "2.2.3",
+    "date": "2026-12-30",
+    "node": "22.24.0",
+    "platform": "linux-x64"
+   }
+  },
+  {
+   "name": "@mongodb-js/zstd",
+   "version": "8.0.0",
+   "rank": 7979,
+   "downloads": 7098297,
+   "hooks": {
+    "install": "prebuild-install --runtime napi || npm run clean-install"
+   },
+   "files": [],
+   "signals": [
+    "native build"
+   ],
+   "fingerprint": "cd832cfb3162140d",
+   "verdict": "allow",
+   "kind": "native build",
+   "does": "Downloads a prebuilt file, or compiles one.",
+   "without": "Does not load: the compiled file is missing.",
+   "review": "current",
+   "tested": {
+    "result": "fails",
+    "version": "8.0.0",
+    "date": "2026-12-30",
+    "node": "22.24.0",
+    "platform": "linux-x64",
+    "error": "Error: Cannot find module '../build/Debug/zstd.node'"
+   }
+  },
+  {
+   "name": "node",
+   "version": "27.0.0-alpha.0.5.0",
+   "rank": 8267,
+   "downloads": 6584649,
+   "hooks": {
+    "preinstall": "node installArchSpecificPackage"
+   },
+   "files": [
+    "installArchSpecificPackage.js"
+   ],
+   "signals": [],
+   "fingerprint": "8c8b6488d360deb4",
+   "verdict": "allow",
+   "kind": "download",
+   "does": "Installs the Node.js build for your platform.",
+   "without": "The command fails: the binary is missing.",
+   "review": "current"
+  },
+  {
+   "name": "ffmpeg-static",
+   "version": "5.3.0",
+   "rank": 8308,
+   "downloads": 6513973,
+   "hooks": {
+    "install": "node install.js"
+   },
+   "files": [
+    "install.js"
+   ],
+   "signals": [
+    "writes",
+    "environment"
+   ],
+   "fingerprint": "3a2da66570d515f1",
+   "verdict": "allow",
+   "kind": "download",
+   "does": "Downloads the binary.",
+   "without": "The command fails: the binary is missing.",
+   "review": "current",
+   "tested": {
+    "result": "fails",
+    "version": "5.3.0",
+    "date": "2026-12-30",
+    "node": "22.24.0",
+    "platform": "linux-x64",
+    "error": "result.error = new ErrnoException(result.error, 'spawnSync ' + options.file);"
+   }
+  },
+  {
+   "name": "@ast-grep/cli",
+   "version": "0.51.4",
+   "rank": 8460,
+   "downloads": 6256091,
+   "hooks": {
+    "postinstall": "node postinstall.js"
+   },
+   "files": [
+    "postinstall.js"
+   ],
+   "signals": [
+    "writes"
+   ],
+   "fingerprint": "78c622f6163069d6",
+   "verdict": "skip",
+   "kind": "speed-up",
+   "does": "Swaps the small JavaScript launcher for the real binary, so the command starts a little faster.",
+   "without": "Works through the launcher, using the binary from the optional dependency.",
+   "review": "current",
+   "tested": {
+    "result": "works",
+    "version": "0.51.4",
+    "date": "2026-12-30",
+    "node": "22.24.0",
+    "platform": "linux-x64"
+   }
+  },
+  {
+   "name": "@openapitools/openapi-generator-cli",
+   "version": "2.45.0",
+   "rank": 8934,
+   "downloads": 5589615,
+   "hooks": {
+    "postinstall": "opencollective || exit 0"
+   },
+   "files": [],
+   "signals": [],
+   "fingerprint": "52e9d4da1a239ac5",
+   "verdict": "skip",
+   "kind": "message",
+   "does": "Prints a thank-you or funding message.",
+   "without": "Nothing changes.",
+   "review": "current"
+  },
+  {
+   "name": "serverless",
+   "version": "4.50.0",
+   "rank": 8980,
+   "downloads": 5539612,
+   "hooks": {
+    "postinstall": "node ./postInstall.js"
+   },
+   "files": [
+    "postInstall.js",
+    "binary.js",
+    "download.js",
+    "proxy.js",
+    "verify.js",
+    "trustedKeys.js"
+   ],
+   "signals": [
+    "network",
+    "spawns",
+    "writes",
+    "environment"
+   ],
+   "fingerprint": "f82717cdfda0862e",
+   "verdict": "skip",
+   "kind": "download",
+   "does": "Downloads the Serverless Framework binary.",
+   "without": "The first serverless command downloads it instead.",
+   "review": "current"
+  },
+  {
+   "name": "@reown/appkit",
+   "version": "2.0.0",
+   "rank": 9005,
+   "downloads": 5507485,
+   "hooks": {
+    "postinstall": "node scripts/appkit-version-check.js"
+   },
+   "files": [
+    "scripts/appkit-version-check.js"
+   ],
+   "signals": [
+    "environment"
+   ],
+   "fingerprint": "c33383840c3c2f8f",
+   "verdict": "skip",
+   "kind": "guard",
+   "does": "Looks for packages that clash, then warns you or stops the install.",
+   "without": "Works. You only miss the warning.",
+   "review": "current"
+  },
+  {
+   "name": "@playwright/browser-chromium",
+   "version": "1.66.1",
+   "rank": 9145,
+   "downloads": 5338543,
+   "hooks": {
+    "install": "node install.js"
+   },
+   "files": [
+    "install.js"
+   ],
+   "signals": [],
+   "fingerprint": "00f2e9e390b26f14",
+   "verdict": "depends",
+   "kind": "download",
+   "does": "Downloads the browser.",
+   "without": "You get no browser. Skip it if you run \"npx playwright install\" yourself.",
+   "review": "current"
+  },
+  {
+   "name": "agent-browser",
+   "version": "0.45.1",
+   "rank": 9303,
+   "downloads": 5128812,
+   "hooks": {
+    "postinstall": "node scripts/postinstall.js"
+   },
+   "files": [
+    "scripts/postinstall.js",
+    "scripts/native.js",
+    "scripts/link-native.js"
+   ],
+   "signals": [
+    "network",
+    "spawns",
+    "writes",
+    "environment"
+   ],
+   "fingerprint": "d6af8a63784372ed",
+   "verdict": "skip",
+   "kind": "speed-up",
+   "does": "Links the browser tool's binary ahead of time, or downloads it if the optional dependency is missing.",
+   "without": "Works. The launcher does the linking on its first run.",
+   "review": "current",
+   "tested": {
+    "result": "works",
+    "version": "0.45.1",
+    "date": "2026-12-30",
+    "node": "22.24.0",
+    "platform": "linux-x64"
+   }
+  },
+  {
+   "name": "@vscode/vsce-sign",
+   "version": "2.1.1",
+   "rank": 9390,
+   "downloads": 5036015,
+   "hooks": {
+    "postinstall": "node ./src/postinstall.js"
+   },
+   "files": [
+    "src/postinstall.js",
+    "src/permissions.js",
+    "src/target.js"
+   ],
+   "signals": [
+    "network",
+    "spawns",
+    "writes",
+    "environment"
+   ],
+   "fingerprint": "e761085d94945fd7",
+   "verdict": "allow",
+   "kind": "download",
+   "does": "Moves the real binary into place of a placeholder.",
+   "without": "The signing tool is missing.",
+   "review": "current",
+   "tested": {
+    "result": "fails",
+    "version": "2.1.1",
+    "date": "2026-12-30",
+    "node": "22.24.0",
+    "platform": "linux-x64",
+    "error": "AssertionError [ERR_ASSERTION]: bin/vsce-sign is missing"
+   }
+  },
+  {
+   "name": "n8n-nodes-evolution-api",
+   "version": "1.0.4",
+   "rank": 9407,
+   "downloads": 5011220,
+   "hooks": {
+    "preinstall": "npx only-allow pnpm"
+   },
+   "files": [],
+   "signals": [],
+   "fingerprint": "7e8d52b8a76961ff",
+   "verdict": "skip",
+   "kind": "guard",
+   "does": "Left over from the author's own repository. It insists on pnpm there.",
+   "without": "Nothing changes.",
+   "review": "current"
+  },
+  {
+   "name": "@posthog/cli",
+   "version": "0.20.3",
+   "rank": 9493,
+   "downloads": 4915541,
+   "deprecated": true,
+   "hooks": {
+    "postinstall": "node ./install.js"
+   },
+   "files": [
+    "install.js",
+    "binary.js",
+    "binary-install.js"
+   ],
+   "signals": [
+    "network",
+    "spawns",
+    "writes",
+    "environment"
+   ],
+   "fingerprint": "a8fc72bc08a9e5a5",
+   "verdict": "allow",
+   "kind": "download",
+   "does": "Downloads the binary.",
+   "without": "The command fails: the binary is missing.",
+   "review": "current"
+  },
+  {
+   "name": "@newrelic/native-metrics",
+   "version": "13.1.0",
+   "rank": 9680,
+   "downloads": 4722105,
+   "hooks": {
+    "install": "node-gyp-build"
+   },
+   "files": [],
+   "signals": [
+    "native build"
+   ],
+   "fingerprint": "cac6fd22c1521f99",
+   "verdict": "skip",
+   "kind": "native check",
+   "does": "Checks that the compiled file already inside the package loads. Compiles from source only if it does not.",
+   "without": "Works from the compiled file in the package. On a platform with no prebuilt file, allow it.",
+   "review": "current",
+   "tested": {
+    "result": "works",
+    "version": "13.1.0",
+    "date": "2026-12-30",
+    "node": "22.24.0",
+    "platform": "linux-x64"
+   }
+  },
+  {
+   "name": "isolated-vm",
+   "version": "7.0.3",
+   "rank": 9874,
+   "downloads": 4534066,
+   "hooks": {
+    "install": "node-gyp-build 'node-gyp rebuild -j 4 --release -v' || node-gyp rebuild --release -j max"
+   },
+   "files": [],
+   "signals": [
+    "native build"
+   ],
+   "fingerprint": "376c49c0f53b04d1",
+   "verdict": "depends",
+   "kind": "native build",
+   "does": "Uses a prebuilt file on Node.js 24 and later. Compiles otherwise.",
+   "without": "Works where the package holds a build for your Node.js version. Otherwise it does not load.",
+   "review": "current"
+  },
+  {
+   "name": "node-liblzma",
+   "version": "5.2.0",
+   "rank": 9953,
+   "downloads": 4457819,
+   "hooks": {
+    "install": "node-gyp-build"
+   },
+   "files": [],
+   "signals": [
+    "native build"
+   ],
+   "fingerprint": "cac6fd22c1521f99",
+   "verdict": "skip",
+   "kind": "native check",
+   "does": "Checks that the compiled file already inside the package loads. Compiles from source only if it does not.",
+   "without": "Works from the compiled file in the package. On a platform with no prebuilt file, allow it.",
+   "review": "current"
+  },
+  {
+   "name": "tree-sitter-python",
+   "version": "0.25.0",
+   "rank": 10066,
+   "downloads": 4368873,
+   "hooks": {
+    "install": "node-gyp-build"
+   },
+   "files": [],
+   "signals": [
+    "native build"
+   ],
+   "fingerprint": "cac6fd22c1521f99",
+   "verdict": "skip",
+   "kind": "native check",
+   "does": "Checks that the compiled file already inside the package loads. Compiles from source only if it does not.",
+   "without": "Works from the compiled file in the package. On a platform with no prebuilt file, allow it.",
+   "review": "current",
+   "tested": {
+    "result": "works",
+    "version": "0.25.0",
+    "date": "2026-12-30",
+    "node": "22.24.0",
+    "platform": "linux-x64"
+   }
+  },
+  {
+   "name": "@sentry-internal/node-cpu-profiler",
+   "version": "2.4.1",
+   "rank": 10239,
+   "downloads": 4193347,
+   "hooks": {
+    "install": "node scripts/check-build.js"
+   },
+   "files": [
+    "scripts/check-build.js",
+    "scripts/binaries.js"
+   ],
+   "signals": [
+    "spawns",
+    "environment"
+   ],
+   "fingerprint": "d257db9056a28b55",
+   "verdict": "skip",
+   "kind": "native check",
+   "does": "Checks that the compiled file already inside the package loads. Compiles from source only if it does not.",
+   "without": "Works from the compiled file in the package. On a platform with no prebuilt file, allow it.",
+   "review": "current"
+  },
+  {
+   "name": "grpc-tools",
+   "version": "1.13.1",
+   "rank": 10243,
+   "downloads": 4187939,
+   "hooks": {
+    "install": "node-pre-gyp install"
+   },
+   "files": [],
+   "signals": [
+    "native build"
+   ],
+   "fingerprint": "1cbeba2584543ec9",
+   "verdict": "allow",
+   "kind": "download",
+   "does": "Downloads the binary.",
+   "without": "The command fails: the binary is missing.",
+   "review": "current",
+   "tested": {
+    "result": "fails",
+    "version": "1.13.1",
+    "date": "2026-12-30",
+    "node": "22.24.0",
+    "platform": "linux-x64",
+    "error": "Error: Command failed: node_modules/.bin/grpc_tools_node_protoc --version"
+   }
+  },
+  {
+   "name": "tree-sitter-json",
+   "version": "0.24.8",
+   "rank": 10311,
+   "downloads": 4135999,
+   "hooks": {
+    "install": "node-gyp-build"
+   },
+   "files": [],
+   "signals": [
+    "native build"
+   ],
+   "fingerprint": "cac6fd22c1521f99",
+   "verdict": "skip",
+   "kind": "native check",
+   "does": "Checks that the compiled file already inside the package loads. Compiles from source only if it does not.",
+   "without": "Works from the compiled file in the package. On a platform with no prebuilt file, allow it.",
+   "review": "current",
+   "tested": {
+    "result": "works",
+    "version": "0.24.8",
+    "date": "2026-12-30",
+    "node": "22.24.0",
+    "platform": "linux-x64"
+   }
+  },
+  {
+   "name": "postinstall-postinstall",
+   "version": "2.1.0",
+   "rank": 10357,
+   "downloads": 4092219,
+   "hooks": {
+    "postinstall": "node ./run.js"
+   },
+   "files": [
+    "run.js"
+   ],
+   "signals": [
+    "spawns"
+   ],
+   "fingerprint": "08974e148bdc068f",
+   "verdict": "depends",
+   "kind": "setup",
+   "does": "Runs your own project's postinstall script again after \"yarn remove\".",
+   "without": "Only matters on Yarn 1. That is the package's whole purpose.",
+   "review": "current"
+  },
+  {
+   "name": "chromedriver",
+   "version": "159.0.4",
+   "rank": 10477,
+   "downloads": 3974640,
+   "hooks": {
+    "install": "node install.js"
+   },
+   "files": [
+    "install.js",
+    "lib/chromedriver.js"
+   ],
+   "signals": [
+    "network",
+    "spawns",
+    "writes",
+    "environment"
+   ],
+   "fingerprint": "5bcb36b213c9977d",
+   "verdict": "allow",
+   "kind": "download",
+   "does": "Downloads the binary.",
+   "without": "The command fails: the binary is missing.",
+   "review": "current",
+   "tested": {
+    "result": "fails",
+    "version": "159.0.4",
+    "date": "2026-12-30",
+    "node": "22.24.0",
+    "platform": "linux-x64",
+    "error": "Error: Command failed: node_modules/.bin/chromedriver --version"
+   }
+  },
+  {
+   "name": "nice-napi",
+   "version": "1.0.2",
+   "rank": 10516,
+   "downloads": 3934156,
+   "hooks": {
+    "install": "node-gyp-build"
+   },
+   "files": [],
+   "signals": [
+    "native build"
+   ],
+   "fingerprint": "cac6fd22c1521f99",
+   "verdict": "skip",
+   "kind": "native check",
+   "does": "Checks that the compiled file already inside the package loads. Compiles from source only if it does not.",
+   "without": "Works from the compiled file in the package. On a platform with no prebuilt file, allow it.",
+   "review": "current",
+   "tested": {
+    "result": "works",
+    "version": "1.0.2",
+    "date": "2026-12-30",
+    "node": "22.24.0",
+    "platform": "linux-x64"
+   }
+  },
+  {
+   "name": "@sentry/node-cpu-profiler",
+   "version": "2.5.0",
+   "rank": 10549,
+   "downloads": 3910318,
+   "hooks": {
+    "install": "node scripts/check-build.js"
+   },
+   "files": [
+    "scripts/check-build.js",
+    "scripts/binaries.js"
+   ],
+   "signals": [
+    "spawns",
+    "environment"
+   ],
+   "fingerprint": "40c311d7b3b24e86",
+   "verdict": "skip",
+   "kind": "native check",
+   "does": "Checks that the compiled file already inside the package loads. Compiles from source only if it does not.",
+   "without": "Works from the compiled file in the package. On a platform with no prebuilt file, allow it.",
+   "review": "current",
+   "tested": {
+    "result": "works",
+    "version": "2.5.0",
+    "date": "2026-12-30",
+    "node": "22.24.0",
+    "platform": "linux-x64"
+   }
+  },
+  {
+   "name": "@tree-sitter-grammars/tree-sitter-yaml",
+   "version": "0.7.1",
+   "rank": 10600,
+   "downloads": 3861370,
+   "hooks": {
+    "install": "node-gyp-build"
+   },
+   "files": [],
+   "signals": [
+    "native build"
+   ],
+   "fingerprint": "cac6fd22c1521f99",
+   "verdict": "skip",
+   "kind": "native check",
+   "does": "Checks that the compiled file already inside the package loads. Compiles from source only if it does not.",
+   "without": "Works from the compiled file in the package. On a platform with no prebuilt file, allow it.",
+   "review": "current"
+  },
+  {
+   "name": "@pulumi/docker-build",
+   "version": "0.0.23",
+   "rank": 10617,
+   "downloads": 3843475,
+   "hooks": {
+    "install": "node scripts/install-pulumi-plugin.js resource docker-build 0.0.23"
+   },
+   "files": [
+    "scripts/install-pulumi-plugin.js"
+   ],
+   "signals": [
+    "spawns"
+   ],
+   "fingerprint": "27d55e55e7aab33a",
+   "verdict": "depends",
+   "kind": "setup",
+   "does": "Runs \"pulumi plugin install\" for this provider.",
+   "without": "Pulumi normally fetches a missing plugin when you run it. Allow it for offline builds.",
+   "review": "current"
+  },
+  {
+   "name": "bigint-buffer",
+   "version": "1.1.5",
+   "rank": 10674,
+   "downloads": 3806143,
+   "hooks": {
+    "install": "npm run rebuild || echo \"Couldn't build bindings. Non-native version used.\""
+   },
+   "files": [],
+   "signals": [],
+   "fingerprint": "f1447c0b0eb6cca8",
+   "verdict": "skip",
+   "kind": "speed-up",
+   "does": "Compiles an optional add-on.",
+   "without": "Falls back to plain JavaScript.",
+   "review": "current",
+   "tested": {
+    "result": "works",
+    "version": "1.1.5",
+    "date": "2026-12-30",
+    "node": "22.24.0",
+    "platform": "linux-x64"
+   }
+  },
+  {
+   "name": "node-sass",
+   "version": "9.0.0",
+   "rank": 10712,
+   "downloads": 3766307,
+   "deprecated": true,
+   "hooks": {
+    "install": "node scripts/install.js",
+    "postinstall": "node scripts/build.js"
+   },
+   "files": [
+    "scripts/install.js",
+    "lib/extensions.js",
+    "scripts/util/downloadoptions.js",
+    "scripts/util/proxy.js",
+    "scripts/util/useragent.js",
+    "scripts/util/rejectUnauthorized.js",
+    "scripts/build.js"
+   ],
+   "signals": [
+    "network",
+    "writes",
+    "environment"
+   ],
+   "fingerprint": "652ec2de75105285",
+   "verdict": "allow",
+   "kind": "native build",
+   "does": "Downloads a prebuilt file, or compiles one.",
+   "without": "Does not load: the compiled file is missing.",
+   "review": "current",
+   "tested": {
+    "result": "fails",
+    "version": "9.0.0",
+    "date": "2026-12-30",
+    "node": "22.24.0",
+    "platform": "linux-x64",
+    "error": "Error: Node Sass does not yet support your current environment: Linux 64-bit with Unsupported runtime (127)"
+   }
+  },
+  {
+   "name": "tree-sitter-javascript",
+   "version": "0.25.0",
+   "rank": 10779,
+   "downloads": 3707761,
+   "hooks": {
+    "install": "node-gyp-build"
+   },
+   "files": [],
+   "signals": [
+    "native build"
+   ],
+   "fingerprint": "cac6fd22c1521f99",
+   "verdict": "skip",
+   "kind": "native check",
+   "does": "Checks that the compiled file already inside the package loads. Compiles from source only if it does not.",
+   "without": "Works from the compiled file in the package. On a platform with no prebuilt file, allow it.",
+   "review": "current",
+   "tested": {
+    "result": "works",
+    "version": "0.25.0",
+    "date": "2026-12-30",
+    "node": "22.24.0",
+    "platform": "linux-x64"
+   }
+  },
+  {
+   "name": "lz4",
+   "version": "0.6.5",
+   "rank": 10979,
+   "downloads": 3557614,
+   "hooks": {
+    "install": "node-gyp rebuild"
+   },
+   "files": [],
+   "signals": [
+    "native build"
+   ],
+   "fingerprint": "6d600ac03f2558aa",
+   "verdict": "allow",
+   "kind": "native build",
+   "does": "Compiles the add-on on your machine.",
+   "without": "Does not load: the compiled file is missing.",
+   "review": "current",
+   "tested": {
+    "result": "fails",
+    "version": "0.6.5",
+    "date": "2026-12-30",
+    "node": "22.24.0",
+    "platform": "linux-x64",
+    "error": "Error: ./node_modules/lz4/build/Release/xxhash.node: invalid ELF header"
+   }
+  },
+  {
+   "name": "@confluentinc/kafka-javascript",
+   "version": "1.11.1",
+   "rank": 11033,
+   "downloads": 3521602,
+   "hooks": {
+    "install": "node-pre-gyp install --fallback-to-build"
+   },
+   "files": [],
+   "signals": [
+    "native build"
+   ],
+   "fingerprint": "8e8f8d0a2f40496f",
+   "verdict": "allow",
+   "kind": "native build",
+   "does": "Downloads a prebuilt file, or compiles one.",
+   "without": "Does not load: the compiled file is missing.",
+   "review": "current",
+   "tested": {
+    "result": "fails",
+    "version": "1.11.1",
+    "date": "2026-12-30",
+    "node": "22.24.0",
+    "platform": "linux-x64",
+    "error": "Error: Could not locate the bindings file. Tried:"
+   }
+  },
+  {
+   "name": "aws-crt",
+   "version": "1.33.6",
+   "rank": 11124,
+   "downloads": 3465868,
+   "hooks": {
+    "install": "node ./scripts/install.js"
+   },
+   "files": [
+    "scripts/install.js",
+    "scripts/cruntime.js",
+    "scripts/build.js",
+    "scripts/build_dependencies/build_step_tar.js",
+    "scripts/build_dependencies/build_step_axios.js",
+    "scripts/build_dependencies/build_utils.js",
+    "scripts/build_dependencies/build_step_cmake.js"
+   ],
+   "signals": [
+    "network",
+    "spawns",
+    "writes",
+    "environment"
+   ],
+   "fingerprint": "99b914d8213e4090",
+   "verdict": "skip",
+   "kind": "native check",
+   "does": "Checks that the compiled file already inside the package loads. Compiles from source only if it does not.",
+   "without": "Works from the compiled file in the package. On a platform with no prebuilt file, allow it.",
+   "review": "current",
+   "tested": {
+    "result": "works",
+    "version": "1.33.6",
+    "date": "2026-12-30",
+    "node": "22.24.0",
+    "platform": "linux-x64"
+   }
+  },
+  {
+   "name": "@ffmpeg-installer/linux-x64",
+   "version": "4.1.0",
+   "rank": 11165,
+   "downloads": 3446713,
+   "hooks": {
+    "postinstall": "chmod u+x ffmpeg"
+   },
+   "files": [],
+   "signals": [
+    "writes"
+   ],
+   "fingerprint": "059a727ec17ef625",
+   "verdict": "skip",
+   "kind": "setup",
+   "does": "Makes the bundled binary executable.",
+   "without": "Worked on Linux without it.",
+   "review": "current",
+   "tested": {
+    "result": "works",
+    "version": "4.1.0",
+    "date": "2026-12-30",
+    "node": "22.24.0",
+    "platform": "linux-x64"
+   }
+  },
+  {
+   "name": "oracledb",
+   "version": "26.2.0",
+   "rank": 11166,
+   "downloads": 3445668,
+   "hooks": {
+    "install": "node package/install.js"
+   },
+   "files": [
+    "package/install.js",
+    "lib/util.js",
+    "lib/errors.js",
+    "lib/constants.js",
+    "lib/settings.js",
+    "lib/types.js",
+    "lib/traceHandler.js",
+    "lib/securityContextProvider.js"
+   ],
+   "signals": [],
+   "fingerprint": "f320ede70b559761",
+   "verdict": "skip",
+   "kind": "native check",
+   "does": "Checks that your platform is supported and prints advice.",
+   "without": "Works in the default Thin mode.",
+   "review": "current",
+   "tested": {
+    "result": "works",
+    "version": "26.2.0",
+    "date": "2026-12-30",
+    "node": "22.24.0",
+    "platform": "linux-x64"
+   }
+  },
+  {
+   "name": "node-llama-cpp",
+   "version": "3.22.5",
+   "rank": 11416,
+   "downloads": 3311429,
+   "hooks": {
+    "postinstall": "node ./dist/cli/cli.js postinstall"
+   },
+   "files": [
+    "dist/cli/cli.js",
+    "dist/config.js",
+    "dist/bindings/types.js",
+    "dist/state.js",
+    "dist/cli/utils/withCliCommandDescriptionDocsUrl.js",
+    "dist/cli/commands/PullCommand.js",
+    "dist/utils/createModelDownloader.js",
+    "dist/gguf/utils/resolveSplitGgufParts.js",
+    "dist/gguf/utils/resolveBinarySplitGgufPartUrls.js",
+    "dist/utils/safeEventCallback.js",
+    "dist/utils/modelFileAccessTokens.js",
+    "dist/utils/pushAll.js",
+    "dist/utils/resolveModelDestination.js",
+    "dist/utils/parseModelUri.js",
+    "dist/utils/withOra.js",
+    "dist/cli/utils/getReadablePath.js",
+    "dist/cli/utils/ConsoleInteraction.js",
+    "dist/cli/utils/resolveHeaderFlag.js",
+    "dist/cli/commands/ChatCommand.js",
+    "dist/utils/ReplHistory.js",
+    "dist/evaluator/LlamaChatSession/utils/defineChatSessionFunction.js",
+    "dist/bindings/getLlama.js",
+    "dist/utils/getConsoleLogPrefix.js",
+    "dist/utils/waitForLockfileRelease.js",
+    "dist/utils/resolveGithubRelease.js",
+    "dist/utils/runtime.js",
+    "dist/bindings/utils/compileLLamaCpp.js",
+    "dist/bindings/utils/lastBuildInfo.js",
+    "dist/bindings/utils/cloneLlamaCppRepo.js",
+    "dist/bindings/utils/getPlatform.js",
+    "dist/bindings/utils/getBuildFolderNameForBuildOptions.js",
+    "dist/bindings/utils/resolveCustomCmakeOptions.js",
+    "dist/bindings/utils/getCanUsePrebuiltBinaries.js",
+    "dist/bindings/utils/NoBinaryFoundError.js",
+    "dist/bindings/Llama.js",
+    "dist/bindings/utils/getGpuTypesToUseForOption.js",
+    "dist/bindings/consts.js",
+    "dist/bindings/utils/detectGlibc.js",
+    "dist/bindings/utils/getLinuxDistroInfo.js",
+    "dist/bindings/utils/testBindingBinary.js",
+    "dist/bindings/utils/getPlatformInfo.js",
+    "dist/bindings/utils/hasBuildingFromSourceDependenciesInstalled.js",
+    "dist/bindings/utils/resolveActualBindingBinaryPath.js",
+    "dist/bindings/utils/binariesGithubRelease.js",
+    "dist/evaluator/LlamaGrammar.js",
+    "dist/utils/getGrammarsFolder.js",
+    "dist/utils/LlamaText.js",
+    "dist/evaluator/LlamaChatSession/LlamaChatSession.js",
+    "dist/utils/appendUserMessageToChatHistory.js",
+    "dist/evaluator/LlamaChat/LlamaChat.js",
+    "dist/utils/wrapAbortSignal.js",
+    "dist/gguf/types/GgufMetadataTypes.js",
+    "dist/evaluator/LlamaChatSession/utils/LlamaChatSessionPromptCompletionEngine.js",
+    "dist/evaluator/TokenMeter.js",
+    "dist/cli/utils/printInfoLine.js",
+    "dist/chatWrappers/utils/resolveChatWrapper.js",
+    "dist/utils/parseModelFileName.js",
+    "dist/chatWrappers/Llama3ChatWrapper.js",
+    "dist/chatWrappers/Llama2ChatWrapper.js",
+    "dist/chatWrappers/ChatMLChatWrapper.js",
+    "dist/chatWrappers/GeneralChatWrapper.js",
+    "dist/chatWrappers/FalconChatWrapper.js",
+    "dist/chatWrappers/FunctionaryChatWrapper.js",
+    "dist/chatWrappers/AlpacaChatWrapper.js",
+    "dist/chatWrappers/GemmaChatWrapper.js",
+    "dist/chatWrappers/Gemma4ChatWrapper.js",
+    "dist/chatWrappers/generic/JinjaTemplateChatWrapper.js",
+    "dist/chatWrappers/generic/TemplateChatWrapper.js",
+    "dist/chatWrappers/Llama3_1ChatWrapper.js",
+    "dist/chatWrappers/Llama3_2LightweightChatWrapper.js",
+    "dist/chatWrappers/DeepSeekChatWrapper.js",
+    "dist/chatWrappers/MistralChatWrapper.js",
+    "dist/utils/includesText.js",
+    "dist/evaluator/LlamaModel/LlamaModel.js",
+    "dist/chatWrappers/QwenChatWrapper.js",
+    "dist/chatWrappers/HarmonyChatWrapper.js",
+    "dist/chatWrappers/SeedChatWrapper.js",
+    "dist/chatWrappers/MuseChatWrapper.js",
+    "dist/chatWrappers/utils/isJinjaTemplateEquivalentToSpecializedChatWrapper.js",
+    "dist/chatWrappers/utils/getModelLinageNames.js",
+    "dist/cli/utils/printCommonInfoLines.js",
+    "dist/gguf/types/GgufTensorInfoTypes.js",
+    "dist/cli/utils/toBytes.js",
+    "dist/cli/utils/resolveCommandGgufPath.js",
+    "dist/gguf/utils/ggufQuantNames.js",
+    "dist/cli/utils/interactivelyAskForModel.js",
+    "dist/utils/withProgressLog.js",
+    "dist/consts.js",
+    "dist/evaluator/LlamaContext/tokenPredictors/DraftSequenceTokenPredictor.js",
+    "dist/evaluator/LlamaContext/LlamaSampler.js",
+    "dist/evaluator/LlamaContext/TokenPredictor.js",
+    "dist/cli/utils/parseXtcArg.js",
+    "dist/cli/commands/InitCommand.js",
+    "dist/cli/utils/consolePromptQuestion.js",
+    "dist/cli/utils/splitAnsiToLines.js",
+    "dist/cli/utils/basicChooseFromListConsoleInteraction.js",
+    "dist/cli/utils/projectTemplates.js",
+    "dist/utils/getModuleVersion.js",
+    "dist/cli/projectTemplates.js",
+    "dist/cli/commands/source/SourceCommand.js",
+    "dist/cli/commands/source/commands/DownloadCommand.js",
+    "dist/utils/clearTempFolder.js",
+    "dist/utils/cmake.js",
+    "dist/utils/withStatusLogs.js",
+    "dist/utils/gitReleaseBundles.js",
+    "dist/bindings/utils/logBinaryUsageExampleToConsole.js",
+    "dist/cli/utils/logUsedGpuTypeOption.js",
+    "dist/bindings/utils/applyLlamaCppRepoPatches.js",
+    "dist/cli/commands/source/commands/BuildCommand.js",
+    "dist/cli/commands/source/commands/ClearCommand.js",
+    "dist/bindings/utils/clearAllLocalBuilds.js",
+    "dist/cli/commands/CompleteCommand.js",
+    "dist/evaluator/LlamaCompletion.js",
+    "dist/utils/tokenizeInput.js",
+    "dist/utils/UnsupportedError.js",
+    "dist/utils/removeNullFields.js",
+    "dist/utils/TokenStreamRegulator.js",
+    "dist/utils/StopGenerationDetector.js",
+    "dist/utils/getQueuedTokensBeforeStopTrigger.js",
+    "dist/utils/tokenizerUtils.js",
+    "dist/evaluator/LlamaGrammarEvaluationState.js",
+    "dist/cli/commands/InfillCommand.js",
+    "dist/cli/commands/inspect/InspectCommand.js",
+    "dist/cli/commands/inspect/commands/InspectGgufCommand.js",
+    "dist/gguf/readGgufFileInfo.js",
+    "dist/utils/prettyPrintObject.js",
+    "dist/gguf/utils/getGgufFileTypeName.js",
+    "dist/cli/utils/printModelDestination.js",
+    "dist/gguf/utils/getGgufMetadataKeyValue.js",
+    "dist/gguf/insights/GgufInsights.js",
+    "dist/utils/formatModelParameterCount.js",
+    "dist/cli/commands/inspect/commands/InspectGpuCommand.js",
+    "dist/bindings/utils/detectAvailableComputeLayers.js",
+    "dist/cli/utils/isRunningUnderRosetta.js",
+    "dist/cli/utils/resolveNpmrcConfig.js",
+    "dist/cli/commands/inspect/commands/InspectMeasureCommand.js",
+    "dist/cli/utils/ConsoleTable.js",
+    "dist/evaluator/LlamaContext/utils/padSafeContextSize.js",
+    "dist/evaluator/LlamaContext/LlamaContext.js",
+    "dist/cli/commands/inspect/commands/InspectEstimateCommand.js",
+    "dist/cli/utils/renderModelCompatibilityPercentageWithColors.js",
+    "dist/utils/getReadableContextSize.js",
+    "dist/gguf/insights/GgufInsightsConfigurationResolver.js",
+    "dist/cli/commands/OnPostInstallCommand.js",
+    "dist/cli/utils/packageJsonConfig.js",
+    "dist/cli/utils/packageManager.js",
+    "dist/cli/commands/DebugCommand.js"
+   ],
+   "signals": [
+    "network",
+    "spawns",
+    "writes",
+    "environment"
+   ],
+   "fingerprint": "7d9d88a2df7f6e05",
+   "verdict": "skip",
+   "kind": "native check",
+   "does": "Checks the bundled llama.cpp build and downloads or compiles one if none fits.",
+   "without": "Works from the optional dependency on common platforms.",
+   "review": "current",
+   "tested": {
+    "result": "works",
+    "version": "3.22.5",
+    "date": "2026-12-30",
+    "node": "22.24.0",
+    "platform": "linux-x64"
+   }
+  },
+  {
+   "name": "@pulumi/command",
+   "version": "1.3.0",
+   "rank": 11442,
+   "downloads": 3292498,
+   "hooks": {
+    "install": "node scripts/install-pulumi-plugin.js resource command 1.3.0"
+   },
+   "files": [
+    "scripts/install-pulumi-plugin.js"
+   ],
+   "signals": [
+    "spawns"
+   ],
+   "fingerprint": "193fb87c2f40e326",
+   "verdict": "depends",
+   "kind": "setup",
+   "does": "Runs \"pulumi plugin install\" for this provider.",
+   "without": "Pulumi normally fetches a missing plugin when you run it. Allow it for offline builds.",
+   "review": "current"
+  },
+  {
+   "name": "tree-sitter-typescript",
+   "version": "0.23.2",
+   "rank": 11823,
+   "downloads": 3090727,
+   "hooks": {
+    "install": "node-gyp-build"
+   },
+   "files": [],
+   "signals": [
+    "native build"
+   ],
+   "fingerprint": "cac6fd22c1521f99",
+   "verdict": "skip",
+   "kind": "native check",
+   "does": "Checks that the compiled file already inside the package loads. Compiles from source only if it does not.",
+   "without": "Works from the compiled file in the package. On a platform with no prebuilt file, allow it.",
+   "review": "current",
+   "tested": {
+    "result": "works",
+    "version": "0.23.2",
+    "date": "2026-12-30",
+    "node": "22.24.0",
+    "platform": "linux-x64"
+   }
+  },
+  {
+   "name": "@mui/x-telemetry",
+   "version": "9.20.0",
+   "rank": 11867,
+   "downloads": 3069829,
+   "hooks": {
+    "postinstall": "node ./postinstall/index.mjs"
+   },
+   "files": [
+    "postinstall/index.mjs",
+    "postinstall/get-environment-info.mjs",
+    "postinstall/get-project-id.mjs",
+    "postinstall/hash.mjs",
+    "postinstall/get-machine-id.mjs",
+    "postinstall/storage.mjs",
+    "postinstall/notify.mjs"
+   ],
+   "signals": [
+    "spawns",
+    "writes",
+    "environment"
+   ],
+   "fingerprint": "7b6eb459bea7db58",
+   "verdict": "skip",
+   "kind": "telemetry",
+   "does": "Creates anonymous machine and project IDs for MUI X usage telemetry.",
+   "without": "No IDs are created at install time.",
+   "review": "current"
+  },
+  {
+   "name": "leveldown",
+   "version": "6.1.1",
+   "rank": 11928,
+   "downloads": 3033119,
+   "deprecated": true,
+   "hooks": {
+    "install": "node-gyp-build"
+   },
+   "files": [],
+   "signals": [
+    "native build"
+   ],
+   "fingerprint": "cac6fd22c1521f99",
+   "verdict": "skip",
+   "kind": "native check",
+   "does": "Checks that the compiled file already inside the package loads. Compiles from source only if it does not.",
+   "without": "Works from the compiled file in the package. On a platform with no prebuilt file, allow it.",
+   "review": "current",
+   "tested": {
+    "result": "works",
+    "version": "6.1.1",
+    "date": "2026-12-30",
+    "node": "22.24.0",
+    "platform": "linux-x64"
+   }
+  },
+  {
+   "name": "@newrelic/fn-inspect",
+   "version": "5.1.0",
+   "rank": 11996,
+   "downloads": 3000222,
+   "hooks": {
+    "install": "node-gyp-build"
+   },
+   "files": [],
+   "signals": [
+    "native build"
+   ],
+   "fingerprint": "cac6fd22c1521f99",
+   "verdict": "skip",
+   "kind": "native check",
+   "does": "Checks that the compiled file already inside the package loads. Compiles from source only if it does not.",
+   "without": "Works from the compiled file in the package. On a platform with no prebuilt file, allow it.",
+   "review": "current"
+  },
+  {
+   "name": "tree-sitter-go",
+   "version": "0.25.0",
+   "rank": 12124,
+   "downloads": 2933274,
+   "hooks": {
+    "install": "node-gyp-build"
+   },
+   "files": [],
+   "signals": [
+    "native build"
+   ],
+   "fingerprint": "cac6fd22c1521f99",
+   "verdict": "skip",
+   "kind": "native check",
+   "does": "Checks that the compiled file already inside the package loads. Compiles from source only if it does not.",
+   "without": "Works from the compiled file in the package. On a platform with no prebuilt file, allow it.",
+   "review": "current",
+   "tested": {
+    "result": "works",
+    "version": "0.25.0",
+    "date": "2026-12-30",
+    "node": "22.24.0",
+    "platform": "linux-x64"
+   }
+  },
+  {
+   "name": "snyk",
+   "version": "1.1310.0",
+   "rank": 12328,
+   "downloads": 2829078,
+   "hooks": {
+    "postinstall": "node wrapper_dist/bootstrap.js exec"
+   },
+   "files": [
+    "wrapper_dist/bootstrap.js",
+    "wrapper_dist/common.js"
+   ],
+   "signals": [
+    "network",
+    "spawns",
+    "writes",
+    "environment"
+   ],
+   "fingerprint": "272e919478d801fd",
+   "verdict": "skip",
+   "kind": "download",
+   "does": "Downloads the Snyk binary.",
+   "without": "The first snyk command downloads it instead.",
+   "review": "current"
+  },
+  {
+   "name": "simple-git-hooks",
+   "version": "2.14.0",
+   "rank": 12360,
+   "downloads": 2804849,
+   "hooks": {
+    "postinstall": "node ./postinstall.js"
+   },
+   "files": [
+    "postinstall.js",
+    "simple-git-hooks.js"
+   ],
+   "signals": [
+    "spawns",
+    "writes",
+    "environment"
+   ],
+   "fingerprint": "866689a378ca01ee",
+   "verdict": "depends",
+   "kind": "git hooks",
+   "does": "Installs the Git hooks for your repository.",
+   "without": "The command works, but your hooks are not set up. Run \"npx simple-git-hooks\" once, or allow it.",
+   "review": "current",
+   "tested": {
+    "result": "works",
+    "version": "2.14.0",
+    "date": "2026-12-30",
+    "node": "22.24.0",
+    "platform": "linux-x64"
+   }
+  },
+  {
+   "name": "@pulumi/kubernetes",
+   "version": "4.35.2",
+   "rank": 12681,
+   "downloads": 2619051,
+   "hooks": {
+    "install": "node scripts/install-pulumi-plugin.js resource kubernetes 4.35.2"
+   },
+   "files": [
+    "node/index.js",
+    "node/v1/index.js",
+    "utilities.js",
+    "node/v1/runtimeClass.js",
+    "node/v1/runtimeClassList.js",
+    "node/v1/runtimeClassPatch.js",
+    "node/v1alpha1/index.js",
+    "node/v1alpha1/runtimeClass.js",
+    "node/v1alpha1/runtimeClassList.js",
+    "node/v1alpha1/runtimeClassPatch.js",
+    "node/v1beta1/index.js",
+    "node/v1beta1/runtimeClass.js",
+    "node/v1beta1/runtimeClassList.js",
+    "node/v1beta1/runtimeClassPatch.js",
+    "scripts/install-pulumi-plugin.js",
+    "resource/index.js",
+    "resource/v1/index.js",
+    "resource/v1/deviceClass.js",
+    "resource/v1/deviceClassList.js",
+    "resource/v1/deviceClassPatch.js",
+    "resource/v1/deviceTaintRule.js",
+    "resource/v1/deviceTaintRuleList.js",
+    "resource/v1/deviceTaintRulePatch.js",
+    "resource/v1/resourceClaim.js",
+    "resource/v1/resourceClaimList.js",
+    "resource/v1/resourceClaimPatch.js",
+    "resource/v1/resourceClaimTemplate.js",
+    "resource/v1/resourceClaimTemplateList.js",
+    "resource/v1/resourceClaimTemplatePatch.js",
+    "resource/v1/resourceSlice.js",
+    "resource/v1/resourceSliceList.js",
+    "resource/v1/resourceSlicePatch.js",
+    "resource/v1alpha1/index.js",
+    "resource/v1alpha1/podScheduling.js",
+    "resource/v1alpha1/podSchedulingList.js",
+    "resource/v1alpha1/podSchedulingPatch.js",
+    "resource/v1alpha1/resourceClaim.js",
+    "resource/v1alpha1/resourceClaimList.js",
+    "resource/v1alpha1/resourceClaimPatch.js",
+    "resource/v1alpha1/resourceClaimTemplate.js",
+    "resource/v1alpha1/resourceClaimTemplateList.js",
+    "resource/v1alpha1/resourceClaimTemplatePatch.js",
+    "resource/v1alpha1/resourceClass.js",
+    "resource/v1alpha1/resourceClassList.js",
+    "resource/v1alpha1/resourceClassPatch.js",
+    "resource/v1alpha2/index.js",
+    "resource/v1alpha2/podSchedulingContext.js",
+    "resource/v1alpha2/podSchedulingContextList.js",
+    "resource/v1alpha2/podSchedulingContextPatch.js",
+    "resource/v1alpha2/resourceClaim.js",
+    "resource/v1alpha2/resourceClaimList.js",
+    "resource/v1alpha2/resourceClaimParameters.js",
+    "resource/v1alpha2/resourceClaimParametersList.js",
+    "resource/v1alpha2/resourceClaimParametersPatch.js",
+    "resource/v1alpha2/resourceClaimPatch.js",
+    "resource/v1alpha2/resourceClaimTemplate.js",
+    "resource/v1alpha2/resourceClaimTemplateList.js",
+    "resource/v1alpha2/resourceClaimTemplatePatch.js",
+    "resource/v1alpha2/resourceClass.js",
+    "resource/v1alpha2/resourceClassList.js",
+    "resource/v1alpha2/resourceClassParameters.js",
+    "resource/v1alpha2/resourceClassParametersList.js",
+    "resource/v1alpha2/resourceClassParametersPatch.js",
+    "resource/v1alpha2/resourceClassPatch.js",
+    "resource/v1alpha2/resourceSlice.js",
+    "resource/v1alpha2/resourceSliceList.js",
+    "resource/v1alpha2/resourceSlicePatch.js",
+    "resource/v1alpha3/index.js",
+    "resource/v1alpha3/deviceClass.js",
+    "resource/v1alpha3/deviceClassList.js",
+    "resource/v1alpha3/deviceClassPatch.js",
+    "resource/v1alpha3/deviceTaintRule.js",
+    "resource/v1alpha3/deviceTaintRuleList.js",
+    "resource/v1alpha3/deviceTaintRulePatch.js",
+    "resource/v1alpha3/podSchedulingContext.js",
+    "resource/v1alpha3/podSchedulingContextList.js",
+    "resource/v1alpha3/podSchedulingContextPatch.js",
+    "resource/v1alpha3/resourceClaim.js",
+    "resource/v1alpha3/resourceClaimList.js",
+    "resource/v1alpha3/resourceClaimPatch.js",
+    "resource/v1alpha3/resourceClaimTemplate.js",
+    "resource/v1alpha3/resourceClaimTemplateList.js",
+    "resource/v1alpha3/resourceClaimTemplatePatch.js",
+    "resource/v1alpha3/resourcePoolStatusRequest.js",
+    "resource/v1alpha3/resourcePoolStatusRequestList.js",
+    "resource/v1alpha3/resourcePoolStatusRequestPatch.js",
+    "resource/v1alpha3/resourceSlice.js",
+    "resource/v1alpha3/resourceSlicePatch.js",
+    "resource/v1beta1/index.js",
+    "resource/v1beta1/deviceClass.js",
+    "resource/v1beta1/deviceClassList.js",
+    "resource/v1beta1/deviceClassPatch.js",
+    "resource/v1beta1/resourceClaim.js",
+    "resource/v1beta1/resourceClaimList.js",
+    "resource/v1beta1/resourceClaimPatch.js",
+    "resource/v1beta1/resourceClaimTemplate.js",
+    "resource/v1beta1/resourceClaimTemplateList.js",
+    "resource/v1beta1/resourceClaimTemplatePatch.js",
+    "resource/v1beta1/resourceSlice.js",
+    "resource/v1beta1/resourceSliceList.js",
+    "resource/v1beta1/resourceSlicePatch.js",
+    "resource/v1beta2/index.js",
+    "resource/v1beta2/deviceClass.js",
+    "resource/v1beta2/deviceClassList.js",
+    "resource/v1beta2/deviceClassPatch.js",
+    "resource/v1beta2/deviceTaintRule.js",
+    "resource/v1beta2/deviceTaintRuleList.js",
+    "resource/v1beta2/deviceTaintRulePatch.js",
+    "resource/v1beta2/resourceClaim.js",
+    "resource/v1beta2/resourceClaimList.js",
+    "resource/v1beta2/resourceClaimPatch.js",
+    "resource/v1beta2/resourceClaimTemplate.js",
+    "resource/v1beta2/resourceClaimTemplateList.js",
+    "resource/v1beta2/resourceClaimTemplatePatch.js",
+    "resource/v1beta2/resourceSlice.js",
+    "resource/v1beta2/resourceSliceList.js",
+    "resource/v1beta2/resourceSlicePatch.js"
+   ],
+   "signals": [
+    "spawns",
+    "environment"
+   ],
+   "fingerprint": "db2f65a37efd17b4",
+   "verdict": "depends",
+   "kind": "setup",
+   "does": "Runs \"pulumi plugin install\" for this provider.",
+   "without": "Pulumi normally fetches a missing plugin when you run it. Allow it for offline builds.",
+   "review": "current"
+  },
+  {
+   "name": "yo",
+   "version": "8.1.0",
+   "rank": 12696,
+   "downloads": 2610495,
+   "hooks": {
+    "postinstall": "yodoctor"
+   },
+   "files": [],
+   "signals": [],
+   "fingerprint": "b580d197ea985d05",
+   "verdict": "skip",
+   "kind": "setup",
+   "does": "Runs a diagnostic of your Yeoman setup.",
+   "without": "Nothing changes.",
+   "review": "current"
+  },
+  {
+   "name": "@openrouter/sdk",
+   "version": "1.5.291",
+   "rank": 12737,
+   "downloads": 2587703,
+   "hooks": {
+    "postinstall": "node scripts/check-types.js || true"
+   },
+   "files": [
+    "scripts/check-types.js"
+   ],
+   "signals": [
+    "environment"
+   ],
+   "fingerprint": "fb517054206501d0",
+   "verdict": "skip",
+   "kind": "guard",
+   "does": "Asks openrouter.ai for the model list and warns if the types look old.",
+   "without": "Works. You only miss the warning.",
+   "review": "current",
+   "tested": {
+    "result": "works",
+    "version": "1.5.291",
+    "date": "2026-12-30",
+    "node": "22.24.0",
+    "platform": "linux-x64"
+   }
+  },
+  {
+   "name": "autoevals",
+   "version": "0.6.2",
+   "rank": 12866,
+   "downloads": 2522225,
+   "hooks": {
+    "preinstall": "node -e \"const userAgent = process.env.npm_config_user_agent || ''; if (process.env.INIT_CWD === process.cwd() && !userAgent.includes('pnpm/')) { console.error('Use pnpm in this repo.'); process.exit(1); }\""
+   },
+   "files": [],
+   "signals": [
+    "environment"
+   ],
+   "fingerprint": "9d5e6d9d51436e5b",
+   "verdict": "skip",
+   "kind": "guard",
+   "does": "Left over from the author's own repository. It insists on pnpm there.",
+   "without": "Nothing changes.",
+   "review": "current"
+  },
+  {
+   "name": "react-lottie",
+   "version": "2.5.12",
+   "rank": 12902,
+   "downloads": 2498046,
+   "hooks": {
+    "postinstall": "node scripts/postinstall.js"
+   },
+   "files": [
+    "scripts/postinstall.js"
+   ],
+   "signals": [
+    "environment"
+   ],
+   "fingerprint": "285a847928c63b4b",
+   "verdict": "skip",
+   "kind": "message",
+   "does": "Prints a thank-you or funding message.",
+   "without": "Nothing changes.",
+   "review": "current"
+  },
+  {
+   "name": "@datadog/mobile-react-native",
+   "version": "3.14.0",
+   "rank": 12954,
+   "downloads": 2476988,
+   "hooks": {
+    "postinstall": "node scripts/replace-react-require.js # Use node to execute the script for Windows, see https://github.com/DataDog/dd-sdk-reactnative/issues/358"
+   },
+   "files": [
+    "scripts/replace-react-require.js"
+   ],
+   "signals": [
+    "writes"
+   ],
+   "fingerprint": "a6fe7e9c0beffdd3",
+   "verdict": "depends",
+   "kind": "setup",
+   "does": "Rewrites one import for React versions older than 16.14.",
+   "without": "Works on newer React. Allow it on older React.",
+   "review": "current"
+  },
+  {
+   "name": "libxmljs2",
+   "version": "0.37.0",
+   "rank": 13336,
+   "downloads": 2325611,
+   "hooks": {
+    "install": "prebuild-install || node-gyp rebuild"
+   },
+   "files": [],
+   "signals": [
+    "native build"
+   ],
+   "fingerprint": "6fa168c302acc2d3",
+   "verdict": "allow",
+   "kind": "native build",
+   "does": "Downloads a prebuilt file, or compiles one.",
+   "without": "Does not load: the compiled file is missing.",
+   "review": "current",
+   "tested": {
+    "result": "fails",
+    "version": "0.37.0",
+    "date": "2026-12-30",
+    "node": "22.24.0",
+    "platform": "linux-x64",
+    "error": "Error: Could not locate the bindings file. Tried:"
+   }
+  },
+  {
+   "name": "@depot/cli",
+   "version": "0.0.1-cli.2.103.56",
+   "rank": 13499,
+   "downloads": 2255630,
+   "hooks": {
+    "postinstall": "node install.js"
+   },
+   "files": [
+    "install.js"
+   ],
+   "signals": [
+    "network",
+    "spawns",
+    "writes",
+    "environment"
+   ],
+   "fingerprint": "d07eb4ad596271b9",
+   "verdict": "skip",
+   "kind": "speed-up",
+   "does": "Swaps the small JavaScript launcher for the real binary, so the command starts a little faster.",
+   "without": "Works through the launcher, using the binary from the optional dependency.",
+   "review": "current",
+   "tested": {
+    "result": "works",
+    "version": "0.0.1-cli.2.103.56",
+    "date": "2026-12-30",
+    "node": "22.24.0",
+    "platform": "linux-x64"
+   }
+  },
+  {
+   "name": "@percy/core",
+   "version": "1.33.2",
+   "rank": 13678,
+   "downloads": 2191382,
+   "hooks": {
+    "postinstall": "node ./post-install"
+   },
+   "files": [
+    "post-install.js",
+    "dist/install.js",
+    "dist/unzip.js"
+   ],
+   "signals": [
+    "network",
+    "spawns",
+    "writes",
+    "environment"
+   ],
+   "fingerprint": "6fa52e2094534e3a",
+   "verdict": "skip",
+   "kind": "download",
+   "does": "Downloads Percy's browser, but only if you set PERCY_POSTINSTALL_BROWSER.",
+   "without": "The script is off unless you set that variable.",
+   "review": "current"
+  },
+  {
+   "name": "detox",
+   "version": "20.51.4",
+   "rank": 13775,
+   "downloads": 2154773,
+   "hooks": {
+    "postinstall": "node scripts/postinstall.js"
+   },
+   "files": [
+    "scripts/postinstall.js",
+    "scripts/updateGradle.js",
+    "src/utils/rn-consts/rn-consts.js"
+   ],
+   "signals": [
+    "spawns",
+    "writes",
+    "environment"
+   ],
+   "fingerprint": "a237a3867303f03b",
+   "verdict": "allow",
+   "kind": "setup",
+   "does": "Builds the iOS test framework on macOS, and patches Gradle for your React Native version.",
+   "without": "Allow it on machines that run Detox tests.",
+   "review": "current"
+  },
+  {
+   "name": "stream-chat",
+   "version": "10.9.0",
+   "rank": 13878,
+   "downloads": 2122520,
+   "hooks": {
+    "postinstall": "node -e \"require('fs').existsSync('scripts/install-husky.mjs') && import('./scripts/install-husky.mjs')\""
+   },
+   "files": [],
+   "signals": [],
+   "fingerprint": "8fb931bda1b5b6ca",
+   "verdict": "skip",
+   "kind": "no-op",
+   "does": "Looks for a file that is not in the published package, so it does nothing.",
+   "without": "Nothing changes.",
+   "review": "current",
+   "tested": {
+    "result": "works",
+    "version": "10.9.0",
+    "date": "2026-12-30",
+    "node": "22.24.0",
+    "platform": "linux-x64"
+   }
+  },
+  {
+   "name": "gifsicle",
+   "version": "7.0.1",
+   "rank": 13966,
+   "downloads": 2093558,
+   "hooks": {
+    "postinstall": "node lib/install.js"
+   },
+   "files": [
+    "lib/install.js",
+    "lib/index.js"
+   ],
+   "signals": [],
+   "fingerprint": "87bf60da77a2dc16",
+   "verdict": "allow",
+   "kind": "download",
+   "does": "Fetches or compiles the image tool.",
+   "without": "The command fails: the binary is missing.",
+   "review": "current",
+   "tested": {
+    "result": "fails",
+    "version": "7.0.1",
+    "date": "2026-12-30",
+    "node": "22.24.0",
+    "platform": "linux-x64",
+    "error": "Error: Command failed: node_modules/.bin/gifsicle --version"
+   }
+  },
+  {
+   "name": "zeromq",
+   "version": "6.8.0",
+   "rank": 14070,
+   "downloads": 2056967,
+   "hooks": {
+    "install": "node ./script/install.js"
+   },
+   "files": [
+    "script/install.js",
+    "lib/load-addon.js"
+   ],
+   "signals": [
+    "spawns",
+    "environment"
+   ],
+   "fingerprint": "5f97b27ce07cd733",
+   "verdict": "skip",
+   "kind": "native check",
+   "does": "Checks for a prebuilt file and compiles with CMake if none fits.",
+   "without": "Works from the prebuilt files in the package.",
+   "review": "current",
+   "tested": {
+    "result": "works",
+    "version": "6.8.0",
+    "date": "2026-12-30",
+    "node": "22.24.0",
+    "platform": "linux-x64"
+   }
+  },
+  {
+   "name": "optipng-bin",
+   "version": "9.0.0",
+   "rank": 14170,
+   "downloads": 2023593,
+   "hooks": {
+    "postinstall": "node lib/install.js"
+   },
+   "files": [
+    "lib/install.js",
+    "lib/index.js"
+   ],
+   "signals": [],
+   "fingerprint": "799afe175f8f53c4",
+   "verdict": "allow",
+   "kind": "download",
+   "does": "Fetches or compiles the image tool.",
+   "without": "The command fails: the binary is missing.",
+   "review": "current",
+   "tested": {
+    "result": "fails",
+    "version": "9.0.0",
+    "date": "2026-12-30",
+    "node": "22.24.0",
+    "platform": "linux-x64",
+    "error": "Error: Command failed: node_modules/.bin/optipng --version"
+   }
+  },
+  {
+   "name": "deasync",
+   "version": "0.1.33",
+   "rank": 14184,
+   "downloads": 2017422,
+   "hooks": {
+    "install": "node ./build.js"
+   },
+   "files": [
+    "build.js"
+   ],
+   "signals": [
+    "spawns",
+    "writes"
+   ],
+   "fingerprint": "cd4b7e29a63040b5",
+   "verdict": "skip",
+   "kind": "native check",
+   "does": "Checks that the compiled file already inside the package loads. Compiles from source only if it does not.",
+   "without": "Works from the compiled file in the package. On a platform with no prebuilt file, allow it.",
+   "review": "current",
+   "tested": {
+    "result": "works",
+    "version": "0.1.33",
+    "date": "2026-12-30",
+    "node": "22.24.0",
+    "platform": "linux-x64"
+   }
+  },
+  {
+   "name": "svelte-preprocess",
+   "version": "6.0.6",
+   "rank": 14195,
+   "downloads": 2011211,
+   "hooks": {
+    "postinstall": "echo \"[svelte-preprocess] Don't forget to install the preprocessors packages that will be used: sass, stylus, less, postcss & postcss-load-config, coffeescript, pug, etc...\""
+   },
+   "files": [],
+   "signals": [],
+   "fingerprint": "63c2e9500da4837a",
+   "verdict": "skip",
+   "kind": "message",
+   "does": "Prints a deprecation or setup notice.",
+   "without": "Nothing changes.",
+   "review": "current",
+   "tested": {
+    "result": "works",
+    "version": "6.0.6",
+    "date": "2026-12-30",
+    "node": "22.24.0",
+    "platform": "linux-x64"
+   }
+  },
+  {
+   "name": "@whiskeysockets/baileys",
+   "version": "7.3.1",
+   "rank": 14228,
+   "downloads": 1995223,
+   "hooks": {
+    "preinstall": "node ./engine-requirements.js"
+   },
+   "files": [
+    "engine-requirements.js"
+   ],
+   "signals": [],
+   "fingerprint": "f7f6abbe67f5ca6f",
+   "verdict": "skip",
+   "kind": "guard",
+   "does": "Checks your Node.js version and stops if it is too old.",
+   "without": "Nothing changes on a supported Node.js.",
+   "review": "current"
+  },
+  {
+   "name": "ttf2woff2",
+   "version": "8.0.1",
+   "rank": 14317,
+   "downloads": 1967649,
+   "hooks": {
+    "install": "node install/try-build.js"
+   },
+   "files": [
+    "install/try-build.js"
+   ],
+   "signals": [
+    "spawns",
+    "writes"
+   ],
+   "fingerprint": "0432933e434107cc",
+   "verdict": "skip",
+   "kind": "speed-up",
+   "does": "Tries to compile a native converter.",
+   "without": "Falls back to WebAssembly or JavaScript.",
+   "review": "current",
+   "tested": {
+    "result": "works",
+    "version": "8.0.1",
+    "date": "2026-12-30",
+    "node": "22.24.0",
+    "platform": "linux-x64"
+   }
+  },
+  {
+   "name": "@azure/msal-node-extensions",
+   "version": "5.6.5",
+   "rank": 14469,
+   "downloads": 1922715,
+   "hooks": {
+    "install": "exit 0"
+   },
+   "files": [],
+   "signals": [],
+   "fingerprint": "b49c6974181964bb",
+   "verdict": "skip",
+   "kind": "no-op",
+   "does": "Does nothing.",
+   "without": "Nothing changes.",
+   "review": "current"
+  },
+  {
+   "name": "web3-shh",
+   "version": "1.10.3",
+   "rank": 14498,
+   "downloads": 1914968,
+   "hooks": {
+    "postinstall": "echo \"WARNING: the web3-shh api will be deprecated in the next version\""
+   },
+   "files": [],
+   "signals": [],
+   "fingerprint": "cbef8b75b095f34b",
+   "verdict": "skip",
+   "kind": "message",
+   "does": "Prints a deprecation or setup notice.",
+   "without": "Nothing changes.",
+   "review": "current",
+   "tested": {
+    "result": "works",
+    "version": "1.10.3",
+    "date": "2026-12-30",
+    "node": "22.24.0",
+    "platform": "linux-x64"
+   }
+  },
+  {
+   "name": "web3-bzz",
+   "version": "1.10.3",
+   "rank": 14520,
+   "downloads": 1908156,
+   "hooks": {
+    "postinstall": "echo \"WARNING: the web3-bzz api will be deprecated in the next version\""
+   },
+   "files": [],
+   "signals": [],
+   "fingerprint": "6569408a58e26c66",
+   "verdict": "skip",
+   "kind": "message",
+   "does": "Prints a deprecation or setup notice.",
+   "without": "Nothing changes.",
+   "review": "current",
+   "tested": {
+    "result": "works",
+    "version": "1.10.3",
+    "date": "2026-12-30",
+    "node": "22.24.0",
+    "platform": "linux-x64"
+   }
+  },
+  {
+   "name": "@embedded-postgres/linux-x64",
+   "version": "19.0.0-beta.20",
+   "rank": 14586,
+   "downloads": 1889443,
+   "hooks": {
+    "postinstall": "node scripts/hydrate-symlinks.js"
+   },
+   "files": [
+    "scripts/hydrate-symlinks.js"
+   ],
+   "signals": [
+    "writes"
+   ],
+   "fingerprint": "6b6980465c6b598d",
+   "verdict": "allow",
+   "kind": "setup",
+   "does": "Recreates the links between PostgreSQL's library files.",
+   "without": "The server cannot find its libraries.",
+   "review": "current",
+   "tested": {
+    "result": "fails",
+    "version": "19.0.0-beta.20",
+    "date": "2026-12-30",
+    "node": "22.24.0",
+    "platform": "linux-x64",
+    "error": "Error: Command failed: node_modules/@embedded-postgres/linux-x64/native/bin/postgres --version"
+   }
+  },
+  {
+   "name": "phantomjs-prebuilt",
+   "version": "2.1.16",
+   "rank": 14770,
+   "downloads": 1832512,
+   "deprecated": true,
+   "hooks": {
+    "install": "node install.js"
+   },
+   "files": [
+    "install.js",
+    "lib/phantomjs.js",
+    "lib/util.js"
+   ],
+   "signals": [
+    "network",
+    "spawns",
+    "writes",
+    "environment"
+   ],
+   "fingerprint": "9e68fbe204bf178d",
+   "verdict": "allow",
+   "kind": "download",
+   "does": "Downloads the binary.",
+   "without": "The command fails: the binary is missing.",
+   "review": "current"
+  },
+  {
+   "name": "pprof",
+   "version": "5.0.0",
+   "rank": 14876,
+   "downloads": 1795666,
+   "hooks": {
+    "install": "node-gyp rebuild"
+   },
+   "files": [],
+   "signals": [
+    "native build"
+   ],
+   "fingerprint": "6d600ac03f2558aa",
+   "verdict": "allow",
+   "kind": "native build",
+   "does": "Compiles the add-on on your machine.",
+   "without": "Does not load: the compiled file is missing.",
+   "review": "current",
+   "tested": {
+    "result": "fails",
+    "version": "5.0.0",
+    "date": "2026-12-30",
+    "node": "22.24.0",
+    "platform": "linux-x64",
+    "error": "Error: Could not locate the bindings file. Tried:"
+   }
+  },
+  {
+   "name": "@deepseek-ai/dsh-subprocess-local",
+   "version": "0.4.0-rc.2",
+   "rank": 15023,
+   "downloads": 1753283,
+   "hooks": {
+    "postinstall": "node scripts/ensure-spawn-helper.mjs"
+   },
+   "files": [
+    "scripts/ensure-spawn-helper.mjs"
+   ],
+   "signals": [
+    "writes"
+   ],
+   "fingerprint": "7ee4401b82050768",
+   "verdict": "unsettled",
+   "kind": "setup",
+   "does": "Makes a terminal helper executable.",
+   "without": "Not tested yet.",
+   "review": "current"
+  },
+  {
+   "name": "@fastly/js-compute",
+   "version": "4.4.2",
+   "rank": 15214,
+   "downloads": 1703257,
+   "hooks": {
+    "postinstall": "node scripts/install-wasmtime.js"
+   },
+   "files": [
+    "scripts/install-wasmtime.js"
+   ],
+   "signals": [
+    "network",
+    "writes",
+    "environment"
+   ],
+   "fingerprint": "f1c20ef4b5a98709",
+   "verdict": "unsettled",
+   "kind": "download",
+   "does": "Downloads Wasmtime.",
+   "without": "Not tested yet.",
+   "review": "current"
+  },
+  {
+   "name": "plyr",
+   "version": "3.8.5",
+   "rank": 15443,
+   "downloads": 1658466,
+   "deprecated": true,
+   "hooks": {
+    "preinstall": "npx only-allow pnpm"
+   },
+   "files": [],
+   "signals": [],
+   "fingerprint": "7e8d52b8a76961ff",
+   "verdict": "skip",
+   "kind": "guard",
+   "does": "Left over from the author's own repository. It insists on pnpm there.",
+   "without": "Nothing changes.",
+   "review": "current"
+  },
+  {
+   "name": "unicode-animations",
+   "version": "1.0.3",
+   "rank": 15608,
+   "downloads": 1614965,
+   "hooks": {
+    "postinstall": "node scripts/postinstall.cjs"
+   },
+   "files": [
+    "scripts/postinstall.cjs"
+   ],
+   "signals": [
+    "environment"
+   ],
+   "fingerprint": "0c9b9af9fd61f3e8",
+   "verdict": "skip",
+   "kind": "message",
+   "does": "Prints a thank-you or funding message.",
+   "without": "Nothing changes.",
+   "review": "current"
+  },
+  {
+   "name": "@zowe/secrets-for-zowe-sdk",
+   "version": "8.44.3",
+   "rank": 15712,
+   "downloads": 1587305,
+   "hooks": {
+    "install": "node scripts/prebuildCheck.js || npm run rebuild"
+   },
+   "files": [
+    "scripts/prebuildCheck.js"
+   ],
+   "signals": [],
+   "fingerprint": "8a2c05330f050130",
+   "verdict": "skip",
+   "kind": "native check",
+   "does": "Checks that the compiled file already inside the package loads. Compiles from source only if it does not.",
+   "without": "Works from the compiled file in the package. On a platform with no prebuilt file, allow it.",
+   "review": "current"
+  },
+  {
+   "name": "pre-commit",
+   "version": "2.0.0",
+   "rank": 15733,
+   "downloads": 1581192,
+   "hooks": {
+    "install": "node install.js"
+   },
+   "files": [
+    "install.js"
+   ],
+   "signals": [
+    "writes"
+   ],
+   "fingerprint": "242bed767ca4d213",
+   "verdict": "depends",
+   "kind": "git hooks",
+   "does": "Installs a pre-commit Git hook.",
+   "without": "Your pre-commit hook is not set up.",
+   "review": "current"
+  },
+  {
+   "name": "yorkie",
+   "version": "2.0.0",
+   "rank": 15752,
+   "downloads": 1577701,
+   "hooks": {
+    "install": "node bin/install.js"
+   },
+   "files": [
+    "bin/install.js",
+    "src/install.js",
+    "src/utils/find-parent.js",
+    "src/utils/find-hooks-dir.js",
+    "src/utils/get-hook-script.js",
+    "src/utils/is.js"
+   ],
+   "signals": [
+    "writes",
+    "environment"
+   ],
+   "fingerprint": "a62ed6f6add30462",
+   "verdict": "depends",
+   "kind": "git hooks",
+   "does": "Installs a pre-commit Git hook.",
+   "without": "Your pre-commit hook is not set up.",
+   "review": "current"
+  },
+  {
+   "name": "@carbon/icon-helpers",
+   "version": "10.87.0",
+   "rank": 15785,
+   "downloads": 1569210,
+   "hooks": {
+    "postinstall": "ibmtelemetry --config=telemetry.yml"
+   },
+   "files": [],
+   "signals": [],
+   "fingerprint": "dcdd3519e755fae3",
+   "verdict": "skip",
+   "kind": "telemetry",
+   "does": "Sends IBM a usage report about how your project uses the package.",
+   "without": "Nothing changes, and the report is not sent.",
+   "review": "current"
+  },
+  {
+   "name": "zlib",
+   "version": "1.0.5",
+   "rank": 15857,
+   "downloads": 1550067,
+   "hooks": {
+    "preinstall": "node-waf clean || true; node-waf configure build"
+   },
+   "files": [
+    "configure"
+   ],
+   "signals": [],
+   "fingerprint": "08dc2043aed055d4",
+   "verdict": "unsettled",
+   "kind": "native build",
+   "does": "Builds with a tool that Node.js dropped years ago.",
+   "without": "Not tested. Node.js has zlib built in, so you probably want to remove this package.",
+   "review": "current"
+  },
+  {
+   "name": "inngest-cli",
+   "version": "1.60.0",
+   "rank": 15880,
+   "downloads": 1543003,
+   "hooks": {
+    "postinstall": "node postinstall.js"
+   },
+   "files": [
+    "postinstall.js"
+   ],
+   "signals": [
+    "network",
+    "environment"
+   ],
+   "fingerprint": "59c87a23dff8b3ca",
+   "verdict": "allow",
+   "kind": "download",
+   "does": "Downloads the binary.",
+   "without": "The command fails: the binary is missing.",
+   "review": "current"
+  },
+  {
+   "name": "@tsparticles/engine",
+   "version": "4.6.0",
+   "rank": 15904,
+   "downloads": 1536075,
+   "hooks": {
+    "install": "node ./scripts/install.js"
+   },
+   "files": [
+    "scripts/install.js"
+   ],
+   "signals": [
+    "environment"
+   ],
+   "fingerprint": "7a5e715897601a4f",
+   "verdict": "skip",
+   "kind": "guard",
+   "does": "Looks for packages that clash, then warns you or stops the install.",
+   "without": "Works. You only miss the warning.",
+   "review": "current",
+   "tested": {
+    "result": "works",
+    "version": "4.6.0",
+    "date": "2026-12-30",
+    "node": "22.24.0",
+    "platform": "linux-x64"
+   }
+  },
+  {
+   "name": "@carbon/icons-react",
+   "version": "11.94.0",
+   "rank": 15905,
+   "downloads": 1536036,
+   "hooks": {
+    "postinstall": "ibmtelemetry --config=telemetry.yml"
+   },
+   "files": [],
+   "signals": [],
+   "fingerprint": "dcdd3519e755fae3",
+   "verdict": "skip",
+   "kind": "telemetry",
+   "does": "Sends IBM a usage report about how your project uses the package.",
+   "without": "Nothing changes, and the report is not sent.",
+   "review": "current"
+  },
+  {
+   "name": "@salesforce/cli",
+   "version": "2.162.7",
+   "rank": 16031,
+   "downloads": 1498787,
+   "hooks": {
+    "preinstall": "node ./scripts/preinstall.js"
+   },
+   "files": [
+    "scripts/preinstall.js"
+   ],
+   "signals": [
+    "spawns"
+   ],
+   "fingerprint": "7e80ba28a66de2bc",
+   "verdict": "skip",
+   "kind": "guard",
+   "does": "Stops the install if an old Salesforce command line is present.",
+   "without": "Nothing changes on a clean machine.",
+   "review": "current"
+  },
+  {
+   "name": "@livekit/local-inference",
+   "version": "0.3.2",
+   "rank": 16124,
+   "downloads": 1478105,
+   "hooks": {
+    "install": "node -e \"\""
+   },
+   "files": [],
+   "signals": [],
+   "fingerprint": "19dd708d040494d1",
+   "verdict": "skip",
+   "kind": "no-op",
+   "does": "Does nothing.",
+   "without": "Nothing changes.",
+   "review": "current"
+  },
+  {
+   "name": "@heroui/shared-utils",
+   "version": "2.1.12",
+   "rank": 16172,
+   "downloads": 1471834,
+   "hooks": {
+    "postinstall": "node -e \"try{require('./scripts/postinstall.js')}catch(e){}\""
+   },
+   "files": [
+    "scripts/postinstall.js"
+   ],
+   "signals": [
+    "writes"
+   ],
+   "fingerprint": "79eb1e101f24f89a",
+   "verdict": "depends",
+   "kind": "setup",
+   "does": "Swaps in different files if you use React 18 with Next.js older than 15.",
+   "without": "Works as published for every other setup. On React 18 with an older Next.js, allow it.",
+   "review": "current",
+   "tested": {
+    "result": "works",
+    "version": "2.1.12",
+    "date": "2026-12-30",
+    "node": "22.24.0",
+    "platform": "linux-x64"
+   }
+  },
+  {
+   "name": "free-email-domains",
+   "version": "1.16.51",
+   "rank": 16394,
+   "downloads": 1427648,
+   "hooks": {
+    "postinstall": "node scripts/postinstall.mjs"
+   },
+   "files": [
+    "scripts/postinstall.mjs",
+    "scripts/domains.mjs",
+    "scripts/sources.mjs"
+   ],
+   "signals": [
+    "network",
+    "writes"
+   ],
+   "fingerprint": "16daecb1d74c0c02",
+   "verdict": "skip",
+   "kind": "download",
+   "does": "Refreshes the list of domains from the internet.",
+   "without": "You get the list as it was published.",
+   "review": "current",
+   "tested": {
+    "result": "works",
+    "version": "1.16.50",
+    "date": "2026-12-30",
+    "node": "22.24.0",
+    "platform": "linux-x64"
+   }
+  },
+  {
+   "name": "jpegtran-bin",
+   "version": "7.0.0",
+   "rank": 16451,
+   "downloads": 1416712,
+   "hooks": {
+    "postinstall": "node lib/install.js"
+   },
+   "files": [
+    "lib/install.js",
+    "lib/index.js"
+   ],
+   "signals": [],
+   "fingerprint": "c36763bff4e944ec",
+   "verdict": "allow",
+   "kind": "download",
+   "does": "Fetches or compiles the image tool.",
+   "without": "The command fails: the binary is missing.",
+   "review": "current",
+   "tested": {
+    "result": "fails",
+    "version": "7.0.0",
+    "date": "2026-12-30",
+    "node": "22.24.0",
+    "platform": "linux-x64",
+    "error": "Error: Command failed: node_modules/.bin/jpegtran -version"
+   }
+  },
+  {
+   "name": "kerberos",
+   "version": "8.0.0",
+   "rank": 16459,
+   "downloads": 1416031,
+   "hooks": {
+    "install": "prebuild-install --runtime napi || node-gyp rebuild"
+   },
+   "files": [],
+   "signals": [
+    "native build"
+   ],
+   "fingerprint": "d6ede3828c6b39b8",
+   "verdict": "allow",
+   "kind": "native build",
+   "does": "Downloads a prebuilt file, or compiles one.",
+   "without": "Does not load: the compiled file is missing.",
+   "review": "current",
+   "tested": {
+    "result": "fails",
+    "version": "8.0.0",
+    "date": "2026-12-30",
+    "node": "22.24.0",
+    "platform": "linux-x64",
+    "error": "Error: Cannot find module '../build/Debug/kerberos.node'"
+   }
+  },
+  {
+   "name": "sse4_crc32",
+   "version": "7.0.0",
+   "rank": 16487,
+   "downloads": 1410976,
+   "hooks": {
+    "install": "node-gyp rebuild"
+   },
+   "files": [],
+   "signals": [
+    "native build"
+   ],
+   "fingerprint": "6d600ac03f2558aa",
+   "verdict": "allow",
+   "kind": "native build",
+   "does": "Compiles the add-on on your machine.",
+   "without": "Does not load: the compiled file is missing.",
+   "review": "current"
+  },
+  {
+   "name": "netlify",
+   "version": "27.33.0",
+   "rank": 16583,
+   "downloads": 1388393,
+   "hooks": {
+    "postinstall": "node ./scripts/postinstall.js"
+   },
+   "files": [
+    "scripts/postinstall.js",
+    "dist/commands/index.js",
+    "dist/commands/base-command.js",
+    "dist/utils/object-utilities.js",
+    "dist/lib/http-agent.js",
+    "dist/lib/secure-storage.js",
+    "dist/utils/command-helpers.js",
+    "dist/utils/command-error-handler.js",
+    "dist/utils/exit-codes.js",
+    "dist/utils/frameworks-api.js",
+    "dist/utils/get-site.js",
+    "dist/utils/init/agent-skills-refresh.js",
+    "dist/utils/local-api-test-opts.js",
+    "dist/utils/login-url.js",
+    "dist/utils/open-browser.js",
+    "dist/utils/scripted-commands.js",
+    "dist/utils/telemetry/index.js",
+    "dist/commands/main.js",
+    "dist/utils/execa.js",
+    "dist/utils/get-cli-package-json.js",
+    "dist/utils/nodejs-compile-cache.js",
+    "dist/commands/agents/index.js",
+    "dist/commands/api/index.js",
+    "dist/commands/claim/index.js",
+    "dist/commands/blobs/blobs.js",
+    "dist/commands/build/index.js",
+    "dist/commands/clone/index.js",
+    "dist/commands/create/index.js",
+    "dist/commands/curl/index.js",
+    "dist/commands/completion/index.js",
+    "dist/commands/deploy/index.js",
+    "dist/commands/dev/index.js",
+    "dist/commands/dev-exec/index.js",
+    "dist/commands/env/index.js",
+    "dist/commands/functions/index.js",
+    "dist/commands/git-credential/index.js",
+    "dist/commands/init/index.js",
+    "dist/commands/link/index.js",
+    "dist/commands/login/index.js",
+    "dist/commands/logout/index.js",
+    "dist/commands/logs/index.js",
+    "dist/commands/open/index.js",
+    "dist/commands/recipes/index.js",
+    "dist/commands/serve/index.js",
+    "dist/commands/sites/index.js",
+    "dist/commands/status/index.js",
+    "dist/commands/switch/index.js",
+    "dist/commands/teams/index.js",
+    "dist/commands/unlink/index.js",
+    "dist/commands/watch/index.js",
+    "dist/commands/database/index.js",
+    "dist/lib/completion/index.js",
+    "dist/lib/completion/generate-autocompletion.js",
+    "dist/lib/completion/constants.js"
+   ],
+   "signals": [
+    "writes",
+    "environment"
+   ],
+   "fingerprint": "29b205a297bcab13",
+   "verdict": "skip",
+   "kind": "message",
+   "does": "Prints a welcome message and next steps.",
+   "without": "The command line works. You only miss the message.",
+   "review": "current"
+  },
+  {
+   "name": "@railway/cli",
+   "version": "5.91.2",
+   "rank": 16593,
+   "downloads": 1386330,
+   "hooks": {
+    "postinstall": "node ./npm-install/postinstall.js"
+   },
+   "files": [
+    "npm-install/postinstall.js",
+    "npm-install/config.js"
+   ],
+   "signals": [
+    "network",
+    "writes"
+   ],
+   "fingerprint": "76fee137cd07e35e",
+   "verdict": "allow",
+   "kind": "download",
+   "does": "Downloads the binary.",
+   "without": "The command fails: the binary is missing.",
+   "review": "current",
+   "tested": {
+    "result": "fails",
+    "version": "5.91.2",
+    "date": "2026-12-30",
+    "node": "22.24.0",
+    "platform": "linux-x64",
+    "error": "Error: Command failed: node_modules/.bin/railway --version"
+   }
+  },
+  {
+   "name": "@launchql/protobufjs",
+   "version": "7.2.6",
+   "rank": 16616,
+   "downloads": 1381189,
+   "hooks": {
+    "postinstall": "node scripts/postinstall"
+   },
+   "files": [
+    "scripts/postinstall.js"
+   ],
+   "signals": [],
+   "fingerprint": "565ce2cc1e748964",
+   "verdict": "skip",
+   "kind": "setup",
+   "does": "Copies the protobufjs command-line folder and checks version ranges.",
+   "without": "The library works.",
+   "review": "current"
+  },
+  {
+   "name": "@vaadin/vaadin-usage-statistics",
+   "version": "2.1.3",
+   "rank": 16629,
+   "downloads": 1376885,
+   "hooks": {
+    "postinstall": "node check.cjs"
+   },
+   "files": [
+    "check.cjs",
+    "vaadin-usage-statistics-collect.js"
+   ],
+   "signals": [
+    "writes",
+    "environment"
+   ],
+   "fingerprint": "e9cd7c13d863e062",
+   "verdict": "depends",
+   "kind": "telemetry",
+   "does": "Checks whether your project opted out of Vaadin usage statistics, and swaps in an empty file if so.",
+   "without": "The opt-out in package.json is not applied. Allow it if you rely on that opt-out.",
+   "review": "current"
+  },
+  {
+   "name": "netlify-cli",
+   "version": "27.33.0",
+   "rank": 16682,
+   "downloads": 1367893,
+   "hooks": {
+    "postinstall": "node ./scripts/postinstall.js"
+   },
+   "files": [
+    "scripts/postinstall.js",
+    "dist/commands/index.js",
+    "dist/commands/base-command.js",
+    "dist/utils/object-utilities.js",
+    "dist/lib/http-agent.js",
+    "dist/lib/secure-storage.js",
+    "dist/utils/command-helpers.js",
+    "dist/utils/command-error-handler.js",
+    "dist/utils/exit-codes.js",
+    "dist/utils/frameworks-api.js",
+    "dist/utils/get-site.js",
+    "dist/utils/init/agent-skills-refresh.js",
+    "dist/utils/local-api-test-opts.js",
+    "dist/utils/login-url.js",
+    "dist/utils/open-browser.js",
+    "dist/utils/scripted-commands.js",
+    "dist/utils/telemetry/index.js",
+    "dist/commands/main.js",
+    "dist/utils/execa.js",
+    "dist/utils/get-cli-package-json.js",
+    "dist/utils/nodejs-compile-cache.js",
+    "dist/commands/agents/index.js",
+    "dist/commands/api/index.js",
+    "dist/commands/claim/index.js",
+    "dist/commands/blobs/blobs.js",
+    "dist/commands/build/index.js",
+    "dist/commands/clone/index.js",
+    "dist/commands/create/index.js",
+    "dist/commands/curl/index.js",
+    "dist/commands/completion/index.js",
+    "dist/commands/deploy/index.js",
+    "dist/commands/dev/index.js",
+    "dist/commands/dev-exec/index.js",
+    "dist/commands/env/index.js",
+    "dist/commands/functions/index.js",
+    "dist/commands/git-credential/index.js",
+    "dist/commands/init/index.js",
+    "dist/commands/link/index.js",
+    "dist/commands/login/index.js",
+    "dist/commands/logout/index.js",
+    "dist/commands/logs/index.js",
+    "dist/commands/open/index.js",
+    "dist/commands/recipes/index.js",
+    "dist/commands/serve/index.js",
+    "dist/commands/sites/index.js",
+    "dist/commands/status/index.js",
+    "dist/commands/switch/index.js",
+    "dist/commands/teams/index.js",
+    "dist/commands/unlink/index.js",
+    "dist/commands/watch/index.js",
+    "dist/commands/database/index.js",
+    "dist/lib/completion/index.js",
+    "dist/lib/completion/generate-autocompletion.js",
+    "dist/lib/completion/constants.js"
+   ],
+   "signals": [
+    "writes",
+    "environment"
+   ],
+   "fingerprint": "29b205a297bcab13",
+   "verdict": "skip",
+   "kind": "message",
+   "does": "Prints a welcome message and next steps.",
+   "without": "The command line works. You only miss the message.",
+   "review": "current"
+  },
+  {
+   "name": "@playwright/browser-webkit",
+   "version": "1.66.1",
+   "rank": 16713,
+   "downloads": 1360839,
+   "hooks": {
+    "install": "node install.js"
+   },
+   "files": [
+    "install.js"
+   ],
+   "signals": [],
+   "fingerprint": "bf646c555e86a2da",
+   "verdict": "depends",
+   "kind": "download",
+   "does": "Downloads the browser.",
+   "without": "You get no browser. Skip it if you run \"npx playwright install\" yourself.",
+   "review": "current"
+  },
+  {
+   "name": "@ibm/plex",
+   "version": "6.4.1",
+   "rank": 16865,
+   "downloads": 1330703,
+   "hooks": {
+    "postinstall": "ibmtelemetry --config=telemetry.yml"
+   },
+   "files": [],
+   "signals": [],
+   "fingerprint": "dcdd3519e755fae3",
+   "verdict": "skip",
+   "kind": "telemetry",
+   "does": "Sends IBM a usage report about how your project uses the package.",
+   "without": "Nothing changes, and the report is not sent.",
+   "review": "current"
+  },
+  {
+   "name": "pngquant-bin",
+   "version": "9.0.0",
+   "rank": 16899,
+   "downloads": 1324384,
+   "hooks": {
+    "postinstall": "node lib/install.js"
+   },
+   "files": [
+    "lib/install.js",
+    "lib/index.js"
+   ],
+   "signals": [],
+   "fingerprint": "64f02684a82864ba",
+   "verdict": "allow",
+   "kind": "download",
+   "does": "Fetches or compiles the image tool.",
+   "without": "The command fails: the binary is missing.",
+   "review": "current",
+   "tested": {
+    "result": "fails",
+    "version": "9.0.0",
+    "date": "2026-12-30",
+    "node": "22.24.0",
+    "platform": "linux-x64",
+    "error": "Error: Command failed: node_modules/.bin/pngquant --version"
+   }
+  },
+  {
+   "name": "@ffprobe-installer/linux-x64",
+   "version": "5.2.0",
+   "rank": 16920,
+   "downloads": 1317346,
+   "hooks": {
+    "postinstall": "chmod u+x ffprobe"
+   },
+   "files": [],
+   "signals": [
+    "writes"
+   ],
+   "fingerprint": "14fc1ce3a6bd57d0",
+   "verdict": "unsettled",
+   "kind": "setup",
+   "does": "Makes the bundled binary executable.",
+   "without": "Not tested yet.",
+   "review": "current"
+  },
+  {
+   "name": "gatsby-cli",
+   "version": "5.16.1",
+   "rank": 17200,
+   "downloads": 1253368,
+   "hooks": {
+    "postinstall": "node scripts/postinstall.js"
+   },
+   "files": [
+    "scripts/postinstall.js"
+   ],
+   "signals": [
+    "environment"
+   ],
+   "fingerprint": "f3b89292474d027f",
+   "verdict": "skip",
+   "kind": "message",
+   "does": "Prints a thank-you or funding message.",
+   "without": "Nothing changes.",
+   "review": "current"
+  },
+  {
+   "name": "appium-ios-tuntap",
+   "version": "3.1.3",
+   "rank": 17219,
+   "downloads": 1249006,
+   "hooks": {
+    "install": "node-gyp-build"
+   },
+   "files": [],
+   "signals": [
+    "native build"
+   ],
+   "fingerprint": "cac6fd22c1521f99",
+   "verdict": "skip",
+   "kind": "native check",
+   "does": "Checks that the compiled file already inside the package loads. Compiles from source only if it does not.",
+   "without": "Works from the compiled file in the package. On a platform with no prebuilt file, allow it.",
+   "review": "current"
+  },
+  {
+   "name": "@aws-amplify/cli",
+   "version": "14.7.0",
+   "rank": 17250,
+   "downloads": 1244513,
+   "hooks": {
+    "postinstall": "node ./lib/install.js || echo \"failed to install amplify binary\""
+   },
+   "files": [
+    "lib/install.js"
+   ],
+   "signals": [],
+   "fingerprint": "9ce62665a77e73da",
+   "verdict": "allow",
+   "kind": "download",
+   "does": "Downloads the binary.",
+   "without": "The command fails: the binary is missing.",
+   "review": "current"
+  },
+  {
+   "name": "mongodb-client-encryption",
+   "version": "8.0.0",
+   "rank": 17342,
+   "downloads": 1228645,
+   "hooks": {
+    "install": "prebuild-install --runtime napi || node-gyp rebuild"
+   },
+   "files": [],
+   "signals": [
+    "native build"
+   ],
+   "fingerprint": "d6ede3828c6b39b8",
+   "verdict": "allow",
+   "kind": "native build",
+   "does": "Downloads a prebuilt file, or compiles one.",
+   "without": "Does not load: the compiled file is missing.",
+   "review": "current",
+   "tested": {
+    "result": "fails",
+    "version": "8.0.0",
+    "date": "2026-12-30",
+    "node": "22.24.0",
+    "platform": "linux-x64",
+    "error": "Error: Cannot find module '../build/Debug/mongocrypt.node'"
+   }
+  },
+  {
+   "name": "@github/keytar",
+   "version": "7.10.6",
+   "rank": 17395,
+   "downloads": 1218431,
+   "deprecated": true,
+   "hooks": {
+    "install": "node script/install.js || npm run build"
+   },
+   "files": [
+    "script/install.js"
+   ],
+   "signals": [
+    "writes"
+   ],
+   "fingerprint": "0cc33b87c5a3f29c",
+   "verdict": "allow",
+   "kind": "native build",
+   "does": "Copies or compiles the add-on into place.",
+   "without": "Does not load until the file is in place.",
+   "review": "current"
+  },
+  {
+   "name": "gatsby",
+   "version": "5.16.2",
+   "rank": 17471,
+   "downloads": 1209260,
+   "hooks": {
+    "postinstall": "node scripts/postinstall.js"
+   },
+   "files": [
+    "scripts/postinstall.js",
+    "dist/utils/get-latest-gatsby-files.js",
+    "dist/bootstrap/prefer-default.js"
+   ],
+   "signals": [
+    "network",
+    "writes",
+    "environment"
+   ],
+   "fingerprint": "e35319bba83de824",
+   "verdict": "skip",
+   "kind": "download",
+   "does": "Refreshes Gatsby's list of APIs and adapters.",
+   "without": "You get the list as it was published.",
+   "review": "current"
+  },
+  {
+   "name": "libpq",
+   "version": "1.11.0",
+   "rank": 17718,
+   "downloads": 1163663,
+   "hooks": {
+    "install": "node-gyp rebuild"
+   },
+   "files": [],
+   "signals": [
+    "native build"
+   ],
+   "fingerprint": "6d600ac03f2558aa",
+   "verdict": "allow",
+   "kind": "native build",
+   "does": "Compiles the add-on on your machine.",
+   "without": "Does not load: the compiled file is missing.",
+   "review": "current",
+   "tested": {
+    "result": "fails",
+    "version": "1.11.0",
+    "date": "2026-12-30",
+    "node": "22.24.0",
+    "platform": "linux-x64",
+    "error": "Error: Could not locate the bindings file. Tried:"
+   }
+  },
+  {
+   "name": "@pulumi/aws-native",
+   "version": "1.89.0",
+   "rank": 17742,
+   "downloads": 1159412,
+   "hooks": {
+    "install": "node scripts/install-pulumi-plugin.js resource aws-native 1.89.0"
+   },
+   "files": [
+    "scripts/install-pulumi-plugin.js"
+   ],
+   "signals": [
+    "spawns"
+   ],
+   "fingerprint": "453890ae1040dfb8",
+   "verdict": "depends",
+   "kind": "setup",
+   "does": "Runs \"pulumi plugin install\" for this provider.",
+   "without": "Pulumi normally fetches a missing plugin when you run it. Allow it for offline builds.",
+   "review": "current"
+  },
+  {
+   "name": "@sap/hana-client",
+   "version": "2.31.22",
+   "rank": 17960,
+   "downloads": 1124105,
+   "hooks": {
+    "install": "node checkbuild.js"
+   },
+   "files": [
+    "checkbuild.js"
+   ],
+   "signals": [
+    "environment"
+   ],
+   "fingerprint": "d524540d8e9538b3",
+   "verdict": "skip",
+   "kind": "native check",
+   "does": "Checks that the bundled driver loads.",
+   "without": "The compiled files are already in the package.",
+   "review": "current"
+  },
+  {
+   "name": "mozjpeg",
+   "version": "8.0.0",
+   "rank": 18086,
+   "downloads": 1106062,
+   "hooks": {
+    "postinstall": "node lib/install.js"
+   },
+   "files": [
+    "lib/install.js",
+    "lib/index.js"
+   ],
+   "signals": [],
+   "fingerprint": "8a054fa5003df6f5",
+   "verdict": "allow",
+   "kind": "download",
+   "does": "Fetches or compiles the image tool.",
+   "without": "The command fails: the binary is missing.",
+   "review": "current",
+   "tested": {
+    "result": "fails",
+    "version": "8.0.0",
+    "date": "2026-12-30",
+    "node": "22.24.0",
+    "platform": "linux-x64",
+    "error": "Error: Command failed: node_modules/.bin/mozjpeg -version"
+   }
+  },
+  {
+   "name": "@modelcontextprotocol/inspector",
+   "version": "2.21.0",
+   "rank": 18165,
+   "downloads": 1093328,
+   "hooks": {
+    "postinstall": "node scripts/install-clients.mjs"
+   },
+   "files": [
+    "scripts/install-clients.mjs"
+   ],
+   "signals": [
+    "spawns",
+    "writes",
+    "environment"
+   ],
+   "fingerprint": "030f2319996d026e",
+   "verdict": "allow",
+   "kind": "setup",
+   "does": "Installs the parts of the inspector that ship as separate folders.",
+   "without": "Allow it if you run the inspector.",
+   "review": "current"
+  },
+  {
+   "name": "dprint",
+   "version": "0.67.2",
+   "rank": 18197,
+   "downloads": 1088718,
+   "hooks": {
+    "postinstall": "node ./install.cjs"
+   },
+   "files": [
+    "install.cjs",
+    "install_api.cjs"
+   ],
+   "signals": [
+    "network",
+    "spawns",
+    "writes",
+    "environment"
+   ],
+   "fingerprint": "97e5e87b294e1f56",
+   "verdict": "skip",
+   "kind": "speed-up",
+   "does": "Swaps the small JavaScript launcher for the real binary, so the command starts a little faster.",
+   "without": "Works through the launcher, using the binary from the optional dependency.",
+   "review": "current",
+   "tested": {
+    "result": "works",
+    "version": "0.67.2",
+    "date": "2026-12-30",
+    "node": "22.24.0",
+    "platform": "linux-x64"
+   }
+  },
+  {
+   "name": "playwright-chromium",
+   "version": "1.66.1",
+   "rank": 18244,
+   "downloads": 1083338,
+   "hooks": {
+    "install": "node install.js"
+   },
+   "files": [
+    "install.js"
+   ],
+   "signals": [],
+   "fingerprint": "00f2e9e390b26f14",
+   "verdict": "depends",
+   "kind": "download",
+   "does": "Downloads the browser.",
+   "without": "You get no browser. Skip it if you run \"npx playwright install\" yourself.",
+   "review": "current"
+  },
+  {
+   "name": "inferno",
+   "version": "10.0.1",
+   "rank": 18274,
+   "downloads": 1078762,
+   "hooks": {
+    "postinstall": "opencollective-postinstall"
+   },
+   "files": [],
+   "signals": [],
+   "fingerprint": "3958a6b58b69bc30",
+   "verdict": "skip",
+   "kind": "message",
+   "does": "Prints a thank-you or funding message.",
+   "without": "Nothing changes.",
+   "review": "current",
+   "tested": {
+    "result": "works",
+    "version": "10.0.1",
+    "date": "2026-12-30",
+    "node": "22.24.0",
+    "platform": "linux-x64"
+   }
+  },
+  {
+   "name": "stream-chat-react",
+   "version": "15.3.0",
+   "rank": 18305,
+   "downloads": 1073627,
+   "hooks": {
+    "postinstall": "node -e \"require('fs').existsSync('scripts/install-husky.mjs') && import('./scripts/install-husky.mjs')\""
+   },
+   "files": [],
+   "signals": [],
+   "fingerprint": "8fb931bda1b5b6ca",
+   "verdict": "skip",
+   "kind": "no-op",
+   "does": "Looks for a file that is not in the published package, so it does nothing.",
+   "without": "Nothing changes.",
+   "review": "current"
+  },
+  {
+   "name": "@serialport/bindings-cpp",
+   "version": "13.0.1",
+   "rank": 18447,
+   "downloads": 1054783,
+   "hooks": {
+    "install": "node-gyp-build"
+   },
+   "files": [],
+   "signals": [
+    "native build"
+   ],
+   "fingerprint": "cac6fd22c1521f99",
+   "verdict": "skip",
+   "kind": "native check",
+   "does": "Checks that the compiled file already inside the package loads. Compiles from source only if it does not.",
+   "without": "Works from the compiled file in the package. On a platform with no prebuilt file, allow it.",
+   "review": "current",
+   "tested": {
+    "result": "works",
+    "version": "13.0.1",
+    "date": "2026-12-30",
+    "node": "22.24.0",
+    "platform": "linux-x64"
+   }
+  },
+  {
+   "name": "@progress/kendo-licensing",
+   "version": "1.13.1",
+   "rank": 18504,
+   "downloads": 1043826,
+   "hooks": {
+    "postinstall": "node ./bin/kendo-ui-license.js activate --ignore-no-license"
+   },
+   "files": [
+    "bin/kendo-ui-license.js"
+   ],
+   "signals": [
+    "network",
+    "spawns",
+    "writes",
+    "environment"
+   ],
+   "fingerprint": "4464bb797cabdc2c",
+   "verdict": "depends",
+   "kind": "setup",
+   "does": "Activates your Telerik or Kendo UI licence.",
+   "without": "You see licence warnings until you run the activate command yourself.",
+   "review": "current"
+  },
+  {
+   "name": "tree-sitter-rust",
+   "version": "0.24.0",
+   "rank": 18539,
+   "downloads": 1040663,
+   "hooks": {
+    "install": "node-gyp-build"
+   },
+   "files": [],
+   "signals": [
+    "native build"
+   ],
+   "fingerprint": "cac6fd22c1521f99",
+   "verdict": "skip",
+   "kind": "native check",
+   "does": "Checks that the compiled file already inside the package loads. Compiles from source only if it does not.",
+   "without": "Works from the compiled file in the package. On a platform with no prebuilt file, allow it.",
+   "review": "current",
+   "tested": {
+    "result": "works",
+    "version": "0.24.0",
+    "date": "2026-12-30",
+    "node": "22.24.0",
+    "platform": "linux-x64"
+   }
+  },
+  {
+   "name": "@central-icons-react/round-outlined-radius-2-stroke-1.5",
+   "version": "1.2.119",
+   "rank": 18936,
+   "downloads": 990742,
+   "hooks": {
+    "preinstall": "node ./license-check.js"
+   },
+   "files": [
+    "license-check.js"
+   ],
+   "signals": [
+    "network",
+    "environment"
+   ],
+   "fingerprint": "b9024954031a2fbf",
+   "verdict": "skip",
+   "kind": "guard",
+   "does": "Sends your licence key to centralicons.com to check it.",
+   "without": "The icons are in the package. You still need a licence to use them.",
+   "review": "current"
+  },
+  {
+   "name": "@contrast/fn-inspect",
+   "version": "6.0.0",
+   "rank": 19143,
+   "downloads": 966571,
+   "hooks": {
+    "install": "node-gyp-build"
+   },
+   "files": [],
+   "signals": [
+    "native build"
+   ],
+   "fingerprint": "cac6fd22c1521f99",
+   "verdict": "skip",
+   "kind": "native check",
+   "does": "Checks that the compiled file already inside the package loads. Compiles from source only if it does not.",
+   "without": "Works from the compiled file in the package. On a platform with no prebuilt file, allow it.",
+   "review": "current"
+  },
+  {
+   "name": "memlab",
+   "version": "2.0.7",
+   "rank": 19150,
+   "downloads": 965418,
+   "hooks": {
+    "preinstall": "node bin/preinstall"
+   },
+   "files": [
+    "bin/preinstall"
+   ],
+   "signals": [
+    "writes"
+   ],
+   "fingerprint": "d8b51980fbef50d7",
+   "verdict": "skip",
+   "kind": "setup",
+   "does": "Changes the first line of the command file for some Linux systems.",
+   "without": "The library works. If the command will not start, allow it.",
+   "review": "current"
+  },
+  {
+   "name": "blake-hash",
+   "version": "2.0.0",
+   "rank": 19164,
+   "downloads": 963641,
+   "hooks": {
+    "install": "node-gyp-build || exit 0"
+   },
+   "files": [],
+   "signals": [
+    "native build"
+   ],
+   "fingerprint": "c93037aff2ca0c86",
+   "verdict": "skip",
+   "kind": "native check",
+   "does": "Checks that the compiled file already inside the package loads. Compiles from source only if it does not.",
+   "without": "Works from the compiled file in the package. On a platform with no prebuilt file, allow it.",
+   "review": "current"
+  },
+  {
+   "name": "tree-sitter-java",
+   "version": "0.23.5",
+   "rank": 19194,
+   "downloads": 960041,
+   "hooks": {
+    "install": "node-gyp-build"
+   },
+   "files": [],
+   "signals": [
+    "native build"
+   ],
+   "fingerprint": "cac6fd22c1521f99",
+   "verdict": "skip",
+   "kind": "native check",
+   "does": "Checks that the compiled file already inside the package loads. Compiles from source only if it does not.",
+   "without": "Works from the compiled file in the package. On a platform with no prebuilt file, allow it.",
+   "review": "current",
+   "tested": {
+    "result": "works",
+    "version": "0.23.5",
+    "date": "2026-12-30",
+    "node": "22.24.0",
+    "platform": "linux-x64"
+   }
+  },
+  {
+   "name": "hugo-extended",
+   "version": "0.172.2",
+   "rank": 19230,
+   "downloads": 956736,
+   "hooks": {
+    "postinstall": "node postinstall.js"
+   },
+   "files": [
+    "postinstall.js",
+    "dist/lib/install.mjs",
+    "dist/lib/env.mjs",
+    "dist/lib/utils.mjs"
+   ],
+   "signals": [
+    "network",
+    "spawns",
+    "writes",
+    "environment"
+   ],
+   "fingerprint": "fceb3415e110c524",
+   "verdict": "skip",
+   "kind": "download",
+   "does": "Fetches Hugo ahead of time.",
+   "without": "Works. The binary is fetched on first use.",
+   "review": "current",
+   "tested": {
+    "result": "works",
+    "version": "0.172.2",
+    "date": "2026-12-30",
+    "node": "22.24.0",
+    "platform": "linux-x64"
+   }
+  },
+  {
+   "name": "@sentry/node-native-stacktrace",
+   "version": "0.5.2",
+   "rank": 19231,
+   "downloads": 956474,
+   "hooks": {
+    "install": "node scripts/check-build.mjs"
+   },
+   "files": [
+    "scripts/check-build.mjs",
+    "scripts/binaries.mjs",
+    "scripts/copy-target.mjs"
+   ],
+   "signals": [
+    "spawns",
+    "writes",
+    "environment"
+   ],
+   "fingerprint": "0778ed3524c551b7",
+   "verdict": "skip",
+   "kind": "native check",
+   "does": "Checks that the compiled file already inside the package loads. Compiles from source only if it does not.",
+   "without": "Works from the compiled file in the package. On a platform with no prebuilt file, allow it.",
+   "review": "current"
+  },
+  {
+   "name": "redis-memory-server",
+   "version": "0.18.2",
+   "rank": 19240,
+   "downloads": 955922,
+   "hooks": {
+    "postinstall": "node ./scripts/postinstall"
+   },
+   "files": [
+    "scripts/postinstall.js",
+    "lib/util/resolve-config.js"
+   ],
+   "signals": [
+    "environment"
+   ],
+   "fingerprint": "98e55447438b3435",
+   "verdict": "skip",
+   "kind": "download",
+   "does": "Downloads and builds Redis ahead of time.",
+   "without": "Redis is built when the first test starts.",
+   "review": "current"
+  },
+  {
+   "name": "@memlab/cli",
+   "version": "2.0.7",
+   "rank": 19321,
+   "downloads": 945559,
+   "hooks": {
+    "preinstall": "node bin/preinstall"
+   },
+   "files": [
+    "bin/preinstall"
+   ],
+   "signals": [
+    "writes"
+   ],
+   "fingerprint": "d4b6299e431f19d7",
+   "verdict": "skip",
+   "kind": "setup",
+   "does": "Changes the first line of the command file for some Linux systems.",
+   "without": "The library works. If the command will not start, allow it.",
+   "review": "current"
+  },
+  {
+   "name": "duckdb",
+   "version": "1.4.4",
+   "rank": 19394,
+   "downloads": 937604,
+   "hooks": {
+    "install": "node-pre-gyp install --fallback-to-build"
+   },
+   "files": [],
+   "signals": [
+    "native build"
+   ],
+   "fingerprint": "8e8f8d0a2f40496f",
+   "verdict": "allow",
+   "kind": "native build",
+   "does": "Downloads a prebuilt file, or compiles one.",
+   "without": "Does not load: the compiled file is missing.",
+   "review": "current",
+   "tested": {
+    "result": "fails",
+    "version": "1.4.4",
+    "date": "2026-12-30",
+    "node": "22.24.0",
+    "platform": "linux-x64",
+    "error": "Error: Cannot find module './node_modules/duckdb/lib/binding/duckdb.node'"
+   }
+  },
+  {
+   "name": "get-windows",
+   "version": "10.0.0",
+   "rank": 19472,
+   "downloads": 929827,
+   "hooks": {
+    "install": "node-pre-gyp install --fallback-to-build"
+   },
+   "files": [],
+   "signals": [
+    "native build"
+   ],
+   "fingerprint": "8e8f8d0a2f40496f",
+   "verdict": "unsettled",
+   "kind": "native build",
+   "does": "Downloads a prebuilt file, or compiles one.",
+   "without": "Not tested yet. Prebuilt files for some systems are already in the package.",
+   "review": "current"
+  },
+  {
+   "name": "react-native-enriched-markdown",
+   "version": "1.2.0",
+   "rank": 19504,
+   "downloads": 926574,
+   "hooks": {
+    "postinstall": "node postinstall.mjs"
+   },
+   "files": [
+    "postinstall.mjs"
+   ],
+   "signals": [
+    "spawns",
+    "environment"
+   ],
+   "fingerprint": "956e79ea8cc2a1c2",
+   "verdict": "depends",
+   "kind": "download",
+   "does": "Downloads native code for highlighting and maths.",
+   "without": "Skip it if you turned both off in package.json. Otherwise allow it.",
+   "review": "current"
+  },
+  {
+   "name": "exifreader",
+   "version": "4.60.1",
+   "rank": 19717,
+   "downloads": 902847,
+   "hooks": {
+    "postinstall": "node bin/build.js --only-with-config"
+   },
+   "files": [
+    "bin/build.js",
+    "bin/findDependentConfig.js",
+    "bin/custom-build-marker.js",
+    "bin/unshare-file.js"
+   ],
+   "signals": [
+    "spawns",
+    "writes",
+    "environment"
+   ],
+   "fingerprint": "5365518735bc45cf",
+   "verdict": "skip",
+   "kind": "setup",
+   "does": "Builds a smaller copy if your package.json has an exifreader section.",
+   "without": "You get the full build. Allow it only if you use a custom build.",
+   "review": "current",
+   "tested": {
+    "result": "works",
+    "version": "4.60.1",
+    "date": "2026-12-30",
+    "node": "22.24.0",
+    "platform": "linux-x64"
+   }
+  },
+  {
+   "name": "react-native-inappbrowser-reborn",
+   "version": "3.7.1",
+   "rank": 19790,
+   "downloads": 892690,
+   "hooks": {
+    "postinstall": "opencollective-postinstall || true"
+   },
+   "files": [],
+   "signals": [],
+   "fingerprint": "da6ae9ea5dfb0a0d",
+   "verdict": "skip",
+   "kind": "message",
+   "does": "Prints a thank-you or funding message.",
+   "without": "Nothing changes.",
+   "review": "current"
+  },
+  {
+   "name": "@carbon/colors",
+   "version": "11.64.0",
+   "rank": 19977,
+   "downloads": 870438,
+   "hooks": {
+    "postinstall": "ibmtelemetry --config=telemetry.yml"
+   },
+   "files": [],
+   "signals": [],
+   "fingerprint": "dcdd3519e755fae3",
+   "verdict": "skip",
+   "kind": "telemetry",
+   "does": "Sends IBM a usage report about how your project uses the package.",
+   "without": "Nothing changes, and the report is not sent.",
+   "review": "current"
+  }
+ ]
+}

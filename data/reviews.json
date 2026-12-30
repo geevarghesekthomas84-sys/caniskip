@@ -1,0 +1,1490 @@
+{
+ "@anthropic-ai/claude-code": {
+  "verdict": "allow",
+  "kind": "download",
+  "does": "Moves the real binary into place of a placeholder.",
+  "without": "The command stops and tells you the install script did not run.",
+  "version": "2.1.358",
+  "fingerprint": "e2fd3c35058cda91"
+ },
+ "@apollo/protobufjs": {
+  "verdict": "skip",
+  "kind": "setup",
+  "does": "Copies the protobufjs command-line folder and checks version ranges.",
+  "without": "The library works.",
+  "version": "1.2.8",
+  "fingerprint": "dce77ce27338a739"
+ },
+ "@ast-grep/cli": {
+  "verdict": "skip",
+  "kind": "speed-up",
+  "does": "Swaps the small JavaScript launcher for the real binary, so the command starts a little faster.",
+  "without": "Works through the launcher, using the binary from the optional dependency.",
+  "version": "0.51.4",
+  "fingerprint": "78c622f6163069d6"
+ },
+ "@aws-amplify/cli": {
+  "verdict": "allow",
+  "kind": "download",
+  "does": "Downloads the binary.",
+  "without": "The command fails: the binary is missing.",
+  "version": "14.7.0",
+  "fingerprint": "9ce62665a77e73da"
+ },
+ "@azure/msal-node-extensions": {
+  "verdict": "skip",
+  "kind": "no-op",
+  "does": "Does nothing.",
+  "without": "Nothing changes.",
+  "version": "5.6.5",
+  "fingerprint": "b49c6974181964bb"
+ },
+ "@bufbuild/buf": {
+  "verdict": "skip",
+  "kind": "speed-up",
+  "does": "Swaps the small JavaScript launcher for the real binary, so the command starts a little faster.",
+  "without": "Works through the launcher, using the binary from the optional dependency.",
+  "version": "1.76.0",
+  "fingerprint": "e58b60e0b032952b"
+ },
+ "@carbon/colors": {
+  "verdict": "skip",
+  "kind": "telemetry",
+  "does": "Sends IBM a usage report about how your project uses the package.",
+  "without": "Nothing changes, and the report is not sent.",
+  "version": "11.64.0",
+  "fingerprint": "dcdd3519e755fae3"
+ },
+ "@carbon/icon-helpers": {
+  "verdict": "skip",
+  "kind": "telemetry",
+  "does": "Sends IBM a usage report about how your project uses the package.",
+  "without": "Nothing changes, and the report is not sent.",
+  "version": "10.87.0",
+  "fingerprint": "dcdd3519e755fae3"
+ },
+ "@carbon/icons-react": {
+  "verdict": "skip",
+  "kind": "telemetry",
+  "does": "Sends IBM a usage report about how your project uses the package.",
+  "without": "Nothing changes, and the report is not sent.",
+  "version": "11.94.0",
+  "fingerprint": "dcdd3519e755fae3"
+ },
+ "@central-icons-react/round-outlined-radius-2-stroke-1.5": {
+  "verdict": "skip",
+  "kind": "guard",
+  "does": "Sends your licence key to centralicons.com to check it.",
+  "without": "The icons are in the package. You still need a licence to use them.",
+  "version": "1.2.119",
+  "fingerprint": "b9024954031a2fbf"
+ },
+ "@confluentinc/kafka-javascript": {
+  "verdict": "allow",
+  "kind": "native build",
+  "does": "Downloads a prebuilt file, or compiles one.",
+  "without": "Does not load: the compiled file is missing.",
+  "version": "1.11.1",
+  "fingerprint": "8e8f8d0a2f40496f"
+ },
+ "@contrast/fn-inspect": {
+  "verdict": "skip",
+  "kind": "native check",
+  "does": "Checks that the compiled file already inside the package loads. Compiles from source only if it does not.",
+  "without": "Works from the compiled file in the package. On a platform with no prebuilt file, allow it.",
+  "version": "6.0.0",
+  "fingerprint": "cac6fd22c1521f99"
+ },
+ "@datadog/mobile-react-native": {
+  "verdict": "depends",
+  "kind": "setup",
+  "does": "Rewrites one import for React versions older than 16.14.",
+  "without": "Works on newer React. Allow it on older React.",
+  "version": "3.14.0",
+  "fingerprint": "a6fe7e9c0beffdd3"
+ },
+ "@deepseek-ai/dsh-subprocess-local": {
+  "verdict": "unsettled",
+  "kind": "setup",
+  "does": "Makes a terminal helper executable.",
+  "without": "Not tested yet.",
+  "version": "0.4.0-rc.2",
+  "fingerprint": "7ee4401b82050768"
+ },
+ "@depot/cli": {
+  "verdict": "skip",
+  "kind": "speed-up",
+  "does": "Swaps the small JavaScript launcher for the real binary, so the command starts a little faster.",
+  "without": "Works through the launcher, using the binary from the optional dependency.",
+  "version": "0.0.1-cli.2.103.56",
+  "fingerprint": "d07eb4ad596271b9"
+ },
+ "@embedded-postgres/linux-x64": {
+  "verdict": "allow",
+  "kind": "setup",
+  "does": "Recreates the links between PostgreSQL's library files.",
+  "without": "The server cannot find its libraries.",
+  "version": "19.0.0-beta.20",
+  "fingerprint": "6b6980465c6b598d"
+ },
+ "@fastly/js-compute": {
+  "verdict": "unsettled",
+  "kind": "download",
+  "does": "Downloads Wasmtime.",
+  "without": "Not tested yet.",
+  "version": "4.4.2",
+  "fingerprint": "f1c20ef4b5a98709"
+ },
+ "@ffmpeg-installer/linux-x64": {
+  "verdict": "skip",
+  "kind": "setup",
+  "does": "Makes the bundled binary executable.",
+  "without": "Worked on Linux without it.",
+  "version": "4.1.0",
+  "fingerprint": "059a727ec17ef625"
+ },
+ "@ffprobe-installer/linux-x64": {
+  "verdict": "unsettled",
+  "kind": "setup",
+  "does": "Makes the bundled binary executable.",
+  "without": "Not tested yet.",
+  "version": "5.2.0",
+  "fingerprint": "14fc1ce3a6bd57d0"
+ },
+ "@firebase/util": {
+  "verdict": "skip",
+  "kind": "setup",
+  "does": "Writes your Firebase web config into the package, if FIREBASE_WEBAPP_CONFIG is set.",
+  "without": "Works. Allow it only if you use that variable, as Firebase App Hosting does.",
+  "version": "1.15.4",
+  "fingerprint": "153840d03e3b5ed0"
+ },
+ "@github/keytar": {
+  "verdict": "allow",
+  "kind": "native build",
+  "does": "Copies or compiles the add-on into place.",
+  "without": "Does not load until the file is in place.",
+  "version": "7.10.6",
+  "fingerprint": "0cc33b87c5a3f29c"
+ },
+ "@heroui/shared-utils": {
+  "verdict": "depends",
+  "kind": "setup",
+  "does": "Swaps in different files if you use React 18 with Next.js older than 15.",
+  "without": "Works as published for every other setup. On React 18 with an older Next.js, allow it.",
+  "version": "2.1.12",
+  "fingerprint": "79eb1e101f24f89a"
+ },
+ "@ibm/plex": {
+  "verdict": "skip",
+  "kind": "telemetry",
+  "does": "Sends IBM a usage report about how your project uses the package.",
+  "without": "Nothing changes, and the report is not sent.",
+  "version": "6.4.1",
+  "fingerprint": "dcdd3519e755fae3"
+ },
+ "@launchql/protobufjs": {
+  "verdict": "skip",
+  "kind": "setup",
+  "does": "Copies the protobufjs command-line folder and checks version ranges.",
+  "without": "The library works.",
+  "version": "7.2.6",
+  "fingerprint": "565ce2cc1e748964"
+ },
+ "@livekit/local-inference": {
+  "verdict": "skip",
+  "kind": "no-op",
+  "does": "Does nothing.",
+  "without": "Nothing changes.",
+  "version": "0.3.2",
+  "fingerprint": "19dd708d040494d1"
+ },
+ "@matrix-org/matrix-sdk-crypto-nodejs": {
+  "verdict": "allow",
+  "kind": "download",
+  "does": "Downloads the binary.",
+  "without": "The native library is missing.",
+  "version": "0.8.0",
+  "fingerprint": "6bb26b96dc18dba9"
+ },
+ "@memlab/cli": {
+  "verdict": "skip",
+  "kind": "setup",
+  "does": "Changes the first line of the command file for some Linux systems.",
+  "without": "The library works. If the command will not start, allow it.",
+  "version": "2.0.7",
+  "fingerprint": "d4b6299e431f19d7"
+ },
+ "@modelcontextprotocol/inspector": {
+  "verdict": "allow",
+  "kind": "setup",
+  "does": "Installs the parts of the inspector that ship as separate folders.",
+  "without": "Allow it if you run the inspector.",
+  "version": "2.21.0",
+  "fingerprint": "030f2319996d026e"
+ },
+ "@mongodb-js/zstd": {
+  "verdict": "allow",
+  "kind": "native build",
+  "does": "Downloads a prebuilt file, or compiles one.",
+  "without": "Does not load: the compiled file is missing.",
+  "version": "8.0.0",
+  "fingerprint": "cd832cfb3162140d"
+ },
+ "@mui/x-telemetry": {
+  "verdict": "skip",
+  "kind": "telemetry",
+  "does": "Creates anonymous machine and project IDs for MUI X usage telemetry.",
+  "without": "No IDs are created at install time.",
+  "version": "9.20.0",
+  "fingerprint": "7b6eb459bea7db58"
+ },
+ "@newrelic/fn-inspect": {
+  "verdict": "skip",
+  "kind": "native check",
+  "does": "Checks that the compiled file already inside the package loads. Compiles from source only if it does not.",
+  "without": "Works from the compiled file in the package. On a platform with no prebuilt file, allow it.",
+  "version": "5.1.0",
+  "fingerprint": "cac6fd22c1521f99"
+ },
+ "@newrelic/native-metrics": {
+  "verdict": "skip",
+  "kind": "native check",
+  "does": "Checks that the compiled file already inside the package loads. Compiles from source only if it does not.",
+  "without": "Works from the compiled file in the package. On a platform with no prebuilt file, allow it.",
+  "version": "13.1.0",
+  "fingerprint": "cac6fd22c1521f99"
+ },
+ "@openapitools/openapi-generator-cli": {
+  "verdict": "skip",
+  "kind": "message",
+  "does": "Prints a thank-you or funding message.",
+  "without": "Nothing changes.",
+  "version": "2.45.0",
+  "fingerprint": "52e9d4da1a239ac5"
+ },
+ "@openrouter/sdk": {
+  "verdict": "skip",
+  "kind": "guard",
+  "does": "Asks openrouter.ai for the model list and warns if the types look old.",
+  "without": "Works. You only miss the warning.",
+  "version": "1.5.291",
+  "fingerprint": "fb517054206501d0"
+ },
+ "@parcel/watcher": {
+  "verdict": "skip",
+  "kind": "native check",
+  "does": "Does nothing unless you asked npm to build from source.",
+  "without": "Works from the optional dependency.",
+  "version": "2.6.0",
+  "fingerprint": "6ec0ef5e9642ef95"
+ },
+ "@percy/core": {
+  "verdict": "skip",
+  "kind": "download",
+  "does": "Downloads Percy's browser, but only if you set PERCY_POSTINSTALL_BROWSER.",
+  "without": "The script is off unless you set that variable.",
+  "version": "1.33.2",
+  "fingerprint": "6fa52e2094534e3a"
+ },
+ "@playwright/browser-chromium": {
+  "verdict": "depends",
+  "kind": "download",
+  "does": "Downloads the browser.",
+  "without": "You get no browser. Skip it if you run \"npx playwright install\" yourself.",
+  "version": "1.66.1",
+  "fingerprint": "00f2e9e390b26f14"
+ },
+ "@playwright/browser-webkit": {
+  "verdict": "depends",
+  "kind": "download",
+  "does": "Downloads the browser.",
+  "without": "You get no browser. Skip it if you run \"npx playwright install\" yourself.",
+  "version": "1.66.1",
+  "fingerprint": "bf646c555e86a2da"
+ },
+ "@pnpm/exe": {
+  "verdict": "skip",
+  "kind": "speed-up",
+  "does": "Links the pnpm binary into place ahead of time.",
+  "without": "Works. The binary comes from the optional dependency.",
+  "version": "12.31.0",
+  "fingerprint": "352c3aa75704701d"
+ },
+ "@posthog/cli": {
+  "verdict": "allow",
+  "kind": "download",
+  "does": "Downloads the binary.",
+  "without": "The command fails: the binary is missing.",
+  "version": "0.20.3",
+  "fingerprint": "a8fc72bc08a9e5a5"
+ },
+ "@prisma/engines": {
+  "verdict": "depends",
+  "kind": "download",
+  "does": "Downloads the Prisma schema engine.",
+  "without": "The first Prisma command downloads it. Allow it for offline or locked-down builds.",
+  "version": "7.10.1",
+  "fingerprint": "b9047b3f49c69cef"
+ },
+ "@progress/kendo-licensing": {
+  "verdict": "depends",
+  "kind": "setup",
+  "does": "Activates your Telerik or Kendo UI licence.",
+  "without": "You see licence warnings until you run the activate command yourself.",
+  "version": "1.13.1",
+  "fingerprint": "4464bb797cabdc2c"
+ },
+ "@pulumi/aws-native": {
+  "verdict": "depends",
+  "kind": "setup",
+  "does": "Runs \"pulumi plugin install\" for this provider.",
+  "without": "Pulumi normally fetches a missing plugin when you run it. Allow it for offline builds.",
+  "version": "1.89.0",
+  "fingerprint": "453890ae1040dfb8"
+ },
+ "@pulumi/command": {
+  "verdict": "depends",
+  "kind": "setup",
+  "does": "Runs \"pulumi plugin install\" for this provider.",
+  "without": "Pulumi normally fetches a missing plugin when you run it. Allow it for offline builds.",
+  "version": "1.3.0",
+  "fingerprint": "193fb87c2f40e326"
+ },
+ "@pulumi/docker-build": {
+  "verdict": "depends",
+  "kind": "setup",
+  "does": "Runs \"pulumi plugin install\" for this provider.",
+  "without": "Pulumi normally fetches a missing plugin when you run it. Allow it for offline builds.",
+  "version": "0.0.23",
+  "fingerprint": "27d55e55e7aab33a"
+ },
+ "@pulumi/kubernetes": {
+  "verdict": "depends",
+  "kind": "setup",
+  "does": "Runs \"pulumi plugin install\" for this provider.",
+  "without": "Pulumi normally fetches a missing plugin when you run it. Allow it for offline builds.",
+  "version": "4.35.2",
+  "fingerprint": "db2f65a37efd17b4"
+ },
+ "@railway/cli": {
+  "verdict": "allow",
+  "kind": "download",
+  "does": "Downloads the binary.",
+  "without": "The command fails: the binary is missing.",
+  "version": "5.91.2",
+  "fingerprint": "76fee137cd07e35e"
+ },
+ "@reown/appkit": {
+  "verdict": "skip",
+  "kind": "guard",
+  "does": "Looks for packages that clash, then warns you or stops the install.",
+  "without": "Works. You only miss the warning.",
+  "version": "2.0.0",
+  "fingerprint": "c33383840c3c2f8f"
+ },
+ "@salesforce/cli": {
+  "verdict": "skip",
+  "kind": "guard",
+  "does": "Stops the install if an old Salesforce command line is present.",
+  "without": "Nothing changes on a clean machine.",
+  "version": "2.162.7",
+  "fingerprint": "7e80ba28a66de2bc"
+ },
+ "@sap/hana-client": {
+  "verdict": "skip",
+  "kind": "native check",
+  "does": "Checks that the bundled driver loads.",
+  "without": "The compiled files are already in the package.",
+  "version": "2.31.22",
+  "fingerprint": "d524540d8e9538b3"
+ },
+ "@scarf/scarf": {
+  "verdict": "skip",
+  "kind": "telemetry",
+  "does": "Sends install statistics to scarf.sh.",
+  "without": "Nothing changes, and the report is not sent.",
+  "version": "1.4.0",
+  "fingerprint": "6023dde1996cec6b"
+ },
+ "@sentry-internal/node-cpu-profiler": {
+  "verdict": "skip",
+  "kind": "native check",
+  "does": "Checks that the compiled file already inside the package loads. Compiles from source only if it does not.",
+  "without": "Works from the compiled file in the package. On a platform with no prebuilt file, allow it.",
+  "version": "2.4.1",
+  "fingerprint": "d257db9056a28b55"
+ },
+ "@sentry/node-cpu-profiler": {
+  "verdict": "skip",
+  "kind": "native check",
+  "does": "Checks that the compiled file already inside the package loads. Compiles from source only if it does not.",
+  "without": "Works from the compiled file in the package. On a platform with no prebuilt file, allow it.",
+  "version": "2.5.0",
+  "fingerprint": "40c311d7b3b24e86"
+ },
+ "@sentry/node-native-stacktrace": {
+  "verdict": "skip",
+  "kind": "native check",
+  "does": "Checks that the compiled file already inside the package loads. Compiles from source only if it does not.",
+  "without": "Works from the compiled file in the package. On a platform with no prebuilt file, allow it.",
+  "version": "0.5.2",
+  "fingerprint": "0778ed3524c551b7"
+ },
+ "@serialport/bindings-cpp": {
+  "verdict": "skip",
+  "kind": "native check",
+  "does": "Checks that the compiled file already inside the package loads. Compiles from source only if it does not.",
+  "without": "Works from the compiled file in the package. On a platform with no prebuilt file, allow it.",
+  "version": "13.0.1",
+  "fingerprint": "cac6fd22c1521f99"
+ },
+ "@swc/core": {
+  "verdict": "skip",
+  "kind": "native check",
+  "does": "Checks that the compiled file for your platform is there, and falls back to WebAssembly if it is not.",
+  "without": "Works from the optional dependency.",
+  "version": "1.16.32",
+  "fingerprint": "07d9ff3ec7684d9f"
+ },
+ "@tloncorp/tlon-skill": {
+  "verdict": "unsettled",
+  "kind": "setup",
+  "does": "Makes a terminal helper executable.",
+  "without": "Not tested yet.",
+  "version": "0.9.2",
+  "fingerprint": "68ccd756806505c0"
+ },
+ "@tree-sitter-grammars/tree-sitter-yaml": {
+  "verdict": "skip",
+  "kind": "native check",
+  "does": "Checks that the compiled file already inside the package loads. Compiles from source only if it does not.",
+  "without": "Works from the compiled file in the package. On a platform with no prebuilt file, allow it.",
+  "version": "0.7.1",
+  "fingerprint": "cac6fd22c1521f99"
+ },
+ "@tsparticles/engine": {
+  "verdict": "skip",
+  "kind": "guard",
+  "does": "Looks for packages that clash, then warns you or stops the install.",
+  "without": "Works. You only miss the warning.",
+  "version": "4.6.0",
+  "fingerprint": "7a5e715897601a4f"
+ },
+ "@vaadin/vaadin-usage-statistics": {
+  "verdict": "depends",
+  "kind": "telemetry",
+  "does": "Checks whether your project opted out of Vaadin usage statistics, and swaps in an empty file if so.",
+  "without": "The opt-out in package.json is not applied. Allow it if you rely on that opt-out.",
+  "version": "2.1.3",
+  "fingerprint": "e9cd7c13d863e062"
+ },
+ "@vscode/vsce-sign": {
+  "verdict": "allow",
+  "kind": "download",
+  "does": "Moves the real binary into place of a placeholder.",
+  "without": "The signing tool is missing.",
+  "version": "2.1.1",
+  "fingerprint": "e761085d94945fd7"
+ },
+ "@whiskeysockets/baileys": {
+  "verdict": "skip",
+  "kind": "guard",
+  "does": "Checks your Node.js version and stops if it is too old.",
+  "without": "Nothing changes on a supported Node.js.",
+  "version": "7.3.1",
+  "fingerprint": "f7f6abbe67f5ca6f"
+ },
+ "@zowe/secrets-for-zowe-sdk": {
+  "verdict": "skip",
+  "kind": "native check",
+  "does": "Checks that the compiled file already inside the package loads. Compiles from source only if it does not.",
+  "without": "Works from the compiled file in the package. On a platform with no prebuilt file, allow it.",
+  "version": "8.44.3",
+  "fingerprint": "8a2c05330f050130"
+ },
+ "agent-browser": {
+  "verdict": "skip",
+  "kind": "speed-up",
+  "does": "Links the browser tool's binary ahead of time, or downloads it if the optional dependency is missing.",
+  "without": "Works. The launcher does the linking on its first run.",
+  "version": "0.45.1",
+  "fingerprint": "d6af8a63784372ed"
+ },
+ "appium-ios-tuntap": {
+  "verdict": "skip",
+  "kind": "native check",
+  "does": "Checks that the compiled file already inside the package loads. Compiles from source only if it does not.",
+  "without": "Works from the compiled file in the package. On a platform with no prebuilt file, allow it.",
+  "version": "3.1.3",
+  "fingerprint": "cac6fd22c1521f99"
+ },
+ "argon2": {
+  "verdict": "skip",
+  "kind": "native check",
+  "does": "Checks that the compiled file already inside the package loads. Compiles from source only if it does not.",
+  "without": "Works from the compiled file in the package. On a platform with no prebuilt file, allow it.",
+  "version": "0.45.3",
+  "fingerprint": "40134340ef15d062"
+ },
+ "autoevals": {
+  "verdict": "skip",
+  "kind": "guard",
+  "does": "Left over from the author's own repository. It insists on pnpm there.",
+  "without": "Nothing changes.",
+  "version": "0.6.2",
+  "fingerprint": "9d5e6d9d51436e5b"
+ },
+ "aws-crt": {
+  "verdict": "skip",
+  "kind": "native check",
+  "does": "Checks that the compiled file already inside the package loads. Compiles from source only if it does not.",
+  "without": "Works from the compiled file in the package. On a platform with no prebuilt file, allow it.",
+  "version": "1.33.6",
+  "fingerprint": "99b914d8213e4090"
+ },
+ "aws-sdk": {
+  "verdict": "skip",
+  "kind": "message",
+  "does": "Prints a deprecation or setup notice.",
+  "without": "Nothing changes.",
+  "version": "2.1693.0",
+  "fingerprint": "e33be6fecfa21f3a"
+ },
+ "baileys": {
+  "verdict": "skip",
+  "kind": "guard",
+  "does": "Checks your Node.js version and stops if it is too old.",
+  "without": "Nothing changes on a supported Node.js.",
+  "version": "7.3.1",
+  "fingerprint": "f7f6abbe67f5ca6f"
+ },
+ "bcrypt": {
+  "verdict": "skip",
+  "kind": "native check",
+  "does": "Checks that the compiled file already inside the package loads. Compiles from source only if it does not.",
+  "without": "Works from the compiled file in the package. On a platform with no prebuilt file, allow it.",
+  "version": "6.0.0",
+  "fingerprint": "cac6fd22c1521f99"
+ },
+ "bigint-buffer": {
+  "verdict": "skip",
+  "kind": "speed-up",
+  "does": "Compiles an optional add-on.",
+  "without": "Falls back to plain JavaScript.",
+  "version": "1.1.5",
+  "fingerprint": "f1447c0b0eb6cca8"
+ },
+ "blake-hash": {
+  "verdict": "skip",
+  "kind": "native check",
+  "does": "Checks that the compiled file already inside the package loads. Compiles from source only if it does not.",
+  "without": "Works from the compiled file in the package. On a platform with no prebuilt file, allow it.",
+  "version": "2.0.0",
+  "fingerprint": "c93037aff2ca0c86"
+ },
+ "browser-tabs-lock": {
+  "verdict": "skip",
+  "kind": "message",
+  "does": "Prints a thank-you or funding message.",
+  "without": "Nothing changes.",
+  "version": "1.3.0",
+  "fingerprint": "498601a1fd0bbf84"
+ },
+ "bufferutil": {
+  "verdict": "skip",
+  "kind": "native check",
+  "does": "Checks that the compiled file already inside the package loads. Compiles from source only if it does not.",
+  "without": "Works from the compiled file in the package. On a platform with no prebuilt file, allow it.",
+  "version": "4.3.0",
+  "fingerprint": "cac6fd22c1521f99"
+ },
+ "bun": {
+  "verdict": "allow",
+  "kind": "download",
+  "does": "Moves the real binary into place of a placeholder.",
+  "without": "The command stops and tells you the install script did not run.",
+  "version": "1.5.0",
+  "fingerprint": "39f6d966fc17f266"
+ },
+ "canvas": {
+  "verdict": "allow",
+  "kind": "native build",
+  "does": "Downloads a prebuilt file, or compiles one.",
+  "without": "Does not load: the compiled file is missing.",
+  "version": "3.2.5",
+  "fingerprint": "db4904e152d3472c"
+ },
+ "cbor-extract": {
+  "verdict": "skip",
+  "kind": "native check",
+  "does": "Checks that the compiled file for your platform arrived as an optional dependency.",
+  "without": "Works from the optional dependency. Allow it only if you install with optional dependencies turned off.",
+  "version": "2.2.3",
+  "fingerprint": "61267b3b12f04930"
+ },
+ "chromedriver": {
+  "verdict": "allow",
+  "kind": "download",
+  "does": "Downloads the binary.",
+  "without": "The command fails: the binary is missing.",
+  "version": "159.0.4",
+  "fingerprint": "5bcb36b213c9977d"
+ },
+ "core-js": {
+  "verdict": "skip",
+  "kind": "message",
+  "does": "Prints a thank-you or funding message.",
+  "without": "Nothing changes.",
+  "version": "3.52.0",
+  "fingerprint": "f5ad975ec61a19bd"
+ },
+ "core-js-pure": {
+  "verdict": "skip",
+  "kind": "message",
+  "does": "Prints a thank-you or funding message.",
+  "without": "Nothing changes.",
+  "version": "3.52.0",
+  "fingerprint": "f5ad975ec61a19bd"
+ },
+ "cpu-features": {
+  "verdict": "depends",
+  "kind": "native build",
+  "does": "Compiles a CPU detection add-on.",
+  "without": "Does not load by itself. If it is only here because of ssh2, skip it: ssh2 works without it.",
+  "version": "0.0.10",
+  "fingerprint": "fa69c668990d9fa0"
+ },
+ "cypress": {
+  "verdict": "allow",
+  "kind": "download",
+  "does": "Downloads the binary.",
+  "without": "No Cypress app. \"npx cypress install\" also fetches it.",
+  "version": "16.7.0",
+  "fingerprint": "1f23965bbe9f685b"
+ },
+ "deasync": {
+  "verdict": "skip",
+  "kind": "native check",
+  "does": "Checks that the compiled file already inside the package loads. Compiles from source only if it does not.",
+  "without": "Works from the compiled file in the package. On a platform with no prebuilt file, allow it.",
+  "version": "0.1.33",
+  "fingerprint": "cd4b7e29a63040b5"
+ },
+ "detox": {
+  "verdict": "allow",
+  "kind": "setup",
+  "does": "Builds the iOS test framework on macOS, and patches Gradle for your React Native version.",
+  "without": "Allow it on machines that run Detox tests.",
+  "version": "20.51.4",
+  "fingerprint": "a237a3867303f03b"
+ },
+ "dprint": {
+  "verdict": "skip",
+  "kind": "speed-up",
+  "does": "Swaps the small JavaScript launcher for the real binary, so the command starts a little faster.",
+  "without": "Works through the launcher, using the binary from the optional dependency.",
+  "version": "0.67.2",
+  "fingerprint": "97e5e87b294e1f56"
+ },
+ "dtrace-provider": {
+  "verdict": "skip",
+  "kind": "native build",
+  "does": "Tries to compile DTrace support.",
+  "without": "Falls back to a stub that does nothing.",
+  "version": "0.8.8",
+  "fingerprint": "3a95e66e6ba71f6d"
+ },
+ "duckdb": {
+  "verdict": "allow",
+  "kind": "native build",
+  "does": "Downloads a prebuilt file, or compiles one.",
+  "without": "Does not load: the compiled file is missing.",
+  "version": "1.4.4",
+  "fingerprint": "8e8f8d0a2f40496f"
+ },
+ "edgedriver": {
+  "verdict": "skip",
+  "kind": "download",
+  "does": "Downloads Edge's driver only if you set an auto-install variable.",
+  "without": "The driver is downloaded when you first start it.",
+  "version": "8.0.0",
+  "fingerprint": "e23c2ea678cf9710"
+ },
+ "electron-winstaller": {
+  "verdict": "allow",
+  "kind": "setup",
+  "does": "Copies the right 7-Zip for your CPU into place.",
+  "without": "Packaging fails because vendor/7z.exe is missing.",
+  "version": "5.4.4",
+  "fingerprint": "2e24d09694f3dc69"
+ },
+ "es5-ext": {
+  "verdict": "skip",
+  "kind": "message",
+  "does": "Prints an anti-war message, only in Russian time zones.",
+  "without": "Nothing changes.",
+  "version": "0.10.64",
+  "fingerprint": "780389e99c213c38"
+ },
+ "esbuild": {
+  "verdict": "skip",
+  "kind": "speed-up",
+  "does": "Swaps the small JavaScript launcher for the real binary, so the command starts a little faster.",
+  "without": "Works through the launcher, using the binary from the optional dependency.",
+  "version": "0.28.2",
+  "fingerprint": "31df06fc5264daed"
+ },
+ "exifreader": {
+  "verdict": "skip",
+  "kind": "setup",
+  "does": "Builds a smaller copy if your package.json has an exifreader section.",
+  "without": "You get the full build. Allow it only if you use a custom build.",
+  "version": "4.60.1",
+  "fingerprint": "5365518735bc45cf"
+ },
+ "ffmpeg-static": {
+  "verdict": "allow",
+  "kind": "download",
+  "does": "Downloads the binary.",
+  "without": "The command fails: the binary is missing.",
+  "version": "5.3.0",
+  "fingerprint": "3a2da66570d515f1"
+ },
+ "free-email-domains": {
+  "verdict": "skip",
+  "kind": "download",
+  "does": "Refreshes the list of domains from the internet.",
+  "without": "You get the list as it was published.",
+  "version": "1.16.50",
+  "fingerprint": "16daecb1d74c0c02"
+ },
+ "fsevents": {
+  "verdict": "skip",
+  "kind": "native build",
+  "does": "Compiles the macOS file watcher. A compiled copy is already in the package.",
+  "without": "Works from that copy on macOS. It is not used on other systems.",
+  "version": "2.3.3",
+  "fingerprint": "6d600ac03f2558aa"
+ },
+ "gatsby": {
+  "verdict": "skip",
+  "kind": "download",
+  "does": "Refreshes Gatsby's list of APIs and adapters.",
+  "without": "You get the list as it was published.",
+  "version": "5.16.2",
+  "fingerprint": "e35319bba83de824"
+ },
+ "gatsby-cli": {
+  "verdict": "skip",
+  "kind": "message",
+  "does": "Prints a thank-you or funding message.",
+  "without": "Nothing changes.",
+  "version": "5.16.1",
+  "fingerprint": "f3b89292474d027f"
+ },
+ "geckodriver": {
+  "verdict": "skip",
+  "kind": "download",
+  "does": "Downloads geckodriver only if you set an auto-install variable.",
+  "without": "The driver is downloaded when you first start it.",
+  "version": "8.0.0",
+  "fingerprint": "56623d9ceedec2af"
+ },
+ "get-windows": {
+  "verdict": "unsettled",
+  "kind": "native build",
+  "does": "Downloads a prebuilt file, or compiles one.",
+  "without": "Not tested yet. Prebuilt files for some systems are already in the package.",
+  "version": "10.0.0",
+  "fingerprint": "8e8f8d0a2f40496f"
+ },
+ "gifsicle": {
+  "verdict": "allow",
+  "kind": "download",
+  "does": "Fetches or compiles the image tool.",
+  "without": "The command fails: the binary is missing.",
+  "version": "7.0.1",
+  "fingerprint": "87bf60da77a2dc16"
+ },
+ "grpc-tools": {
+  "verdict": "allow",
+  "kind": "download",
+  "does": "Downloads the binary.",
+  "without": "The command fails: the binary is missing.",
+  "version": "1.13.1",
+  "fingerprint": "1cbeba2584543ec9"
+ },
+ "hugo-extended": {
+  "verdict": "skip",
+  "kind": "download",
+  "does": "Fetches Hugo ahead of time.",
+  "without": "Works. The binary is fetched on first use.",
+  "version": "0.172.2",
+  "fingerprint": "fceb3415e110c524"
+ },
+ "inferno": {
+  "verdict": "skip",
+  "kind": "message",
+  "does": "Prints a thank-you or funding message.",
+  "without": "Nothing changes.",
+  "version": "10.0.1",
+  "fingerprint": "3958a6b58b69bc30"
+ },
+ "inngest-cli": {
+  "verdict": "allow",
+  "kind": "download",
+  "does": "Downloads the binary.",
+  "without": "The command fails: the binary is missing.",
+  "version": "1.60.0",
+  "fingerprint": "59c87a23dff8b3ca"
+ },
+ "isolated-vm": {
+  "verdict": "depends",
+  "kind": "native build",
+  "does": "Uses a prebuilt file on Node.js 24 and later. Compiles otherwise.",
+  "without": "Works where the package holds a build for your Node.js version. Otherwise it does not load.",
+  "version": "7.0.3",
+  "fingerprint": "376c49c0f53b04d1"
+ },
+ "jpegtran-bin": {
+  "verdict": "allow",
+  "kind": "download",
+  "does": "Fetches or compiles the image tool.",
+  "without": "The command fails: the binary is missing.",
+  "version": "7.0.0",
+  "fingerprint": "c36763bff4e944ec"
+ },
+ "keccak": {
+  "verdict": "skip",
+  "kind": "native check",
+  "does": "Checks that the compiled file already inside the package loads. Compiles from source only if it does not.",
+  "without": "Works from the compiled file in the package. On a platform with no prebuilt file, allow it.",
+  "version": "3.0.4",
+  "fingerprint": "c93037aff2ca0c86"
+ },
+ "kerberos": {
+  "verdict": "allow",
+  "kind": "native build",
+  "does": "Downloads a prebuilt file, or compiles one.",
+  "without": "Does not load: the compiled file is missing.",
+  "version": "8.0.0",
+  "fingerprint": "d6ede3828c6b39b8"
+ },
+ "keytar": {
+  "verdict": "allow",
+  "kind": "native build",
+  "does": "Downloads a prebuilt file, or compiles one.",
+  "without": "Does not load: the compiled file is missing.",
+  "version": "7.9.0",
+  "fingerprint": "0dc4f0cbb1f07a89"
+ },
+ "koffi": {
+  "verdict": "skip",
+  "kind": "native check",
+  "does": "Looks for the prebuilt library and compiles it only if missing.",
+  "without": "Works from the optional dependency.",
+  "version": "3.6.0",
+  "fingerprint": "7cf5728bc70f8f82"
+ },
+ "lefthook": {
+  "verdict": "depends",
+  "kind": "git hooks",
+  "does": "Installs the Git hooks for your repository.",
+  "without": "The command works, but your hooks are not set up. Run \"npx lefthook install\" once, or allow it.",
+  "version": "2.3.3",
+  "fingerprint": "3e33ce0054a7b4e2"
+ },
+ "leveldown": {
+  "verdict": "skip",
+  "kind": "native check",
+  "does": "Checks that the compiled file already inside the package loads. Compiles from source only if it does not.",
+  "without": "Works from the compiled file in the package. On a platform with no prebuilt file, allow it.",
+  "version": "6.1.1",
+  "fingerprint": "cac6fd22c1521f99"
+ },
+ "libpq": {
+  "verdict": "allow",
+  "kind": "native build",
+  "does": "Compiles the add-on on your machine.",
+  "without": "Does not load: the compiled file is missing.",
+  "version": "1.11.0",
+  "fingerprint": "6d600ac03f2558aa"
+ },
+ "libxmljs2": {
+  "verdict": "allow",
+  "kind": "native build",
+  "does": "Downloads a prebuilt file, or compiles one.",
+  "without": "Does not load: the compiled file is missing.",
+  "version": "0.37.0",
+  "fingerprint": "6fa168c302acc2d3"
+ },
+ "lmdb": {
+  "verdict": "skip",
+  "kind": "native check",
+  "does": "Checks that the compiled file for your platform arrived as an optional dependency.",
+  "without": "Works from the optional dependency. Allow it only if you install with optional dependencies turned off.",
+  "version": "3.5.12",
+  "fingerprint": "61267b3b12f04930"
+ },
+ "lz4": {
+  "verdict": "allow",
+  "kind": "native build",
+  "does": "Compiles the add-on on your machine.",
+  "without": "Does not load: the compiled file is missing.",
+  "version": "0.6.5",
+  "fingerprint": "6d600ac03f2558aa"
+ },
+ "memlab": {
+  "verdict": "skip",
+  "kind": "setup",
+  "does": "Changes the first line of the command file for some Linux systems.",
+  "without": "The library works. If the command will not start, allow it.",
+  "version": "2.0.7",
+  "fingerprint": "d8b51980fbef50d7"
+ },
+ "mongodb-client-encryption": {
+  "verdict": "allow",
+  "kind": "native build",
+  "does": "Downloads a prebuilt file, or compiles one.",
+  "without": "Does not load: the compiled file is missing.",
+  "version": "8.0.0",
+  "fingerprint": "d6ede3828c6b39b8"
+ },
+ "mongodb-memory-server": {
+  "verdict": "skip",
+  "kind": "download",
+  "does": "Downloads the MongoDB binary ahead of time.",
+  "without": "The binary is downloaded when the first test starts.",
+  "version": "12.1.0",
+  "fingerprint": "f43334cd67c02c26"
+ },
+ "mozjpeg": {
+  "verdict": "allow",
+  "kind": "download",
+  "does": "Fetches or compiles the image tool.",
+  "without": "The command fails: the binary is missing.",
+  "version": "8.0.0",
+  "fingerprint": "8a054fa5003df6f5"
+ },
+ "msgpackr-extract": {
+  "verdict": "skip",
+  "kind": "native check",
+  "does": "Checks that the compiled file for your platform arrived as an optional dependency.",
+  "without": "Works from the optional dependency. Allow it only if you install with optional dependencies turned off.",
+  "version": "3.0.7",
+  "fingerprint": "61267b3b12f04930"
+ },
+ "n8n-nodes-evolution-api": {
+  "verdict": "skip",
+  "kind": "guard",
+  "does": "Left over from the author's own repository. It insists on pnpm there.",
+  "without": "Nothing changes.",
+  "version": "1.0.4",
+  "fingerprint": "7e8d52b8a76961ff"
+ },
+ "netlify": {
+  "verdict": "skip",
+  "kind": "message",
+  "does": "Prints a welcome message and next steps.",
+  "without": "The command line works. You only miss the message.",
+  "version": "27.33.0",
+  "fingerprint": "29b205a297bcab13"
+ },
+ "netlify-cli": {
+  "verdict": "skip",
+  "kind": "message",
+  "does": "Prints a welcome message and next steps.",
+  "without": "The command line works. You only miss the message.",
+  "version": "27.33.0",
+  "fingerprint": "29b205a297bcab13"
+ },
+ "nice-napi": {
+  "verdict": "skip",
+  "kind": "native check",
+  "does": "Checks that the compiled file already inside the package loads. Compiles from source only if it does not.",
+  "without": "Works from the compiled file in the package. On a platform with no prebuilt file, allow it.",
+  "version": "1.0.2",
+  "fingerprint": "cac6fd22c1521f99"
+ },
+ "node": {
+  "verdict": "allow",
+  "kind": "download",
+  "does": "Installs the Node.js build for your platform.",
+  "without": "The command fails: the binary is missing.",
+  "version": "27.0.0-alpha.0.5.0",
+  "fingerprint": "8c8b6488d360deb4"
+ },
+ "node-liblzma": {
+  "verdict": "skip",
+  "kind": "native check",
+  "does": "Checks that the compiled file already inside the package loads. Compiles from source only if it does not.",
+  "without": "Works from the compiled file in the package. On a platform with no prebuilt file, allow it.",
+  "version": "5.2.0",
+  "fingerprint": "cac6fd22c1521f99"
+ },
+ "node-llama-cpp": {
+  "verdict": "skip",
+  "kind": "native check",
+  "does": "Checks the bundled llama.cpp build and downloads or compiles one if none fits.",
+  "without": "Works from the optional dependency on common platforms.",
+  "version": "3.22.5",
+  "fingerprint": "7d9d88a2df7f6e05"
+ },
+ "node-pty": {
+  "verdict": "depends",
+  "kind": "native build",
+  "does": "Uses prebuilt files on macOS and Windows. Compiles on Linux.",
+  "without": "Works on macOS and Windows. On Linux it does not load.",
+  "version": "1.1.0",
+  "fingerprint": "1a45feb27aa3d5bf"
+ },
+ "node-sass": {
+  "verdict": "allow",
+  "kind": "native build",
+  "does": "Downloads a prebuilt file, or compiles one.",
+  "without": "Does not load: the compiled file is missing.",
+  "version": "9.0.0",
+  "fingerprint": "652ec2de75105285"
+ },
+ "nx": {
+  "verdict": "skip",
+  "kind": "speed-up",
+  "does": "Warms up the Nx cache and cloud client for the workspace.",
+  "without": "Works. The first command does that work itself.",
+  "version": "24.2.1",
+  "fingerprint": "ac702e4dd32ff5f6"
+ },
+ "onnxruntime-node": {
+  "verdict": "depends",
+  "kind": "download",
+  "does": "Downloads GPU libraries on Linux when installed globally or when you ask for them.",
+  "without": "CPU use works. Allow it if you need CUDA on Linux.",
+  "version": "1.31.1",
+  "fingerprint": "4428a5a292a6c92a"
+ },
+ "openclaw": {
+  "verdict": "unsettled",
+  "kind": "setup",
+  "does": "Checks your package manager and sets up bundled plugins.",
+  "without": "Not tested yet.",
+  "version": "2026.12.23",
+  "fingerprint": "1fb67fcfc84629a0"
+ },
+ "opencode-ai": {
+  "verdict": "allow",
+  "kind": "download",
+  "does": "Moves the real binary into place of a placeholder.",
+  "without": "The command stops and tells you the install script did not run.",
+  "version": "1.19.6",
+  "fingerprint": "c7b0c726e412fdad"
+ },
+ "optipng-bin": {
+  "verdict": "allow",
+  "kind": "download",
+  "does": "Fetches or compiles the image tool.",
+  "without": "The command fails: the binary is missing.",
+  "version": "9.0.0",
+  "fingerprint": "799afe175f8f53c4"
+ },
+ "oracledb": {
+  "verdict": "skip",
+  "kind": "native check",
+  "does": "Checks that your platform is supported and prints advice.",
+  "without": "Works in the default Thin mode.",
+  "version": "26.2.0",
+  "fingerprint": "f320ede70b559761"
+ },
+ "phantomjs-prebuilt": {
+  "verdict": "allow",
+  "kind": "download",
+  "does": "Downloads the binary.",
+  "without": "The command fails: the binary is missing.",
+  "version": "2.1.16",
+  "fingerprint": "9e68fbe204bf178d"
+ },
+ "playwright-chromium": {
+  "verdict": "depends",
+  "kind": "download",
+  "does": "Downloads the browser.",
+  "without": "You get no browser. Skip it if you run \"npx playwright install\" yourself.",
+  "version": "1.66.1",
+  "fingerprint": "00f2e9e390b26f14"
+ },
+ "plyr": {
+  "verdict": "skip",
+  "kind": "guard",
+  "does": "Left over from the author's own repository. It insists on pnpm there.",
+  "without": "Nothing changes.",
+  "version": "3.8.5",
+  "fingerprint": "7e8d52b8a76961ff"
+ },
+ "pngquant-bin": {
+  "verdict": "allow",
+  "kind": "download",
+  "does": "Fetches or compiles the image tool.",
+  "without": "The command fails: the binary is missing.",
+  "version": "9.0.0",
+  "fingerprint": "64f02684a82864ba"
+ },
+ "pnpm": {
+  "verdict": "skip",
+  "kind": "speed-up",
+  "does": "Links the pnpm binary into place ahead of time.",
+  "without": "Works. The binary comes from the optional dependency.",
+  "version": "12.31.0",
+  "fingerprint": "352c3aa75704701d"
+ },
+ "postinstall-postinstall": {
+  "verdict": "depends",
+  "kind": "setup",
+  "does": "Runs your own project's postinstall script again after \"yarn remove\".",
+  "without": "Only matters on Yarn 1. That is the package's whole purpose.",
+  "version": "2.1.0",
+  "fingerprint": "08974e148bdc068f"
+ },
+ "pprof": {
+  "verdict": "allow",
+  "kind": "native build",
+  "does": "Compiles the add-on on your machine.",
+  "without": "Does not load: the compiled file is missing.",
+  "version": "5.0.0",
+  "fingerprint": "6d600ac03f2558aa"
+ },
+ "pre-commit": {
+  "verdict": "depends",
+  "kind": "git hooks",
+  "does": "Installs a pre-commit Git hook.",
+  "without": "Your pre-commit hook is not set up.",
+  "version": "2.0.0",
+  "fingerprint": "242bed767ca4d213"
+ },
+ "puppeteer": {
+  "verdict": "depends",
+  "kind": "download",
+  "does": "Downloads Chrome.",
+  "without": "You get no browser. Skip it if you use your own Chrome or run \"npx puppeteer browsers install\".",
+  "version": "26.3.0",
+  "fingerprint": "a9f2552352ac95da"
+ },
+ "re2": {
+  "verdict": "allow",
+  "kind": "native build",
+  "does": "Downloads a prebuilt file, or compiles one.",
+  "without": "Does not load: the compiled file is missing.",
+  "version": "1.28.0",
+  "fingerprint": "14cba422d1cd0867"
+ },
+ "react-lottie": {
+  "verdict": "skip",
+  "kind": "message",
+  "does": "Prints a thank-you or funding message.",
+  "without": "Nothing changes.",
+  "version": "2.5.12",
+  "fingerprint": "285a847928c63b4b"
+ },
+ "react-native-enriched-markdown": {
+  "verdict": "depends",
+  "kind": "download",
+  "does": "Downloads native code for highlighting and maths.",
+  "without": "Skip it if you turned both off in package.json. Otherwise allow it.",
+  "version": "1.2.0",
+  "fingerprint": "956e79ea8cc2a1c2"
+ },
+ "react-native-inappbrowser-reborn": {
+  "verdict": "skip",
+  "kind": "message",
+  "does": "Prints a thank-you or funding message.",
+  "without": "Nothing changes.",
+  "version": "3.7.1",
+  "fingerprint": "da6ae9ea5dfb0a0d"
+ },
+ "redis-memory-server": {
+  "verdict": "skip",
+  "kind": "download",
+  "does": "Downloads and builds Redis ahead of time.",
+  "without": "Redis is built when the first test starts.",
+  "version": "0.18.2",
+  "fingerprint": "98e55447438b3435"
+ },
+ "secp256k1": {
+  "verdict": "skip",
+  "kind": "native check",
+  "does": "Checks that the compiled file already inside the package loads. Compiles from source only if it does not.",
+  "without": "Works from the compiled file in the package. On a platform with no prebuilt file, allow it.",
+  "version": "5.0.2",
+  "fingerprint": "c93037aff2ca0c86"
+ },
+ "serverless": {
+  "verdict": "skip",
+  "kind": "download",
+  "does": "Downloads the Serverless Framework binary.",
+  "without": "The first serverless command downloads it instead.",
+  "version": "4.50.0",
+  "fingerprint": "f82717cdfda0862e"
+ },
+ "simple-git-hooks": {
+  "verdict": "depends",
+  "kind": "git hooks",
+  "does": "Installs the Git hooks for your repository.",
+  "without": "The command works, but your hooks are not set up. Run \"npx simple-git-hooks\" once, or allow it.",
+  "version": "2.14.0",
+  "fingerprint": "866689a378ca01ee"
+ },
+ "snyk": {
+  "verdict": "skip",
+  "kind": "download",
+  "does": "Downloads the Snyk binary.",
+  "without": "The first snyk command downloads it instead.",
+  "version": "1.1310.0",
+  "fingerprint": "272e919478d801fd"
+ },
+ "sqlite3": {
+  "verdict": "allow",
+  "kind": "native build",
+  "does": "Downloads a prebuilt file, or compiles one.",
+  "without": "Does not load: the compiled file is missing.",
+  "version": "6.0.1",
+  "fingerprint": "db4904e152d3472c"
+ },
+ "sse4_crc32": {
+  "verdict": "allow",
+  "kind": "native build",
+  "does": "Compiles the add-on on your machine.",
+  "without": "Does not load: the compiled file is missing.",
+  "version": "7.0.0",
+  "fingerprint": "6d600ac03f2558aa"
+ },
+ "ssh2": {
+  "verdict": "skip",
+  "kind": "speed-up",
+  "does": "Compiles an optional crypto add-on.",
+  "without": "Works with Node's own crypto. Some transfers may be slower.",
+  "version": "2.0.0",
+  "fingerprint": "b5fa19ebb91e69d8"
+ },
+ "stream-chat": {
+  "verdict": "skip",
+  "kind": "no-op",
+  "does": "Looks for a file that is not in the published package, so it does nothing.",
+  "without": "Nothing changes.",
+  "version": "10.9.0",
+  "fingerprint": "8fb931bda1b5b6ca"
+ },
+ "stream-chat-react": {
+  "verdict": "skip",
+  "kind": "no-op",
+  "does": "Looks for a file that is not in the published package, so it does nothing.",
+  "without": "Nothing changes.",
+  "version": "15.3.0",
+  "fingerprint": "8fb931bda1b5b6ca"
+ },
+ "svelte-preprocess": {
+  "verdict": "skip",
+  "kind": "message",
+  "does": "Prints a deprecation or setup notice.",
+  "without": "Nothing changes.",
+  "version": "6.0.6",
+  "fingerprint": "63c2e9500da4837a"
+ },
+ "tesseract.js": {
+  "verdict": "skip",
+  "kind": "message",
+  "does": "Prints a thank-you or funding message.",
+  "without": "Nothing changes.",
+  "version": "7.0.0",
+  "fingerprint": "da6ae9ea5dfb0a0d"
+ },
+ "tldjs": {
+  "verdict": "skip",
+  "kind": "download",
+  "does": "Updates the domain rules only if you set a config flag.",
+  "without": "You get the rules as published.",
+  "version": "2.3.2",
+  "fingerprint": "5f4914e1fc4033d9"
+ },
+ "tree-sitter": {
+  "verdict": "skip",
+  "kind": "native check",
+  "does": "Checks that the compiled file already inside the package loads. Compiles from source only if it does not.",
+  "without": "Works from the compiled file in the package. On a platform with no prebuilt file, allow it.",
+  "version": "0.25.1",
+  "fingerprint": "cac6fd22c1521f99"
+ },
+ "tree-sitter-bash": {
+  "verdict": "skip",
+  "kind": "native check",
+  "does": "Checks that the compiled file already inside the package loads. Compiles from source only if it does not.",
+  "without": "Works from the compiled file in the package. On a platform with no prebuilt file, allow it.",
+  "version": "0.25.1",
+  "fingerprint": "cac6fd22c1521f99"
+ },
+ "tree-sitter-go": {
+  "verdict": "skip",
+  "kind": "native check",
+  "does": "Checks that the compiled file already inside the package loads. Compiles from source only if it does not.",
+  "without": "Works from the compiled file in the package. On a platform with no prebuilt file, allow it.",
+  "version": "0.25.0",
+  "fingerprint": "cac6fd22c1521f99"
+ },
+ "tree-sitter-java": {
+  "verdict": "skip",
+  "kind": "native check",
+  "does": "Checks that the compiled file already inside the package loads. Compiles from source only if it does not.",
+  "without": "Works from the compiled file in the package. On a platform with no prebuilt file, allow it.",
+  "version": "0.23.5",
+  "fingerprint": "cac6fd22c1521f99"
+ },
+ "tree-sitter-javascript": {
+  "verdict": "skip",
+  "kind": "native check",
+  "does": "Checks that the compiled file already inside the package loads. Compiles from source only if it does not.",
+  "without": "Works from the compiled file in the package. On a platform with no prebuilt file, allow it.",
+  "version": "0.25.0",
+  "fingerprint": "cac6fd22c1521f99"
+ },
+ "tree-sitter-json": {
+  "verdict": "skip",
+  "kind": "native check",
+  "does": "Checks that the compiled file already inside the package loads. Compiles from source only if it does not.",
+  "without": "Works from the compiled file in the package. On a platform with no prebuilt file, allow it.",
+  "version": "0.24.8",
+  "fingerprint": "cac6fd22c1521f99"
+ },
+ "tree-sitter-python": {
+  "verdict": "skip",
+  "kind": "native check",
+  "does": "Checks that the compiled file already inside the package loads. Compiles from source only if it does not.",
+  "without": "Works from the compiled file in the package. On a platform with no prebuilt file, allow it.",
+  "version": "0.25.0",
+  "fingerprint": "cac6fd22c1521f99"
+ },
+ "tree-sitter-rust": {
+  "verdict": "skip",
+  "kind": "native check",
+  "does": "Checks that the compiled file already inside the package loads. Compiles from source only if it does not.",
+  "without": "Works from the compiled file in the package. On a platform with no prebuilt file, allow it.",
+  "version": "0.24.0",
+  "fingerprint": "cac6fd22c1521f99"
+ },
+ "tree-sitter-typescript": {
+  "verdict": "skip",
+  "kind": "native check",
+  "does": "Checks that the compiled file already inside the package loads. Compiles from source only if it does not.",
+  "without": "Works from the compiled file in the package. On a platform with no prebuilt file, allow it.",
+  "version": "0.23.2",
+  "fingerprint": "cac6fd22c1521f99"
+ },
+ "ttf2woff2": {
+  "verdict": "skip",
+  "kind": "speed-up",
+  "does": "Tries to compile a native converter.",
+  "without": "Falls back to WebAssembly or JavaScript.",
+  "version": "8.0.1",
+  "fingerprint": "0432933e434107cc"
+ },
+ "unicode-animations": {
+  "verdict": "skip",
+  "kind": "message",
+  "does": "Prints a thank-you or funding message.",
+  "without": "Nothing changes.",
+  "version": "1.0.3",
+  "fingerprint": "0c9b9af9fd61f3e8"
+ },
+ "union": {
+  "verdict": "unsettled",
+  "kind": "setup",
+  "does": "Runs an old tool that edits your lockfile.",
+  "without": "Not tested yet. It fetches a separate package with npx, so read it before you allow it.",
+  "version": "0.6.0",
+  "fingerprint": "eb9ea90811123d2e"
+ },
+ "unix-dgram": {
+  "verdict": "allow",
+  "kind": "native build",
+  "does": "Compiles the add-on on your machine.",
+  "without": "Does not load: the compiled file is missing.",
+  "version": "2.0.7",
+  "fingerprint": "6d600ac03f2558aa"
+ },
+ "utf-8-validate": {
+  "verdict": "skip",
+  "kind": "native check",
+  "does": "Checks that the compiled file already inside the package loads. Compiles from source only if it does not.",
+  "without": "Works from the compiled file in the package. On a platform with no prebuilt file, allow it.",
+  "version": "6.2.0",
+  "fingerprint": "cac6fd22c1521f99"
+ },
+ "vue-demi": {
+  "verdict": "depends",
+  "kind": "setup",
+  "does": "Points the package at Vue 2 or Vue 3, whichever you have.",
+  "without": "Works with Vue 3. On Vue 2, allow it.",
+  "version": "0.14.10",
+  "fingerprint": "a426f1ba25b9e91b"
+ },
+ "web3-bzz": {
+  "verdict": "skip",
+  "kind": "message",
+  "does": "Prints a deprecation or setup notice.",
+  "without": "Nothing changes.",
+  "version": "1.10.3",
+  "fingerprint": "6569408a58e26c66"
+ },
+ "web3-shh": {
+  "verdict": "skip",
+  "kind": "message",
+  "does": "Prints a deprecation or setup notice.",
+  "without": "Nothing changes.",
+  "version": "1.10.3",
+  "fingerprint": "cbef8b75b095f34b"
+ },
+ "workerd": {
+  "verdict": "skip",
+  "kind": "speed-up",
+  "does": "Swaps the small JavaScript launcher for the real binary, so the command starts a little faster.",
+  "without": "Works through the launcher, using the binary from the optional dependency.",
+  "version": "1.20261227.1",
+  "fingerprint": "ac6aaff0684bc3c8"
+ },
+ "yarn": {
+  "verdict": "skip",
+  "kind": "setup",
+  "does": "Cleans up an older global Yarn before a global install.",
+  "without": "Works.",
+  "version": "1.22.22",
+  "fingerprint": "70ec239e1a0b5df8"
+ },
+ "yo": {
+  "verdict": "skip",
+  "kind": "setup",
+  "does": "Runs a diagnostic of your Yeoman setup.",
+  "without": "Nothing changes.",
+  "version": "8.1.0",
+  "fingerprint": "b580d197ea985d05"
+ },
+ "yorkie": {
+  "verdict": "depends",
+  "kind": "git hooks",
+  "does": "Installs a pre-commit Git hook.",
+  "without": "Your pre-commit hook is not set up.",
+  "version": "2.0.0",
+  "fingerprint": "a62ed6f6add30462"
+ },
+ "zeromq": {
+  "verdict": "skip",
+  "kind": "native check",
+  "does": "Checks for a prebuilt file and compiles with CMake if none fits.",
+  "without": "Works from the prebuilt files in the package.",
+  "version": "6.8.0",
+  "fingerprint": "5f97b27ce07cd733"
+ },
+ "zlib": {
+  "verdict": "unsettled",
+  "kind": "native build",
+  "does": "Builds with a tool that Node.js dropped years ago.",
+  "without": "Not tested. Node.js has zlib built in, so you probably want to remove this package.",
+  "version": "1.0.5",
+  "fingerprint": "08dc2043aed055d4"
+ }
+}

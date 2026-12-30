@@ -1,0 +1,152 @@
+[
+ {
+  "name": "@angular/cli",
+  "last": "13.3.11",
+  "first_without": "14.0.0"
+ },
+ {
+  "name": "@biomejs/biome",
+  "last": "1.9.4",
+  "first_without": "2.0.0"
+ },
+ {
+  "name": "@datadog/native-metrics",
+  "last": "3.1.2",
+  "first_without": "4.0.0"
+ },
+ {
+  "name": "@datadog/pprof",
+  "last": "5.16.0",
+  "first_without": "5.17.0"
+ },
+ {
+  "name": "@fortawesome/fontawesome-free",
+  "last": "6.5.2",
+  "first_without": "6.6.0"
+ },
+ {
+  "name": "@nestjs/core",
+  "last": "11.1.24",
+  "first_without": "11.1.25"
+ },
+ {
+  "name": "@prisma/client",
+  "last": "6.19.3",
+  "first_without": "7.0.0"
+ },
+ {
+  "name": "@sentry/cli",
+  "last": "3.8.4",
+  "first_without": "4.0.0"
+ },
+ {
+  "name": "@sentry/profiling-node",
+  "last": "8.55.2",
+  "first_without": "9.0.0"
+ },
+ {
+  "name": "@sveltejs/kit",
+  "last": "2.15.3",
+  "first_without": "2.16.0"
+ },
+ {
+  "name": "@tailwindcss/oxide",
+  "last": "4.1.14",
+  "first_without": "4.1.15"
+ },
+ {
+  "name": "better-sqlite3",
+  "last": "13.0.1",
+  "first_without": "13.0.2"
+ },
+ {
+  "name": "dd-trace",
+  "last": "5.106.0",
+  "first_without": "5.107.0"
+ },
+ {
+  "name": "electron",
+  "last": "41.10.7",
+  "first_without": "42.0.0"
+ },
+ {
+  "name": "farmhash",
+  "last": "4.0.2",
+  "first_without": "5.0.0"
+ },
+ {
+  "name": "husky",
+  "last": "5.1.1",
+  "first_without": "5.1.2"
+ },
+ {
+  "name": "msw",
+  "last": "2.15.0",
+  "first_without": "3.0.0"
+ },
+ {
+  "name": "nodemon",
+  "last": "2.0.19",
+  "first_without": "2.0.20"
+ },
+ {
+  "name": "playwright",
+  "last": "1.37.1",
+  "first_without": "1.38.0"
+ },
+ {
+  "name": "prisma",
+  "last": "7.10.1",
+  "first_without": "8.0.1"
+ },
+ {
+  "name": "protobufjs",
+  "last": "8.5.0",
+  "first_without": "8.6.0"
+ },
+ {
+  "name": "sharp",
+  "last": "0.34.5",
+  "first_without": "0.35.0"
+ },
+ {
+  "name": "skia-canvas",
+  "last": "3.0.8",
+  "first_without": "4.0.0"
+ },
+ {
+  "name": "snappy",
+  "last": "6.3.5",
+  "first_without": "7.0.0"
+ },
+ {
+  "name": "sodium-native",
+  "last": "4.2.0",
+  "first_without": "4.2.1"
+ },
+ {
+  "name": "styled-components",
+  "last": "5.3.6",
+  "first_without": "5.3.7"
+ },
+ {
+  "name": "supabase",
+  "last": "2.98.2",
+  "first_without": "2.99.0"
+ },
+ {
+  "name": "turbo",
+  "last": "1.10.12",
+  "first_without": "1.10.13"
+ },
+ {
+  "name": "unrs-resolver",
+  "last": "1.12.2",
+  "first_without": "1.13.0"
+ },
+ {
+  "name": "usb",
+  "last": "2.19.2",
+  "first_without": "3.0.0"
+ }
+]

@@ -1,0 +1,1 @@
+run('jpegtran', '-version');

@@ -1,0 +1,3 @@
+data/watchlist.tsv linguist-generated
+data/*.json linguist-generated
+test/fixtures/* linguist-generated -text

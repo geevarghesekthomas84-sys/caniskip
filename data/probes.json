@@ -1,0 +1,778 @@
+{
+ "@anthropic-ai/claude-code": {
+  "version": "2.1.358",
+  "result": "fails",
+  "error": "Error: Command failed: node_modules/.bin/claude --version",
+  "date": "2026-12-30",
+  "node": "22.24.0",
+  "platform": "linux-x64"
+ },
+ "@apollo/protobufjs": {
+  "version": "1.2.8",
+  "result": "works",
+  "date": "2026-12-30",
+  "node": "22.24.0",
+  "platform": "linux-x64"
+ },
+ "@ast-grep/cli": {
+  "version": "0.51.4",
+  "result": "works",
+  "date": "2026-12-30",
+  "node": "22.24.0",
+  "platform": "linux-x64"
+ },
+ "@bufbuild/buf": {
+  "version": "1.76.0",
+  "result": "works",
+  "date": "2026-12-30",
+  "node": "22.24.0",
+  "platform": "linux-x64"
+ },
+ "@confluentinc/kafka-javascript": {
+  "version": "1.11.1",
+  "result": "fails",
+  "error": "Error: Could not locate the bindings file. Tried:",
+  "date": "2026-12-30",
+  "node": "22.24.0",
+  "platform": "linux-x64"
+ },
+ "@depot/cli": {
+  "version": "0.0.1-cli.2.103.56",
+  "result": "works",
+  "date": "2026-12-30",
+  "node": "22.24.0",
+  "platform": "linux-x64"
+ },
+ "@embedded-postgres/linux-x64": {
+  "version": "19.0.0-beta.20",
+  "result": "fails",
+  "error": "Error: Command failed: node_modules/@embedded-postgres/linux-x64/native/bin/postgres --version",
+  "date": "2026-12-30",
+  "node": "22.24.0",
+  "platform": "linux-x64"
+ },
+ "@ffmpeg-installer/linux-x64": {
+  "version": "4.1.0",
+  "result": "works",
+  "date": "2026-12-30",
+  "node": "22.24.0",
+  "platform": "linux-x64"
+ },
+ "@firebase/util": {
+  "version": "1.15.4",
+  "result": "works",
+  "date": "2026-12-30",
+  "node": "22.24.0",
+  "platform": "linux-x64"
+ },
+ "@heroui/shared-utils": {
+  "version": "2.1.12",
+  "result": "works",
+  "date": "2026-12-30",
+  "node": "22.24.0",
+  "platform": "linux-x64"
+ },
+ "@mongodb-js/zstd": {
+  "version": "8.0.0",
+  "result": "fails",
+  "error": "Error: Cannot find module '../build/Debug/zstd.node'",
+  "date": "2026-12-30",
+  "node": "22.24.0",
+  "platform": "linux-x64"
+ },
+ "@newrelic/native-metrics": {
+  "version": "13.1.0",
+  "result": "works",
+  "date": "2026-12-30",
+  "node": "22.24.0",
+  "platform": "linux-x64"
+ },
+ "@openrouter/sdk": {
+  "version": "1.5.291",
+  "result": "works",
+  "date": "2026-12-30",
+  "node": "22.24.0",
+  "platform": "linux-x64"
+ },
+ "@parcel/watcher": {
+  "version": "2.6.0",
+  "result": "works",
+  "date": "2026-12-30",
+  "node": "22.24.0",
+  "platform": "linux-x64"
+ },
+ "@pnpm/exe": {
+  "version": "12.31.0",
+  "result": "works",
+  "date": "2026-12-30",
+  "node": "22.24.0",
+  "platform": "linux-x64"
+ },
+ "@railway/cli": {
+  "version": "5.91.2",
+  "result": "fails",
+  "error": "Error: Command failed: node_modules/.bin/railway --version",
+  "date": "2026-12-30",
+  "node": "22.24.0",
+  "platform": "linux-x64"
+ },
+ "@scarf/scarf": {
+  "version": "1.4.0",
+  "result": "works",
+  "date": "2026-12-30",
+  "node": "22.24.0",
+  "platform": "linux-x64"
+ },
+ "@sentry/node-cpu-profiler": {
+  "version": "2.5.0",
+  "result": "works",
+  "date": "2026-12-30",
+  "node": "22.24.0",
+  "platform": "linux-x64"
+ },
+ "@serialport/bindings-cpp": {
+  "version": "13.0.1",
+  "result": "works",
+  "date": "2026-12-30",
+  "node": "22.24.0",
+  "platform": "linux-x64"
+ },
+ "@swc/core": {
+  "version": "1.16.32",
+  "result": "works",
+  "date": "2026-12-30",
+  "node": "22.24.0",
+  "platform": "linux-x64"
+ },
+ "@tsparticles/engine": {
+  "version": "4.6.0",
+  "result": "works",
+  "date": "2026-12-30",
+  "node": "22.24.0",
+  "platform": "linux-x64"
+ },
+ "@vscode/vsce-sign": {
+  "version": "2.1.1",
+  "result": "fails",
+  "error": "AssertionError [ERR_ASSERTION]: bin/vsce-sign is missing",
+  "date": "2026-12-30",
+  "node": "22.24.0",
+  "platform": "linux-x64"
+ },
+ "agent-browser": {
+  "version": "0.45.1",
+  "result": "works",
+  "date": "2026-12-30",
+  "node": "22.24.0",
+  "platform": "linux-x64"
+ },
+ "argon2": {
+  "version": "0.45.3",
+  "result": "works",
+  "date": "2026-12-30",
+  "node": "22.24.0",
+  "platform": "linux-x64"
+ },
+ "aws-crt": {
+  "version": "1.33.6",
+  "result": "works",
+  "date": "2026-12-30",
+  "node": "22.24.0",
+  "platform": "linux-x64"
+ },
+ "aws-sdk": {
+  "version": "2.1693.0",
+  "result": "works",
+  "date": "2026-12-30",
+  "node": "22.24.0",
+  "platform": "linux-x64"
+ },
+ "bcrypt": {
+  "version": "6.0.0",
+  "result": "works",
+  "date": "2026-12-30",
+  "node": "22.24.0",
+  "platform": "linux-x64"
+ },
+ "bigint-buffer": {
+  "version": "1.1.5",
+  "result": "works",
+  "date": "2026-12-30",
+  "node": "22.24.0",
+  "platform": "linux-x64"
+ },
+ "browser-tabs-lock": {
+  "version": "1.3.0",
+  "result": "works",
+  "date": "2026-12-30",
+  "node": "22.24.0",
+  "platform": "linux-x64"
+ },
+ "bufferutil": {
+  "version": "4.3.0",
+  "result": "works",
+  "date": "2026-12-30",
+  "node": "22.24.0",
+  "platform": "linux-x64"
+ },
+ "bun": {
+  "version": "1.5.0",
+  "result": "fails",
+  "error": "Error: Command failed: node_modules/.bin/bun --version",
+  "date": "2026-12-30",
+  "node": "22.24.0",
+  "platform": "linux-x64"
+ },
+ "canvas": {
+  "version": "3.2.5",
+  "result": "fails",
+  "error": "Error: Cannot find module '../build/Release/canvas.node'",
+  "date": "2026-12-30",
+  "node": "22.24.0",
+  "platform": "linux-x64"
+ },
+ "cbor-extract": {
+  "version": "2.2.3",
+  "result": "works",
+  "date": "2026-12-30",
+  "node": "22.24.0",
+  "platform": "linux-x64"
+ },
+ "chromedriver": {
+  "version": "159.0.4",
+  "result": "fails",
+  "error": "Error: Command failed: node_modules/.bin/chromedriver --version",
+  "date": "2026-12-30",
+  "node": "22.24.0",
+  "platform": "linux-x64"
+ },
+ "core-js": {
+  "version": "3.52.0",
+  "result": "works",
+  "date": "2026-12-30",
+  "node": "22.24.0",
+  "platform": "linux-x64"
+ },
+ "core-js-pure": {
+  "version": "3.52.0",
+  "result": "works",
+  "date": "2026-12-30",
+  "node": "22.24.0",
+  "platform": "linux-x64"
+ },
+ "cpu-features": {
+  "version": "0.0.10",
+  "result": "fails",
+  "error": "Error: Cannot find module '../build/Release/cpufeatures.node'",
+  "date": "2026-12-30",
+  "node": "22.24.0",
+  "platform": "linux-x64"
+ },
+ "cypress": {
+  "version": "16.7.0",
+  "result": "fails",
+  "error": "Error: Command failed: node_modules/.bin/cypress verify",
+  "date": "2026-12-30",
+  "node": "22.24.0",
+  "platform": "linux-x64"
+ },
+ "deasync": {
+  "version": "0.1.33",
+  "result": "works",
+  "date": "2026-12-30",
+  "node": "22.24.0",
+  "platform": "linux-x64"
+ },
+ "dprint": {
+  "version": "0.67.2",
+  "result": "works",
+  "date": "2026-12-30",
+  "node": "22.24.0",
+  "platform": "linux-x64"
+ },
+ "duckdb": {
+  "version": "1.4.4",
+  "result": "fails",
+  "error": "Error: Cannot find module './node_modules/duckdb/lib/binding/duckdb.node'",
+  "date": "2026-12-30",
+  "node": "22.24.0",
+  "platform": "linux-x64"
+ },
+ "electron-winstaller": {
+  "version": "5.4.4",
+  "result": "fails",
+  "error": "AssertionError [ERR_ASSERTION]: vendor/7z.exe is missing",
+  "date": "2026-12-30",
+  "node": "22.24.0",
+  "platform": "linux-x64"
+ },
+ "es5-ext": {
+  "version": "0.10.64",
+  "result": "works",
+  "date": "2026-12-30",
+  "node": "22.24.0",
+  "platform": "linux-x64"
+ },
+ "esbuild": {
+  "version": "0.28.2",
+  "result": "works",
+  "date": "2026-12-30",
+  "node": "22.24.0",
+  "platform": "linux-x64"
+ },
+ "exifreader": {
+  "version": "4.60.1",
+  "result": "works",
+  "date": "2026-12-30",
+  "node": "22.24.0",
+  "platform": "linux-x64"
+ },
+ "ffmpeg-static": {
+  "version": "5.3.0",
+  "result": "fails",
+  "error": "result.error = new ErrnoException(result.error, 'spawnSync ' + options.file);",
+  "date": "2026-12-30",
+  "node": "22.24.0",
+  "platform": "linux-x64"
+ },
+ "free-email-domains": {
+  "version": "1.16.50",
+  "result": "works",
+  "date": "2026-12-30",
+  "node": "22.24.0",
+  "platform": "linux-x64"
+ },
+ "gifsicle": {
+  "version": "7.0.1",
+  "result": "fails",
+  "error": "Error: Command failed: node_modules/.bin/gifsicle --version",
+  "date": "2026-12-30",
+  "node": "22.24.0",
+  "platform": "linux-x64"
+ },
+ "grpc-tools": {
+  "version": "1.13.1",
+  "result": "fails",
+  "error": "Error: Command failed: node_modules/.bin/grpc_tools_node_protoc --version",
+  "date": "2026-12-30",
+  "node": "22.24.0",
+  "platform": "linux-x64"
+ },
+ "hugo-extended": {
+  "version": "0.172.2",
+  "result": "works",
+  "date": "2026-12-30",
+  "node": "22.24.0",
+  "platform": "linux-x64"
+ },
+ "inferno": {
+  "version": "10.0.1",
+  "result": "works",
+  "date": "2026-12-30",
+  "node": "22.24.0",
+  "platform": "linux-x64"
+ },
+ "jpegtran-bin": {
+  "version": "7.0.0",
+  "result": "fails",
+  "error": "Error: Command failed: node_modules/.bin/jpegtran -version",
+  "date": "2026-12-30",
+  "node": "22.24.0",
+  "platform": "linux-x64"
+ },
+ "keccak": {
+  "version": "3.0.4",
+  "result": "works",
+  "date": "2026-12-30",
+  "node": "22.24.0",
+  "platform": "linux-x64"
+ },
+ "kerberos": {
+  "version": "8.0.0",
+  "result": "fails",
+  "error": "Error: Cannot find module '../build/Debug/kerberos.node'",
+  "date": "2026-12-30",
+  "node": "22.24.0",
+  "platform": "linux-x64"
+ },
+ "keytar": {
+  "version": "7.9.0",
+  "result": "fails",
+  "error": "Error: Cannot find module '../build/Release/keytar.node'",
+  "date": "2026-12-30",
+  "node": "22.24.0",
+  "platform": "linux-x64"
+ },
+ "koffi": {
+  "version": "3.6.0",
+  "result": "works",
+  "date": "2026-12-30",
+  "node": "22.24.0",
+  "platform": "linux-x64"
+ },
+ "lefthook": {
+  "version": "2.3.3",
+  "result": "works",
+  "date": "2026-12-30",
+  "node": "22.24.0",
+  "platform": "linux-x64"
+ },
+ "leveldown": {
+  "version": "6.1.1",
+  "result": "works",
+  "date": "2026-12-30",
+  "node": "22.24.0",
+  "platform": "linux-x64"
+ },
+ "libpq": {
+  "version": "1.11.0",
+  "result": "fails",
+  "error": "Error: Could not locate the bindings file. Tried:",
+  "date": "2026-12-30",
+  "node": "22.24.0",
+  "platform": "linux-x64"
+ },
+ "libxmljs2": {
+  "version": "0.37.0",
+  "result": "fails",
+  "error": "Error: Could not locate the bindings file. Tried:",
+  "date": "2026-12-30",
+  "node": "22.24.0",
+  "platform": "linux-x64"
+ },
+ "lmdb": {
+  "version": "3.5.12",
+  "result": "works",
+  "date": "2026-12-30",
+  "node": "22.24.0",
+  "platform": "linux-x64"
+ },
+ "lz4": {
+  "version": "0.6.5",
+  "result": "fails",
+  "error": "Error: ./node_modules/lz4/build/Release/xxhash.node: invalid ELF header",
+  "date": "2026-12-30",
+  "node": "22.24.0",
+  "platform": "linux-x64"
+ },
+ "mongodb-client-encryption": {
+  "version": "8.0.0",
+  "result": "fails",
+  "error": "Error: Cannot find module '../build/Debug/mongocrypt.node'",
+  "date": "2026-12-30",
+  "node": "22.24.0",
+  "platform": "linux-x64"
+ },
+ "mongodb-memory-server": {
+  "version": "12.1.0",
+  "result": "works",
+  "date": "2026-12-30",
+  "node": "22.24.0",
+  "platform": "linux-x64"
+ },
+ "mozjpeg": {
+  "version": "8.0.0",
+  "result": "fails",
+  "error": "Error: Command failed: node_modules/.bin/mozjpeg -version",
+  "date": "2026-12-30",
+  "node": "22.24.0",
+  "platform": "linux-x64"
+ },
+ "msgpackr-extract": {
+  "version": "3.0.7",
+  "result": "works",
+  "date": "2026-12-30",
+  "node": "22.24.0",
+  "platform": "linux-x64"
+ },
+ "nice-napi": {
+  "version": "1.0.2",
+  "result": "works",
+  "date": "2026-12-30",
+  "node": "22.24.0",
+  "platform": "linux-x64"
+ },
+ "node-llama-cpp": {
+  "version": "3.22.5",
+  "result": "works",
+  "date": "2026-12-30",
+  "node": "22.24.0",
+  "platform": "linux-x64"
+ },
+ "node-pty": {
+  "version": "1.1.0",
+  "result": "fails",
+  "error": "Error: Failed to load native module: pty.node, checked: build/Release, build/Debug, prebuilds/linux-x64: Error: Cannot find module './prebuilds/linux-x64//pty.node'",
+  "date": "2026-12-30",
+  "node": "22.24.0",
+  "platform": "linux-x64"
+ },
+ "node-sass": {
+  "version": "9.0.0",
+  "result": "fails",
+  "error": "Error: Node Sass does not yet support your current environment: Linux 64-bit with Unsupported runtime (127)",
+  "date": "2026-12-30",
+  "node": "22.24.0",
+  "platform": "linux-x64"
+ },
+ "nx": {
+  "version": "24.2.1",
+  "result": "works",
+  "date": "2026-12-30",
+  "node": "22.24.0",
+  "platform": "linux-x64"
+ },
+ "onnxruntime-node": {
+  "version": "1.31.1",
+  "result": "works",
+  "date": "2026-12-30",
+  "node": "22.24.0",
+  "platform": "linux-x64"
+ },
+ "opencode-ai": {
+  "version": "1.19.6",
+  "result": "fails",
+  "error": "Error: Command failed: node_modules/.bin/opencode --version",
+  "date": "2026-12-30",
+  "node": "22.24.0",
+  "platform": "linux-x64"
+ },
+ "optipng-bin": {
+  "version": "9.0.0",
+  "result": "fails",
+  "error": "Error: Command failed: node_modules/.bin/optipng --version",
+  "date": "2026-12-30",
+  "node": "22.24.0",
+  "platform": "linux-x64"
+ },
+ "oracledb": {
+  "version": "26.2.0",
+  "result": "works",
+  "date": "2026-12-30",
+  "node": "22.24.0",
+  "platform": "linux-x64"
+ },
+ "pngquant-bin": {
+  "version": "9.0.0",
+  "result": "fails",
+  "error": "Error: Command failed: node_modules/.bin/pngquant --version",
+  "date": "2026-12-30",
+  "node": "22.24.0",
+  "platform": "linux-x64"
+ },
+ "pnpm": {
+  "version": "12.31.0",
+  "result": "works",
+  "date": "2026-12-30",
+  "node": "22.24.0",
+  "platform": "linux-x64"
+ },
+ "pprof": {
+  "version": "5.0.0",
+  "result": "fails",
+  "error": "Error: Could not locate the bindings file. Tried:",
+  "date": "2026-12-30",
+  "node": "22.24.0",
+  "platform": "linux-x64"
+ },
+ "puppeteer": {
+  "version": "26.3.0",
+  "result": "fails",
+  "error": "Error: Could not find Chrome (ver. 160.0.8195.19). This can occur if either",
+  "date": "2026-12-30",
+  "node": "22.24.0",
+  "platform": "linux-x64"
+ },
+ "re2": {
+  "version": "1.28.0",
+  "result": "fails",
+  "error": "Error: Cannot find module './build/Release/re2.node'",
+  "date": "2026-12-30",
+  "node": "22.24.0",
+  "platform": "linux-x64"
+ },
+ "secp256k1": {
+  "version": "5.0.2",
+  "result": "works",
+  "date": "2026-12-30",
+  "node": "22.24.0",
+  "platform": "linux-x64"
+ },
+ "simple-git-hooks": {
+  "version": "2.14.0",
+  "result": "works",
+  "date": "2026-12-30",
+  "node": "22.24.0",
+  "platform": "linux-x64"
+ },
+ "sqlite3": {
+  "version": "6.0.1",
+  "result": "fails",
+  "error": "Error: Could not locate the bindings file. Tried:",
+  "date": "2026-12-30",
+  "node": "22.24.0",
+  "platform": "linux-x64"
+ },
+ "ssh2": {
+  "version": "2.0.0",
+  "result": "works",
+  "date": "2026-12-30",
+  "node": "22.24.0",
+  "platform": "linux-x64"
+ },
+ "stream-chat": {
+  "version": "10.9.0",
+  "result": "works",
+  "date": "2026-12-30",
+  "node": "22.24.0",
+  "platform": "linux-x64"
+ },
+ "svelte-preprocess": {
+  "version": "6.0.6",
+  "result": "works",
+  "date": "2026-12-30",
+  "node": "22.24.0",
+  "platform": "linux-x64"
+ },
+ "tesseract.js": {
+  "version": "7.0.0",
+  "result": "works",
+  "date": "2026-12-30",
+  "node": "22.24.0",
+  "platform": "linux-x64"
+ },
+ "tldjs": {
+  "version": "2.3.2",
+  "result": "works",
+  "date": "2026-12-30",
+  "node": "22.24.0",
+  "platform": "linux-x64"
+ },
+ "tree-sitter": {
+  "version": "0.25.1",
+  "result": "works",
+  "date": "2026-12-30",
+  "node": "22.24.0",
+  "platform": "linux-x64"
+ },
+ "tree-sitter-bash": {
+  "version": "0.25.1",
+  "result": "works",
+  "date": "2026-12-30",
+  "node": "22.24.0",
+  "platform": "linux-x64"
+ },
+ "tree-sitter-go": {
+  "version": "0.25.0",
+  "result": "works",
+  "date": "2026-12-30",
+  "node": "22.24.0",
+  "platform": "linux-x64"
+ },
+ "tree-sitter-java": {
+  "version": "0.23.5",
+  "result": "works",
+  "date": "2026-12-30",
+  "node": "22.24.0",
+  "platform": "linux-x64"
+ },
+ "tree-sitter-javascript": {
+  "version": "0.25.0",
+  "result": "works",
+  "date": "2026-12-30",
+  "node": "22.24.0",
+  "platform": "linux-x64"
+ },
+ "tree-sitter-json": {
+  "version": "0.24.8",
+  "result": "works",
+  "date": "2026-12-30",
+  "node": "22.24.0",
+  "platform": "linux-x64"
+ },
+ "tree-sitter-python": {
+  "version": "0.25.0",
+  "result": "works",
+  "date": "2026-12-30",
+  "node": "22.24.0",
+  "platform": "linux-x64"
+ },
+ "tree-sitter-rust": {
+  "version": "0.24.0",
+  "result": "works",
+  "date": "2026-12-30",
+  "node": "22.24.0",
+  "platform": "linux-x64"
+ },
+ "tree-sitter-typescript": {
+  "version": "0.23.2",
+  "result": "works",
+  "date": "2026-12-30",
+  "node": "22.24.0",
+  "platform": "linux-x64"
+ },
+ "ttf2woff2": {
+  "version": "8.0.1",
+  "result": "works",
+  "date": "2026-12-30",
+  "node": "22.24.0",
+  "platform": "linux-x64"
+ },
+ "unix-dgram": {
+  "version": "2.0.7",
+  "result": "fails",
+  "error": "Error: Could not locate the bindings file. Tried:",
+  "date": "2026-12-30",
+  "node": "22.24.0",
+  "platform": "linux-x64"
+ },
+ "utf-8-validate": {
+  "version": "6.2.0",
+  "result": "works",
+  "date": "2026-12-30",
+  "node": "22.24.0",
+  "platform": "linux-x64"
+ },
+ "vue-demi": {
+  "version": "0.14.10",
+  "result": "works",
+  "date": "2026-12-30",
+  "node": "22.24.0",
+  "platform": "linux-x64"
+ },
+ "web3-bzz": {
+  "version": "1.10.3",
+  "result": "works",
+  "date": "2026-12-30",
+  "node": "22.24.0",
+  "platform": "linux-x64"
+ },
+ "web3-shh": {
+  "version": "1.10.3",
+  "result": "works",
+  "date": "2026-12-30",
+  "node": "22.24.0",
+  "platform": "linux-x64"
+ },
+ "workerd": {
+  "version": "1.20261227.1",
+  "result": "works",
+  "date": "2026-12-30",
+  "node": "22.24.0",
+  "platform": "linux-x64"
+ },
+ "yarn": {
+  "version": "1.22.22",
+  "result": "works",
+  "date": "2026-12-30",
+  "node": "22.24.0",
+  "platform": "linux-x64"
+ },
+ "zeromq": {
+  "version": "6.8.0",
+  "result": "works",
+  "date": "2026-12-30",
+  "node": "22.24.0",
+  "platform": "linux-x64"
+ }
+}

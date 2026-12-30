@@ -1,0 +1,59 @@
+<main>
+<div class="label">
+  {{TOP}}
+  <div class="claim">
+    <h1>{{SCRIPTS}} of npm's {{TOTAL}} most downloaded packages run a script when you install them. <em>You can skip {{SKIP}}.</em></h1>
+    <p>npm 12, pnpm and Bun now block these scripts and ask you which ones to allow. We read every one, tried {{TESTED}} of the packages without it, and look for changes every day.</p>
+  </div>
+  <div class="bars">
+    <svg viewBox="0 0 1002 100" preserveAspectRatio="none" role="img" aria-label="One bar for each package that runs an install script, placed by how often it is downloaded">{{BARS}}</svg>
+    <div class="scale"><span>Most downloaded</span><output id="bar">Each bar is one package</output><span>Number {{TOTAL}}</span></div>
+  </div>
+  <div class="tools">
+    <div>
+      <label for="q">Look up a package</label>
+      <div class="field">{{icon:search}}<input id="q" type="search" placeholder="esbuild" autocomplete="off" autocapitalize="none" spellcheck="false"></div>
+      <p class="hint" id="found" role="status">Searches the list below.</p>
+    </div>
+    <div>
+      <p class="q">Check your whole project</p>
+      <button type="button" class="field drop" id="drop">{{icon:file}}Choose or drop your lockfile</button>
+      <input type="file" id="file" class="visually-hidden" tabindex="-1" aria-label="Lockfile">
+      <p class="hint">Works with npm, pnpm, Yarn and Bun. The file is read in your browser and never uploaded.</p>
+    </div>
+  </div>
+</div>
+
+<section id="result" hidden aria-live="polite"></section>
+
+<section id="list">
+  <h2>Every package with an install script</h2>
+  <p class="intro">Out of the {{TOTAL}} most downloaded. {{TESTED}} were installed with scripts off and then used. The rest we have only read.</p>
+  <div class="filters" role="group" aria-label="Filter by verdict">{{FILTERS}}</div>
+  <ul class="list" id="rows">
+{{ROWS}}
+  <li class="empty" id="none" hidden>No match. Either the current version has no install script, so there is nothing to approve, or the package is outside the {{TOTAL}} most downloaded.</li>
+  </ul>
+</section>
+
+<section id="gone">
+  <h2>Old advice you can delete</h2>
+  <p class="intro">Many guides still tell you to approve these. Their current versions have no install script, so there is nothing to approve.</p>
+  <ul class="gone">{{GONE}}</ul>
+</section>
+
+<section id="changes">
+  <h2>What changed</h2>
+  {{LOG}}
+</section>
+
+<section id="how">
+  <h2>How a verdict is made</h2>
+  <div class="how">
+    <div><h3>We read the code</h3><p>Not only the command, but every local file it loads. Each review is tied to a fingerprint of that code. If a release changes the code, the page says so until someone reads it again.</p></div>
+    <div><h3>We use the package</h3><p>A small test installs it with scripts off and does something real: compile a file, open a database, hash a password. The tests run on Linux with Node.js, so macOS and Windows can differ.</p></div>
+    <div><h3>What this is not</h3><p>It is not a malware scanner. "Skip" means the package works without its script. "Allow" means it needs the script, not that the script is safe forever. Pin the version you approve.</p></div>
+  </div>
+</section>
+</main>
+<script type="module" src="app.js"></script>

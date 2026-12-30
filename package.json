@@ -1,0 +1,20 @@
+{
+  "name": "caniskip",
+  "version": "0.1.0",
+  "description": "Which npm install scripts can you skip? Read, tested and re-checked every day.",
+  "type": "module",
+  "bin": { "caniskip": "bin/caniskip.mjs" },
+  "files": ["bin", "lib", "data/packages.json", "data/retired.json"],
+  "engines": { "node": ">=20.12" },
+  "scripts": {
+    "test": "node --test",
+    "scan": "node scripts/scan.mjs",
+    "probe": "node scripts/probe.mjs",
+    "build": "node scripts/build.mjs",
+    "watchlist": "node scripts/watchlist.mjs"
+  },
+  "keywords": ["npm", "postinstall", "install-scripts", "allowScripts", "approve-builds", "trustedDependencies", "pnpm", "bun", "yarn", "supply-chain", "security"],
+  "homepage": "https://geevarghesekthomas84-sys.github.io/caniskip/",
+  "repository": { "type": "git", "url": "git+https://github.com/geevarghesekthomas84-sys/caniskip.git" },
+  "license": "MIT"
+}
