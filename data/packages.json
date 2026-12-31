@@ -2608,15 +2608,7 @@
    "does": "Downloads a prebuilt file, or compiles one.",
    "without": "Does not load: the compiled file is missing.",
    "review": "current",
-   "reviewed": "9.0.0",
-   "tested": {
-    "result": "fails",
-    "version": "9.0.0",
-    "date": "2026-12-30",
-    "node": "22.24.0",
-    "platform": "linux-x64",
-    "error": "Error: Node Sass does not yet support your current environment: Linux 64-bit with Unsupported runtime (127)"
-   }
+   "reviewed": "9.0.0"
   },
   {
    "name": "tree-sitter-javascript",

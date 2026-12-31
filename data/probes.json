@@ -836,14 +836,6 @@
   "node": "24.24.0",
   "platform": "linux-x64"
  },
- "node-sass": {
-  "version": "9.0.0",
-  "result": "fails",
-  "error": "Error: Node Sass does not yet support your current environment: Linux 64-bit with Unsupported runtime (127)",
-  "date": "2026-12-30",
-  "node": "22.24.0",
-  "platform": "linux-x64"
- },
  "nx": {
   "version": "24.2.1",
   "result": "works",

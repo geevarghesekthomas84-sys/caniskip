@@ -91,6 +91,9 @@ const page = ({ title, description, path, base, body }) => `<!doctype html>
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="${base}favicon.svg">
 <link rel="alternate" type="application/rss+xml" title="Install script changes" href="${base}changes.xml">
+<meta name="theme-color" content="#d9e2e8" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#14191d" media="(prefers-color-scheme: dark)">
+<link rel="preload" href="${base}fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="${base}style.css">
 </head>
 <body>

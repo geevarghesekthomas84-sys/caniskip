@@ -7,18 +7,44 @@ const bars = [...document.querySelectorAll('.bars rect')];
 const buttons = [...document.querySelectorAll('.filters button')];
 const barText = $('bar').textContent;
 let verdict = '';
+let all = false;
+const FIRST = 30;
 
 function filter() {
   const q = $('q').value.trim().toLowerCase();
+  // Without a search or a filter, the list starts short. Nobody scrolls past 186 rows on a phone.
+  const short = !q && !verdict && !all;
   let shown = 0;
   rows.forEach((li, i) => {
     const hit = (!verdict || li.dataset.v === verdict) && li.dataset.n.toLowerCase().includes(q);
-    li.hidden = !hit;
+    li.hidden = !hit || (short && i >= FIRST);
     bars[i].classList.toggle('dim', !hit);
     shown += hit;
   });
+  $('all').hidden = !short;
   $('none').hidden = shown > 0;
-  $('found').textContent = !q ? 'Searches the list below.' : shown === 0 ? 'No script to approve, or not in the index.' : `${shown} ${shown === 1 ? 'match' : 'matches'} in the list below.`;
+  answers(q);
+}
+
+// The best matches, right under the search box, so the answer is on screen while you type.
+function answers(q) {
+  const found = !q ? [] : rows
+    .filter((li) => li.dataset.n.toLowerCase().includes(q))
+    .map((li) => ({ li, n: li.dataset.n.toLowerCase() }))
+    .sort((a, b) => (b.n === q) - (a.n === q) || b.n.startsWith(q) - a.n.startsWith(q));
+  $('found').textContent = !q ? 'Type a name to see its answer here.' : !found.length ? 'Not in the index: no install script, or not in the 20,000 most downloaded.' : `${found.length} ${found.length === 1 ? 'match' : 'matches'}`;
+  $('hits').hidden = !found.length;
+  $('hits').replaceChildren(
+    ...found.slice(0, 4).map(({ li }) => {
+      const button = document.createElement('button');
+      button.type = 'button';
+      button.append(li.querySelector('.name').cloneNode(true), li.querySelector('.tag').cloneNode(true));
+      button.addEventListener('click', () => open(li.dataset.n));
+      const item = document.createElement('li');
+      item.append(button);
+      return item;
+    }),
+  );
 }
 
 function open(name) {
@@ -26,6 +52,7 @@ function open(name) {
   if (!row) return;
   if (row.closest('li').hidden) {
     $('q').value = '';
+    all = true;
     choose('');
   }
   row.open = true;
@@ -41,8 +68,18 @@ function choose(value) {
 
 $('q').addEventListener('input', filter);
 $('q').addEventListener('keydown', (e) => {
-  const first = rows.find((li) => !li.hidden);
-  if (e.key === 'Enter' && $('q').value.trim() && first) open(first.dataset.n);
+  if (e.key !== 'Enter' || !$('q').value.trim()) return;
+  e.preventDefault(); // or the same key press closes the row again
+  $('hits').querySelector('button')?.click();
+});
+addEventListener('keydown', (e) => {
+  if (e.key !== '/' || e.ctrlKey || e.metaKey || e.altKey || e.target.matches('input, textarea')) return;
+  e.preventDefault();
+  $('q').focus();
+});
+$('all').firstElementChild.addEventListener('click', () => {
+  all = true;
+  filter();
 });
 buttons.forEach((b) => b.addEventListener('click', () => choose(b.dataset.f)));
 bars.forEach((bar) => {
@@ -122,5 +159,6 @@ addEventListener('drop', (e) => {
   if (e.dataTransfer.files[0]) checkFile(e.dataTransfer.files[0]);
 });
 
+filter();
 addEventListener('hashchange', () => open(decodeURIComponent(location.hash.slice(1))));
 if (location.hash) open(decodeURIComponent(location.hash.slice(1)));

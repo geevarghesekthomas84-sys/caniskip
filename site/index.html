@@ -5,15 +5,12 @@
     <h1>{{SCRIPTS}} of npm's {{TOTAL}} most downloaded packages run a script when you install them. <em>You can skip {{SKIP}}.</em></h1>
     <p>npm 12, pnpm and Bun now block these scripts and ask you which ones to allow. We read every one, tried {{TESTED}} of the packages without it, and look for changes every day.</p>
   </div>
-  <div class="bars">
-    <svg viewBox="0 0 1002 100" preserveAspectRatio="none" role="img" aria-label="One bar for each package that runs an install script, placed by how often it is downloaded">{{BARS}}</svg>
-    <div class="scale"><span>Most downloaded</span><output id="bar">Each bar is one package</output><span>Number {{TOTAL}}</span></div>
-  </div>
   <div class="tools">
     <div>
       <label for="q">Look up a package</label>
-      <div class="field">{{icon:search}}<input id="q" type="search" placeholder="esbuild" autocomplete="off" autocapitalize="none" spellcheck="false"></div>
-      <p class="hint" id="found" role="status">Searches the list below.</p>
+      <div class="field">{{icon:search}}<input id="q" type="search" placeholder="esbuild" autocomplete="off" autocapitalize="none" spellcheck="false" enterkeyhint="search"><kbd aria-hidden="true">/</kbd></div>
+      <p class="hint" id="found" role="status">Type a name to see its answer here.</p>
+      <ul class="hits" id="hits" hidden></ul>
     </div>
     <div>
       <p class="q">Check your whole project</p>
@@ -21,6 +18,10 @@
       <input type="file" id="file" class="visually-hidden" tabindex="-1" aria-label="Lockfile">
       <p class="hint">Works with npm, pnpm, Yarn and Bun. The file is read in your browser and never uploaded.</p>
     </div>
+  </div>
+  <div class="bars">
+    <svg viewBox="0 0 1002 100" preserveAspectRatio="none" role="img" aria-label="One bar for each package that runs an install script, placed by how often it is downloaded">{{BARS}}</svg>
+    <div class="scale"><span>Most downloaded</span><output id="bar">Each bar is one package</output><span>Number {{TOTAL}}</span></div>
   </div>
 </div>
 
@@ -32,6 +33,7 @@
   <div class="filters" role="group" aria-label="Filter by verdict">{{FILTERS}}</div>
   <ul class="list" id="rows">
 {{ROWS}}
+  <li class="all" id="all" hidden><button type="button">Show all {{SCRIPTS}} packages</button></li>
   <li class="empty" id="none" hidden>No match. Either the current version has no install script, so there is nothing to approve, or the package is outside the {{TOTAL}} most downloaded.</li>
   </ul>
 </section>
