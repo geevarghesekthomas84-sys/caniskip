@@ -24,10 +24,10 @@
   "fingerprint": "78c622f6163069d6"
  },
  "@aws-amplify/cli": {
-  "verdict": "allow",
+  "verdict": "skip",
   "kind": "download",
-  "does": "Downloads the binary.",
-  "without": "The command fails: the binary is missing.",
+  "does": "Downloads the binary ahead of time.",
+  "without": "The first command downloads it instead.",
   "version": "14.7.0",
   "fingerprint": "9ce62665a77e73da"
  },
@@ -312,10 +312,10 @@
   "fingerprint": "352c3aa75704701d"
  },
  "@posthog/cli": {
-  "verdict": "allow",
+  "verdict": "skip",
   "kind": "download",
-  "does": "Downloads the binary.",
-  "without": "The command fails: the binary is missing.",
+  "does": "Downloads the binary ahead of time.",
+  "without": "The first command downloads it instead.",
   "version": "0.20.3",
   "fingerprint": "a8fc72bc08a9e5a5"
  },

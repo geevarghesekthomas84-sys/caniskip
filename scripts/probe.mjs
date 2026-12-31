@@ -1,6 +1,7 @@
 // Installs a package with install scripts OFF, then actually uses it.
 //   node scripts/probe.mjs                 every package that has a probe
 //   node scripts/probe.mjs --stale         only packages whose version changed since the last run
+//   node scripts/probe.mjs --confirm       every package, and each failure again with scripts on
 //   node scripts/probe.mjs esbuild bcrypt  just these
 //
 // This runs third-party code. In CI it runs in a job with no token and no secrets.
@@ -81,7 +82,7 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) {
   const date = new Date().toISOString().slice(0, 10);
   await pool(names, Number(process.env.PROBE_JOBS ?? 4), async (name) => {
     let r = await probe(name, 'latest', { scripts: args.includes('--with-scripts') });
-    if (r.result === 'fails' && results[name]?.result !== 'fails') {
+    if (r.result === 'fails' && (args.includes('--confirm') || results[name]?.result !== 'fails')) {
       // A new failure. Before believing it, check that the package works with scripts ON.
       const control = await probe(name, r.version, { scripts: true });
       if (control.result !== 'works') r = { result: 'error', version: r.version, error: 'fails with scripts on as well, so this says nothing about the script' };

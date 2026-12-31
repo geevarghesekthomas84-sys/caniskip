@@ -2182,10 +2182,10 @@
     "environment"
    ],
    "fingerprint": "a8fc72bc08a9e5a5",
-   "verdict": "unsettled",
+   "verdict": "skip",
    "kind": "download",
-   "does": "Downloads the binary.",
-   "without": "The latest test disagrees with our last verdict (\"allow\"). Someone has to look again.",
+   "does": "Downloads the binary ahead of time.",
+   "without": "The first command downloads it instead.",
    "review": "current",
    "reviewed": "0.20.3",
    "tested": {
@@ -2194,8 +2194,7 @@
     "date": "2026-12-31",
     "node": "24.24.0",
     "platform": "linux-x64"
-   },
-   "disputed": "allow"
+   }
   },
   {
    "name": "@newrelic/native-metrics",
@@ -4914,10 +4913,10 @@
    ],
    "signals": [],
    "fingerprint": "9ce62665a77e73da",
-   "verdict": "unsettled",
+   "verdict": "skip",
    "kind": "download",
-   "does": "Downloads the binary.",
-   "without": "The latest test disagrees with our last verdict (\"allow\"). Someone has to look again.",
+   "does": "Downloads the binary ahead of time.",
+   "without": "The first command downloads it instead.",
    "review": "current",
    "reviewed": "14.7.0",
    "tested": {
@@ -4926,8 +4925,7 @@
     "date": "2026-12-31",
     "node": "24.24.0",
     "platform": "linux-x64"
-   },
-   "disputed": "allow"
+   }
   },
   {
    "name": "mongodb-client-encryption",
