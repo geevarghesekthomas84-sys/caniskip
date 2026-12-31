@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T08:35:45.897Z",
+ "updated": "2026-12-31T11:16:11.990Z",
  "checked": 20000,
  "packages": [
   {
@@ -201,7 +201,7 @@
   },
   {
    "name": "workerd",
-   "version": "1.20261227.1",
+   "version": "1.20261229.1",
    "rank": 2129,
    "downloads": 82886638,
    "hooks": {
@@ -216,17 +216,17 @@
     "writes",
     "environment"
    ],
-   "fingerprint": "ac6aaff0684bc3c8",
+   "fingerprint": "880fb040f23a4820",
    "verdict": "skip",
    "kind": "speed-up",
    "does": "Swaps the small JavaScript launcher for the real binary, so the command starts a little faster.",
    "without": "Works through the launcher, using the binary from the optional dependency.",
-   "review": "current",
+   "review": "changed",
    "tested": {
     "result": "works",
-    "version": "1.20261227.1",
-    "date": "2026-12-30",
-    "node": "22.24.0",
+    "version": "1.20261229.1",
+    "date": "2026-12-31",
+    "node": "24.24.0",
     "platform": "linux-x64"
    }
   },
@@ -1773,7 +1773,7 @@
   },
   {
    "name": "node",
-   "version": "27.0.0-alpha.0.5.0",
+   "version": "27.0.0-alpha.0.6.0",
    "rank": 8267,
    "downloads": 6584649,
    "hooks": {
@@ -3138,7 +3138,7 @@
   },
   {
    "name": "@openrouter/sdk",
-   "version": "1.5.291",
+   "version": "1.5.292",
    "rank": 12737,
    "downloads": 2587703,
    "hooks": {
@@ -3158,9 +3158,9 @@
    "review": "current",
    "tested": {
     "result": "works",
-    "version": "1.5.291",
-    "date": "2026-12-30",
-    "node": "22.24.0",
+    "version": "1.5.292",
+    "date": "2026-12-31",
+    "node": "24.24.0",
     "platform": "linux-x64"
    }
   },
@@ -4014,7 +4014,7 @@
   },
   {
    "name": "free-email-domains",
-   "version": "1.16.51",
+   "version": "1.16.52",
    "rank": 16394,
    "downloads": 1427648,
    "hooks": {
@@ -4037,8 +4037,8 @@
    "review": "current",
    "tested": {
     "result": "works",
-    "version": "1.16.51",
-    "date": "2026-12-30",
+    "version": "1.16.52",
+    "date": "2026-12-31",
     "node": "24.24.0",
     "platform": "linux-x64"
    }
@@ -4533,7 +4533,7 @@
   },
   {
    "name": "gatsby",
-   "version": "5.16.2",
+   "version": "5.16.3",
    "rank": 17471,
    "downloads": 1209260,
    "hooks": {
