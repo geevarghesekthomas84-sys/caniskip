@@ -86,12 +86,3 @@ jobs:
           git add data README.md
           git diff --cached --quiet || git commit -m "Index for $today: $n script changes"
           git push
-
-  site:
-    needs: publish
-    if: ${{ !cancelled() && needs.publish.result == 'success' }}
-    permissions:
-      contents: read
-      pages: write
-      id-token: write
-    uses: ./.github/workflows/site.yml

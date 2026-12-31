@@ -14,7 +14,7 @@
     "watchlist": "node scripts/watchlist.mjs"
   },
   "keywords": ["npm", "postinstall", "install-scripts", "allowScripts", "approve-builds", "trustedDependencies", "pnpm", "bun", "yarn", "supply-chain", "security"],
-  "homepage": "https://geevarghesekthomas84-sys.github.io/caniskip/",
+  "homepage": "https://caniskip.vercel.app/",
   "repository": { "type": "git", "url": "git+https://github.com/geevarghesekthomas84-sys/caniskip.git" },
   "license": "MIT"
 }
