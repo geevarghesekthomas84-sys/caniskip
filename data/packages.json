@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T11:16:11.990Z",
+ "updated": "2026-12-31T11:45:45.323Z",
  "checked": 20000,
  "packages": [
   {
@@ -2182,12 +2182,20 @@
     "environment"
    ],
    "fingerprint": "a8fc72bc08a9e5a5",
-   "verdict": "allow",
+   "verdict": "unsettled",
    "kind": "download",
    "does": "Downloads the binary.",
-   "without": "The command fails: the binary is missing.",
+   "without": "The latest test disagrees with our last verdict (\"allow\"). Someone has to look again.",
    "review": "current",
-   "reviewed": "0.20.3"
+   "reviewed": "0.20.3",
+   "tested": {
+    "result": "works",
+    "version": "0.20.3",
+    "date": "2026-12-31",
+    "node": "24.24.0",
+    "platform": "linux-x64"
+   },
+   "disputed": "allow"
   },
   {
    "name": "@newrelic/native-metrics",
@@ -4906,12 +4914,20 @@
    ],
    "signals": [],
    "fingerprint": "9ce62665a77e73da",
-   "verdict": "allow",
+   "verdict": "unsettled",
    "kind": "download",
    "does": "Downloads the binary.",
-   "without": "The command fails: the binary is missing.",
+   "without": "The latest test disagrees with our last verdict (\"allow\"). Someone has to look again.",
    "review": "current",
-   "reviewed": "14.7.0"
+   "reviewed": "14.7.0",
+   "tested": {
+    "result": "works",
+    "version": "14.7.0",
+    "date": "2026-12-31",
+    "node": "24.24.0",
+    "platform": "linux-x64"
+   },
+   "disputed": "allow"
   },
   {
    "name": "mongodb-client-encryption",

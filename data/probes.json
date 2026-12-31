@@ -21,6 +21,13 @@
   "node": "22.24.0",
   "platform": "linux-x64"
  },
+ "@aws-amplify/cli": {
+  "version": "14.7.0",
+  "result": "works",
+  "date": "2026-12-31",
+  "node": "24.24.0",
+  "platform": "linux-x64"
+ },
  "@bufbuild/buf": {
   "version": "1.76.0",
   "result": "works",
@@ -237,6 +244,13 @@
   "result": "works",
   "date": "2026-12-30",
   "node": "22.24.0",
+  "platform": "linux-x64"
+ },
+ "@posthog/cli": {
+  "version": "0.20.3",
+  "result": "works",
+  "date": "2026-12-31",
+  "node": "24.24.0",
   "platform": "linux-x64"
  },
  "@prisma/engines": {
