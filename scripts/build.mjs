@@ -73,9 +73,9 @@ const bars = packages
   .join('');
 
 const CHANGE = { added: 'started running a script on install', removed: 'no longer runs a script on install', changed: 'changed its install script' };
-const log = changes.length
-  ? `<ol class="log">${changes.slice(0, 20).map((c) => `<li><time>${c.date}</time><strong>${esc(c.name)}</strong> ${esc(c.version)} ${CHANGE[c.type]}.</li>`).join('')}</ol>`
-  : '<p class="intro">No changes yet. The first full scan was on ' + day + '. When a popular package adds, drops or edits its install script, it shows up here the same day.</p>';
+const logOf = (list) => list.length
+  ? `<ol class="log">${list.map((c) => `<li><time>${c.date}</time><strong>${esc(c.name)}</strong> ${esc(c.version)} ${CHANGE[c.type]}.</li>`).join('')}</ol>`
+  : '<p class="intro">No changes since the first full scan on 30 December 2026. When a popular package adds, drops or edits its install script, it shows up here the same day.</p>';
 
 const page = ({ title, description, path, base, body }) => `<!doctype html>
 <html lang="en">
@@ -100,7 +100,7 @@ ${body}
 <footer>
   <span>Updated ${day}</span>
   <a href="${base}data/packages.json">Data as JSON</a>
-  <a href="${base}changes.xml">RSS feed of changes</a>
+  <a href="${base}changes/">What changed</a>
   <a href="${repo}/blob/main/CONTRIBUTING.md">Correct a verdict</a>
   <span>MIT licence. Icons by <a href="https://lucide.dev">Lucide</a>.</span>
 </footer>
@@ -108,10 +108,10 @@ ${body}
 </body>
 </html>
 `;
-const top = (base) => `<header class="top"><a class="mark" href="${base || './'}">caniskip</a><nav><a class="wide" href="${base}#list">All packages</a><a class="wide" href="${base}#gone">Old advice</a><a href="${base}changes.xml">${icon('rss')}Changes</a><a href="${repo}">${icon('github')}GitHub</a></nav></header>`;
+const top = (base) => `<header class="top"><a class="mark" href="${base || './'}">caniskip</a><nav><a class="wide" href="${base}#list">All packages</a><a class="wide" href="${base}#gone">Old advice</a><a href="${base}changes/">Changes</a><a href="${repo}">${icon('github')}GitHub</a></nav></header>`;
 
 const template = await read('site/index.html');
-const fill = { TOP: top(''), TOTAL: total, SCRIPTS: packages.length, SKIP: count('skip'), BARS: bars, TESTED: packages.filter((p) => p.tested).length, LOG: log,
+const fill = { TOP: top(''), TOTAL: total, SCRIPTS: packages.length, SKIP: count('skip'), BARS: bars, TESTED: packages.filter((p) => p.tested).length, LOG: logOf(changes.slice(0, 10)),
   ROWS: packages.map(row).join('\n'),
   FILTERS: `<button type="button" aria-pressed="true" data-f="">All <span>${packages.length}</span></button>` + Object.entries(VERDICTS).map(([v, [label]]) => `<button type="button" class="${v}" aria-pressed="false" data-f="${v}">${icon(v)}${label} <span>${count(v)}</span></button>`).join(''),
   GONE: retired.map((r) => `<li><b>${esc(r.name)}</b><span>no script since ${esc(r.first_without)}</span></li>`).join('') };
@@ -127,9 +127,15 @@ for (const p of packages) {
     body: `<main class="label">${top('../../')}<div class="single"><h1>Can I skip the ${esc(p.name)} install script?</h1>${tag(p.verdict)}<p>${esc(p.does)}</p><p>${p.verdict === 'allow' ? 'Without it: ' : 'If you skip it: '}${esc(p.without)}</p></div><dl class="more">${facts(p)}</dl></main>`,
   }));
 }
-const rss = changes.slice(0, 50).map((c) => `<item><title>${esc(c.name)} ${esc(c.version)} ${CHANGE[c.type]}</title><link>${homepage}#list</link><guid isPermaLink="false">${esc(c.type)}-${esc(c.name)}-${esc(c.version)}</guid><pubDate>${new Date(c.date).toUTCString()}</pubDate></item>`).join('');
+await out('changes/index.html', page({
+  title: 'Install script changes on npm',
+  description: 'Popular npm packages that added, dropped or edited an install script, day by day.',
+  path: 'changes/', base: '../',
+  body: `<main class="label">${top('../')}<div class="single"><h1>What changed</h1><p>Popular npm packages that started running an install script, stopped, or edited theirs. Checked every day.</p>${logOf(changes)}</div><div class="single"><h2>Follow the changes</h2><p>Paste this address into a feed reader app, such as Feedly or Inoreader. It looks like plain text if you open it in a browser.</p><p><code>${homepage}changes.xml</code></p></div></main>`,
+}));
+const rss = changes.slice(0, 50).map((c) => `<item><title>${esc(c.name)} ${esc(c.version)} ${CHANGE[c.type]}</title><link>${homepage}p/${slug(c.name)}/</link><guid isPermaLink="false">${esc(c.type)}-${esc(c.name)}-${esc(c.version)}</guid><pubDate>${new Date(c.date).toUTCString()}</pubDate></item>`).join('');
 await out('changes.xml', `<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>caniskip: install script changes on npm</title><link>${homepage}</link><description>Popular npm packages that added, dropped or edited an install script.</description>${rss}</channel></rss>\n`);
-await out('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">${['', ...packages.map((p) => `p/${slug(p.name)}/`)].map((u) => `<url><loc>${homepage}${u}</loc></url>`).join('')}</urlset>\n`);
+await out('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">${['', 'changes/', ...packages.map((p) => `p/${slug(p.name)}/`)].map((u) => `<url><loc>${homepage}${u}</loc></url>`).join('')}</urlset>\n`);
 for (const f of ['style.css', 'app.js', 'fonts', 'favicon.svg', 'preview.png']) await cp(new URL(`site/${f}`, root), new URL(`dist/${f}`, root), { recursive: true }).catch((e) => console.warn(e.message));
 for (const f of ['check.mjs', 'lockfile.mjs']) await cp(new URL(`lib/${f}`, root), new URL(`dist/lib/${f}`, root));
 for (const f of ['packages.json', 'retired.json', 'changes.json']) await cp(new URL(`data/${f}`, root), new URL(`dist/data/${f}`, root));
@@ -147,4 +153,4 @@ const goneTable = ['| Package | Last version with a script | First version witho
 const readme = await read('README.md').catch(() => '');
 const swap = (text, name, value) => text.replace(new RegExp(`(<!-- ${name}:start -->).*?(<!-- ${name}:end -->)`, 's'), (_, a, b) => `${a}\n${value}\n${b}`);
 if (readme) await writeFile(new URL('README.md', root), swap(swap(readme, 'index', table), 'retired', goneTable));
-console.log(`Built ${plural(packages.length + 1, 'page')}.`);
+console.log(`Built ${plural(packages.length + 2, 'page')}.`);

@@ -223,13 +223,13 @@
     "writes",
     "environment"
    ],
-   "fingerprint": "880fb040f23a4820",
+   "fingerprint": "58ac51c16e68fb93",
    "verdict": "skip",
    "kind": "speed-up",
    "does": "Swaps the small JavaScript launcher for the real binary, so the command starts a little faster.",
    "without": "Works through the launcher, using the binary from the optional dependency.",
-   "review": "changed",
-   "reviewed": "1.20261227.1",
+   "review": "current",
+   "reviewed": "1.20261229.1",
    "tested": {
     "result": "works",
     "version": "1.20261229.1",
@@ -836,12 +836,19 @@
    "files": [],
    "signals": [],
    "fingerprint": "eb9ea90811123d2e",
-   "verdict": "unsettled",
+   "verdict": "skip",
    "kind": "setup",
-   "does": "Runs an old tool that edits your lockfile.",
-   "without": "Not tested yet. It fetches a separate package with npx, so read it before you allow it.",
+   "does": "Fetches and runs a separate package, npm-force-resolutions, that edits your lockfile.",
+   "without": "Works.",
    "review": "current",
-   "reviewed": "0.6.0"
+   "reviewed": "0.6.0",
+   "tested": {
+    "result": "works",
+    "version": "0.6.0",
+    "date": "2026-12-31",
+    "node": "22.24.0",
+    "platform": "linux-x64"
+   }
   },
   {
    "name": "bufferutil",
@@ -1159,7 +1166,14 @@
    "does": "Tries to compile DTrace support.",
    "without": "Falls back to a stub that does nothing.",
    "review": "current",
-   "reviewed": "0.8.8"
+   "reviewed": "0.8.8",
+   "tested": {
+    "result": "works",
+    "version": "0.8.8",
+    "date": "2026-12-31",
+    "node": "22.24.0",
+    "platform": "linux-x64"
+   }
   },
   {
    "name": "unix-dgram",
@@ -1336,9 +1350,16 @@
    "verdict": "unsettled",
    "kind": "setup",
    "does": "Checks your package manager and sets up bundled plugins.",
-   "without": "Not tested yet.",
+   "without": "The command starts. The bundled plugins have not been tested.",
    "review": "current",
-   "reviewed": "2026.12.23"
+   "reviewed": "2026.12.23",
+   "tested": {
+    "result": "works",
+    "version": "2026.12.24",
+    "date": "2026-12-31",
+    "node": "22.24.0",
+    "platform": "linux-x64"
+   }
   },
   {
    "name": "electron-winstaller",
@@ -1598,7 +1619,14 @@
    "does": "Downloads Edge's driver only if you set an auto-install variable.",
    "without": "The driver is downloaded when you first start it.",
    "review": "current",
-   "reviewed": "8.0.0"
+   "reviewed": "8.0.0",
+   "tested": {
+    "result": "works",
+    "version": "8.0.0",
+    "date": "2026-12-31",
+    "node": "22.24.0",
+    "platform": "linux-x64"
+   }
   },
   {
    "name": "argon2",
@@ -1645,7 +1673,14 @@
    "does": "Checks your Node.js version and stops if it is too old.",
    "without": "Nothing changes on a supported Node.js.",
    "review": "current",
-   "reviewed": "7.3.1"
+   "reviewed": "7.3.1",
+   "tested": {
+    "result": "works",
+    "version": "7.3.1",
+    "date": "2026-12-31",
+    "node": "22.24.0",
+    "platform": "linux-x64"
+   }
   },
   {
    "name": "keccak",
@@ -1695,7 +1730,15 @@
    "does": "Downloads the binary.",
    "without": "The native library is missing.",
    "review": "current",
-   "reviewed": "0.8.0"
+   "reviewed": "0.8.0",
+   "tested": {
+    "result": "fails",
+    "version": "0.8.0",
+    "date": "2026-12-31",
+    "node": "22.24.0",
+    "platform": "linux-x64",
+    "error": "Error: Cannot find module '@matrix-org/matrix-sdk-crypto-nodejs-linux-x64-gnu'"
+   }
   },
   {
    "name": "mongodb-memory-server",
@@ -1739,12 +1782,19 @@
     "writes"
    ],
    "fingerprint": "68ccd756806505c0",
-   "verdict": "unsettled",
+   "verdict": "skip",
    "kind": "setup",
    "does": "Makes a terminal helper executable.",
-   "without": "Not tested yet.",
+   "without": "Works. The helper is executable already.",
    "review": "current",
-   "reviewed": "0.9.2"
+   "reviewed": "0.9.2",
+   "tested": {
+    "result": "works",
+    "version": "0.9.2",
+    "date": "2026-12-31",
+    "node": "22.24.0",
+    "platform": "linux-x64"
+   }
   },
   {
    "name": "tldjs",
@@ -1849,7 +1899,15 @@
    "does": "Installs the Node.js build for your platform.",
    "without": "The command fails: the binary is missing.",
    "review": "current",
-   "reviewed": "27.0.0-alpha.0.5.0"
+   "reviewed": "27.0.0-alpha.0.6.0",
+   "tested": {
+    "result": "fails",
+    "version": "27.0.0-alpha.0.6.0",
+    "date": "2026-12-31",
+    "node": "22.24.0",
+    "platform": "linux-x64",
+    "error": "result.error = new ErrnoException(result.error, 'spawnSync ' + options.file);"
+   }
   },
   {
    "name": "ffmpeg-static",
@@ -1979,7 +2037,14 @@
    "does": "Looks for packages that clash, then warns you or stops the install.",
    "without": "Works. You only miss the warning.",
    "review": "current",
-   "reviewed": "2.0.0"
+   "reviewed": "2.0.0",
+   "tested": {
+    "result": "works",
+    "version": "2.0.0",
+    "date": "2026-12-31",
+    "node": "22.24.0",
+    "platform": "linux-x64"
+   }
   },
   {
    "name": "@playwright/browser-chromium",
@@ -1999,7 +2064,15 @@
    "does": "Downloads the browser.",
    "without": "You get no browser. Skip it if you run \"npx playwright install\" yourself.",
    "review": "current",
-   "reviewed": "1.66.1"
+   "reviewed": "1.66.1",
+   "tested": {
+    "result": "fails",
+    "version": "1.66.1",
+    "date": "2026-12-31",
+    "node": "22.24.0",
+    "platform": "linux-x64",
+    "error": "AssertionError [ERR_ASSERTION]: Error: the browser is not there"
+   }
   },
   {
    "name": "agent-browser",
@@ -2161,7 +2234,15 @@
    "does": "Uses a prebuilt file on Node.js 24 and later. Compiles otherwise.",
    "without": "Works where the package holds a build for your Node.js version. Otherwise it does not load.",
    "review": "current",
-   "reviewed": "7.0.3"
+   "reviewed": "7.0.3",
+   "tested": {
+    "result": "fails",
+    "version": "7.0.3",
+    "date": "2026-12-31",
+    "node": "22.24.0",
+    "platform": "linux-x64",
+    "error": "Error: No native build was found for platform=linux arch=x64 runtime=node abi=127 uv=1 libc=glibc node=22.24.0"
+   }
   },
   {
    "name": "node-liblzma",
@@ -2181,7 +2262,14 @@
    "does": "Checks that the compiled file already inside the package loads. Compiles from source only if it does not.",
    "without": "Works from the compiled file in the package. On a platform with no prebuilt file, allow it.",
    "review": "current",
-   "reviewed": "5.2.0"
+   "reviewed": "5.2.0",
+   "tested": {
+    "result": "works",
+    "version": "5.2.0",
+    "date": "2026-12-31",
+    "node": "22.24.0",
+    "platform": "linux-x64"
+   }
   },
   {
    "name": "tree-sitter-python",
@@ -2232,7 +2320,14 @@
    "does": "Checks that the compiled file already inside the package loads. Compiles from source only if it does not.",
    "without": "Works from the compiled file in the package. On a platform with no prebuilt file, allow it.",
    "review": "current",
-   "reviewed": "2.4.1"
+   "reviewed": "2.4.1",
+   "tested": {
+    "result": "works",
+    "version": "2.4.1",
+    "date": "2026-12-31",
+    "node": "22.24.0",
+    "platform": "linux-x64"
+   }
   },
   {
    "name": "grpc-tools",
@@ -2421,7 +2516,14 @@
    "does": "Checks that the compiled file already inside the package loads. Compiles from source only if it does not.",
    "without": "Works from the compiled file in the package. On a platform with no prebuilt file, allow it.",
    "review": "current",
-   "reviewed": "0.7.1"
+   "reviewed": "0.7.1",
+   "tested": {
+    "result": "works",
+    "version": "0.7.1",
+    "date": "2026-12-31",
+    "node": "22.24.0",
+    "platform": "linux-x64"
+   }
   },
   {
    "name": "@pulumi/docker-build",
@@ -2947,7 +3049,14 @@
    "does": "Creates anonymous machine and project IDs for MUI X usage telemetry.",
    "without": "No IDs are created at install time.",
    "review": "current",
-   "reviewed": "9.20.0"
+   "reviewed": "9.20.0",
+   "tested": {
+    "result": "works",
+    "version": "9.20.0",
+    "date": "2026-12-31",
+    "node": "22.24.0",
+    "platform": "linux-x64"
+   }
   },
   {
    "name": "leveldown",
@@ -2995,7 +3104,14 @@
    "does": "Checks that the compiled file already inside the package loads. Compiles from source only if it does not.",
    "without": "Works from the compiled file in the package. On a platform with no prebuilt file, allow it.",
    "review": "current",
-   "reviewed": "5.1.0"
+   "reviewed": "5.1.0",
+   "tested": {
+    "result": "works",
+    "version": "5.1.0",
+    "date": "2026-12-31",
+    "node": "22.24.0",
+    "platform": "linux-x64"
+   }
   },
   {
    "name": "tree-sitter-go",
@@ -3237,7 +3353,14 @@
    "does": "Runs a diagnostic of your Yeoman setup.",
    "without": "Nothing changes.",
    "review": "current",
-   "reviewed": "8.1.0"
+   "reviewed": "8.1.0",
+   "tested": {
+    "result": "works",
+    "version": "8.1.0",
+    "date": "2026-12-31",
+    "node": "22.24.0",
+    "platform": "linux-x64"
+   }
   },
   {
    "name": "@openrouter/sdk",
@@ -3286,7 +3409,14 @@
    "does": "Left over from the author's own repository. It insists on pnpm there.",
    "without": "Nothing changes.",
    "review": "current",
-   "reviewed": "0.6.2"
+   "reviewed": "0.6.2",
+   "tested": {
+    "result": "works",
+    "version": "0.6.2",
+    "date": "2026-12-31",
+    "node": "22.24.0",
+    "platform": "linux-x64"
+   }
   },
   {
    "name": "react-lottie",
@@ -3308,7 +3438,14 @@
    "does": "Prints a thank-you or funding message.",
    "without": "Nothing changes.",
    "review": "current",
-   "reviewed": "2.5.12"
+   "reviewed": "2.5.12",
+   "tested": {
+    "result": "works",
+    "version": "2.5.12",
+    "date": "2026-12-31",
+    "node": "22.24.0",
+    "platform": "linux-x64"
+   }
   },
   {
    "name": "@datadog/mobile-react-native",
@@ -3417,7 +3554,14 @@
    "does": "Downloads Percy's browser, but only if you set PERCY_POSTINSTALL_BROWSER.",
    "without": "The script is off unless you set that variable.",
    "review": "current",
-   "reviewed": "1.33.2"
+   "reviewed": "1.33.2",
+   "tested": {
+    "result": "works",
+    "version": "1.33.2",
+    "date": "2026-12-31",
+    "node": "22.24.0",
+    "platform": "linux-x64"
+   }
   },
   {
    "name": "detox",
@@ -3438,10 +3582,10 @@
     "environment"
    ],
    "fingerprint": "a237a3867303f03b",
-   "verdict": "allow",
+   "verdict": "depends",
    "kind": "setup",
    "does": "Builds the iOS test framework on macOS, and patches Gradle for your React Native version.",
-   "without": "Allow it on machines that run Detox tests.",
+   "without": "Allow it on a machine that runs Detox tests. Elsewhere, such as a server that only builds, skip it.",
    "review": "current",
    "reviewed": "20.51.4"
   },
@@ -3632,7 +3776,14 @@
    "does": "Checks your Node.js version and stops if it is too old.",
    "without": "Nothing changes on a supported Node.js.",
    "review": "current",
-   "reviewed": "7.3.1"
+   "reviewed": "7.3.1",
+   "tested": {
+    "result": "works",
+    "version": "7.3.1",
+    "date": "2026-12-31",
+    "node": "22.24.0",
+    "platform": "linux-x64"
+   }
   },
   {
    "name": "ttf2woff2",
@@ -3678,7 +3829,7 @@
    "verdict": "skip",
    "kind": "no-op",
    "does": "Does nothing.",
-   "without": "Nothing changes.",
+   "without": "Nothing changes. It uses keytar, which has a script of its own that you do need.",
    "review": "current",
    "reviewed": "5.6.5"
   },
@@ -3788,7 +3939,15 @@
    "does": "Downloads the binary.",
    "without": "The command fails: the binary is missing.",
    "review": "current",
-   "reviewed": "2.1.16"
+   "reviewed": "2.1.16",
+   "tested": {
+    "result": "fails",
+    "version": "2.1.16",
+    "date": "2026-12-31",
+    "node": "22.24.0",
+    "platform": "linux-x64",
+    "error": "Error: Command failed: node_modules/.bin/phantomjs --version"
+   }
   },
   {
    "name": "pprof",
@@ -3860,9 +4019,16 @@
    "verdict": "unsettled",
    "kind": "download",
    "does": "Downloads Wasmtime.",
-   "without": "Not tested yet.",
+   "without": "The command starts. Building a project has not been tested.",
    "review": "current",
-   "reviewed": "4.4.2"
+   "reviewed": "4.4.2",
+   "tested": {
+    "result": "works",
+    "version": "4.4.2",
+    "date": "2026-12-31",
+    "node": "22.24.0",
+    "platform": "linux-x64"
+   }
   },
   {
    "name": "plyr",
@@ -3903,7 +4069,14 @@
    "does": "Prints a thank-you or funding message.",
    "without": "Nothing changes.",
    "review": "current",
-   "reviewed": "1.0.3"
+   "reviewed": "1.0.3",
+   "tested": {
+    "result": "works",
+    "version": "1.0.3",
+    "date": "2026-12-31",
+    "node": "22.24.0",
+    "platform": "linux-x64"
+   }
   },
   {
    "name": "@zowe/secrets-for-zowe-sdk",
@@ -3991,7 +4164,14 @@
    "does": "Sends IBM a usage report about how your project uses the package.",
    "without": "Nothing changes, and the report is not sent.",
    "review": "current",
-   "reviewed": "10.87.0"
+   "reviewed": "10.87.0",
+   "tested": {
+    "result": "works",
+    "version": "10.87.0",
+    "date": "2026-12-31",
+    "node": "22.24.0",
+    "platform": "linux-x64"
+   }
   },
   {
    "name": "zlib",
@@ -4034,7 +4214,15 @@
    "does": "Downloads the binary.",
    "without": "The command fails: the binary is missing.",
    "review": "current",
-   "reviewed": "1.60.0"
+   "reviewed": "1.60.0",
+   "tested": {
+    "result": "fails",
+    "version": "1.60.0",
+    "date": "2026-12-31",
+    "node": "22.24.0",
+    "platform": "linux-x64",
+    "error": "Error: Command failed: node_modules/.bin/inngest-cli version"
+   }
   },
   {
    "name": "@tsparticles/engine",
@@ -4081,7 +4269,14 @@
    "does": "Sends IBM a usage report about how your project uses the package.",
    "without": "Nothing changes, and the report is not sent.",
    "review": "current",
-   "reviewed": "11.94.0"
+   "reviewed": "11.94.0",
+   "tested": {
+    "result": "works",
+    "version": "11.94.0",
+    "date": "2026-12-31",
+    "node": "22.24.0",
+    "platform": "linux-x64"
+   }
   },
   {
    "name": "@salesforce/cli",
@@ -4103,7 +4298,14 @@
    "does": "Stops the install if an old Salesforce command line is present.",
    "without": "Nothing changes on a clean machine.",
    "review": "current",
-   "reviewed": "2.162.7"
+   "reviewed": "2.162.7",
+   "tested": {
+    "result": "works",
+    "version": "2.162.7",
+    "date": "2026-12-31",
+    "node": "22.24.0",
+    "platform": "linux-x64"
+   }
   },
   {
    "name": "@livekit/local-inference",
@@ -4121,7 +4323,14 @@
    "does": "Does nothing.",
    "without": "Nothing changes.",
    "review": "current",
-   "reviewed": "0.3.2"
+   "reviewed": "0.3.2",
+   "tested": {
+    "result": "works",
+    "version": "0.3.2",
+    "date": "2026-12-31",
+    "node": "22.24.0",
+    "platform": "linux-x64"
+   }
   },
   {
    "name": "@heroui/shared-utils",
@@ -4259,7 +4468,15 @@
    "does": "Compiles the add-on on your machine.",
    "without": "Does not load: the compiled file is missing.",
    "review": "current",
-   "reviewed": "7.0.0"
+   "reviewed": "7.0.0",
+   "tested": {
+    "result": "fails",
+    "version": "7.0.0",
+    "date": "2026-12-31",
+    "node": "22.24.0",
+    "platform": "linux-x64",
+    "error": "Error: Could not locate the bindings file. Tried:"
+   }
   },
   {
    "name": "netlify",
@@ -4335,7 +4552,14 @@
    "does": "Prints a welcome message and next steps.",
    "without": "The command line works. You only miss the message.",
    "review": "current",
-   "reviewed": "27.33.0"
+   "reviewed": "27.33.0",
+   "tested": {
+    "result": "works",
+    "version": "27.33.0",
+    "date": "2026-12-31",
+    "node": "22.24.0",
+    "platform": "linux-x64"
+   }
   },
   {
    "name": "@railway/cli",
@@ -4387,7 +4611,14 @@
    "does": "Copies the protobufjs command-line folder and checks version ranges.",
    "without": "The library works.",
    "review": "current",
-   "reviewed": "7.2.6"
+   "reviewed": "7.2.6",
+   "tested": {
+    "result": "works",
+    "version": "7.2.6",
+    "date": "2026-12-31",
+    "node": "22.24.0",
+    "platform": "linux-x64"
+   }
   },
   {
    "name": "@vaadin/vaadin-usage-statistics",
@@ -4487,7 +4718,14 @@
    "does": "Prints a welcome message and next steps.",
    "without": "The command line works. You only miss the message.",
    "review": "current",
-   "reviewed": "27.33.0"
+   "reviewed": "27.33.0",
+   "tested": {
+    "result": "works",
+    "version": "27.33.0",
+    "date": "2026-12-31",
+    "node": "22.24.0",
+    "platform": "linux-x64"
+   }
   },
   {
    "name": "@playwright/browser-webkit",
@@ -4507,7 +4745,15 @@
    "does": "Downloads the browser.",
    "without": "You get no browser. Skip it if you run \"npx playwright install\" yourself.",
    "review": "current",
-   "reviewed": "1.66.1"
+   "reviewed": "1.66.1",
+   "tested": {
+    "result": "fails",
+    "version": "1.66.1",
+    "date": "2026-12-31",
+    "node": "22.24.0",
+    "platform": "linux-x64",
+    "error": "AssertionError [ERR_ASSERTION]: Error: the browser is not there"
+   }
   },
   {
    "name": "@ibm/plex",
@@ -4525,7 +4771,14 @@
    "does": "Sends IBM a usage report about how your project uses the package.",
    "without": "Nothing changes, and the report is not sent.",
    "review": "current",
-   "reviewed": "6.4.1"
+   "reviewed": "6.4.1",
+   "tested": {
+    "result": "works",
+    "version": "6.4.1",
+    "date": "2026-12-31",
+    "node": "22.24.0",
+    "platform": "linux-x64"
+   }
   },
   {
    "name": "pngquant-bin",
@@ -4569,12 +4822,20 @@
     "writes"
    ],
    "fingerprint": "14fc1ce3a6bd57d0",
-   "verdict": "unsettled",
+   "verdict": "allow",
    "kind": "setup",
-   "does": "Makes the bundled binary executable.",
-   "without": "Not tested yet.",
+   "does": "Makes the bundled ffprobe executable.",
+   "without": "ffprobe does not start: permission denied.",
    "review": "current",
-   "reviewed": "5.2.0"
+   "reviewed": "5.2.0",
+   "tested": {
+    "result": "fails",
+    "version": "5.2.0",
+    "date": "2026-12-31",
+    "node": "22.24.0",
+    "platform": "linux-x64",
+    "error": "result.error = new ErrnoException(result.error, 'spawnSync ' + options.file);"
+   }
   },
   {
    "name": "gatsby-cli",
@@ -4596,7 +4857,14 @@
    "does": "Prints a thank-you or funding message.",
    "without": "Nothing changes.",
    "review": "current",
-   "reviewed": "5.16.1"
+   "reviewed": "5.16.1",
+   "tested": {
+    "result": "works",
+    "version": "5.16.1",
+    "date": "2026-12-31",
+    "node": "22.24.0",
+    "platform": "linux-x64"
+   }
   },
   {
    "name": "appium-ios-tuntap",
@@ -4616,7 +4884,14 @@
    "does": "Checks that the compiled file already inside the package loads. Compiles from source only if it does not.",
    "without": "Works from the compiled file in the package. On a platform with no prebuilt file, allow it.",
    "review": "current",
-   "reviewed": "3.1.3"
+   "reviewed": "3.1.3",
+   "tested": {
+    "result": "works",
+    "version": "3.1.3",
+    "date": "2026-12-31",
+    "node": "22.24.0",
+    "platform": "linux-x64"
+   }
   },
   {
    "name": "@aws-amplify/cli",
@@ -4713,7 +4988,14 @@
    "does": "Refreshes Gatsby's list of APIs and adapters.",
    "without": "You get the list as it was published.",
    "review": "current",
-   "reviewed": "5.16.2"
+   "reviewed": "5.16.2",
+   "tested": {
+    "result": "works",
+    "version": "5.16.3",
+    "date": "2026-12-31",
+    "node": "22.24.0",
+    "platform": "linux-x64"
+   }
   },
   {
    "name": "libpq",
@@ -4785,7 +5067,14 @@
    "does": "Checks that the bundled driver loads.",
    "without": "The compiled files are already in the package.",
    "review": "current",
-   "reviewed": "2.31.22"
+   "reviewed": "2.31.22",
+   "tested": {
+    "result": "works",
+    "version": "2.31.22",
+    "date": "2026-12-31",
+    "node": "22.24.0",
+    "platform": "linux-x64"
+   }
   },
   {
    "name": "mozjpeg",
@@ -4833,12 +5122,19 @@
     "environment"
    ],
    "fingerprint": "030f2319996d026e",
-   "verdict": "allow",
-   "kind": "setup",
-   "does": "Installs the parts of the inspector that ship as separate folders.",
-   "without": "Allow it if you run the inspector.",
+   "verdict": "skip",
+   "kind": "no-op",
+   "does": "Stops at once when the package is installed from npm. It only does work in a copy of the source code.",
+   "without": "Works.",
    "review": "current",
-   "reviewed": "2.21.0"
+   "reviewed": "2.21.0",
+   "tested": {
+    "result": "works",
+    "version": "2.21.0",
+    "date": "2026-12-31",
+    "node": "22.24.0",
+    "platform": "linux-x64"
+   }
   },
   {
    "name": "dprint",
@@ -4891,7 +5187,15 @@
    "does": "Downloads the browser.",
    "without": "You get no browser. Skip it if you run \"npx playwright install\" yourself.",
    "review": "current",
-   "reviewed": "1.66.1"
+   "reviewed": "1.66.1",
+   "tested": {
+    "result": "fails",
+    "version": "1.66.1",
+    "date": "2026-12-31",
+    "node": "22.24.0",
+    "platform": "linux-x64",
+    "error": "AssertionError [ERR_ASSERTION]: Error: the browser is not there"
+   }
   },
   {
    "name": "inferno",
@@ -4934,7 +5238,14 @@
    "does": "Looks for a file that is not in the published package, so it does nothing.",
    "without": "Nothing changes.",
    "review": "current",
-   "reviewed": "15.3.0"
+   "reviewed": "15.3.0",
+   "tested": {
+    "result": "works",
+    "version": "15.3.0",
+    "date": "2026-12-31",
+    "node": "22.24.0",
+    "platform": "linux-x64"
+   }
   },
   {
    "name": "@serialport/bindings-cpp",
@@ -5036,7 +5347,14 @@
    "does": "Sends your licence key to centralicons.com to check it.",
    "without": "The icons are in the package. You still need a licence to use them.",
    "review": "current",
-   "reviewed": "1.2.119"
+   "reviewed": "1.2.119",
+   "tested": {
+    "result": "works",
+    "version": "1.2.119",
+    "date": "2026-12-31",
+    "node": "22.24.0",
+    "platform": "linux-x64"
+   }
   },
   {
    "name": "@contrast/fn-inspect",
@@ -5056,7 +5374,14 @@
    "does": "Checks that the compiled file already inside the package loads. Compiles from source only if it does not.",
    "without": "Works from the compiled file in the package. On a platform with no prebuilt file, allow it.",
    "review": "current",
-   "reviewed": "6.0.0"
+   "reviewed": "6.0.0",
+   "tested": {
+    "result": "works",
+    "version": "6.0.0",
+    "date": "2026-12-31",
+    "node": "22.24.0",
+    "platform": "linux-x64"
+   }
   },
   {
    "name": "memlab",
@@ -5078,7 +5403,14 @@
    "does": "Changes the first line of the command file for some Linux systems.",
    "without": "The library works. If the command will not start, allow it.",
    "review": "current",
-   "reviewed": "2.0.7"
+   "reviewed": "2.0.7",
+   "tested": {
+    "result": "works",
+    "version": "2.0.7",
+    "date": "2026-12-31",
+    "node": "22.24.0",
+    "platform": "linux-x64"
+   }
   },
   {
    "name": "blake-hash",
@@ -5098,7 +5430,14 @@
    "does": "Checks that the compiled file already inside the package loads. Compiles from source only if it does not.",
    "without": "Works from the compiled file in the package. On a platform with no prebuilt file, allow it.",
    "review": "current",
-   "reviewed": "2.0.0"
+   "reviewed": "2.0.0",
+   "tested": {
+    "result": "works",
+    "version": "2.0.0",
+    "date": "2026-12-31",
+    "node": "22.24.0",
+    "platform": "linux-x64"
+   }
   },
   {
    "name": "tree-sitter-java",
@@ -5186,7 +5525,14 @@
    "does": "Checks that the compiled file already inside the package loads. Compiles from source only if it does not.",
    "without": "Works from the compiled file in the package. On a platform with no prebuilt file, allow it.",
    "review": "current",
-   "reviewed": "0.5.2"
+   "reviewed": "0.5.2",
+   "tested": {
+    "result": "works",
+    "version": "0.5.2",
+    "date": "2026-12-31",
+    "node": "22.24.0",
+    "platform": "linux-x64"
+   }
   },
   {
    "name": "redis-memory-server",
@@ -5226,12 +5572,20 @@
     "writes"
    ],
    "fingerprint": "d4b6299e431f19d7",
-   "verdict": "skip",
+   "verdict": "depends",
    "kind": "setup",
    "does": "Changes the first line of the command file for some Linux systems.",
-   "without": "The library works. If the command will not start, allow it.",
+   "without": "The memlab command starts on macOS. On some Linux systems it does not start until this has run.",
    "review": "current",
-   "reviewed": "2.0.7"
+   "reviewed": "2.0.7",
+   "tested": {
+    "result": "fails",
+    "version": "2.0.7",
+    "date": "2026-12-31",
+    "node": "22.24.0",
+    "platform": "linux-x64",
+    "error": "result.error = new ErrnoException(result.error, 'spawnSync ' + options.file);"
+   }
   },
   {
    "name": "duckdb",
@@ -5274,12 +5628,19 @@
     "native build"
    ],
    "fingerprint": "8e8f8d0a2f40496f",
-   "verdict": "unsettled",
+   "verdict": "depends",
    "kind": "native build",
-   "does": "Downloads a prebuilt file, or compiles one.",
-   "without": "Not tested yet. Prebuilt files for some systems are already in the package.",
+   "does": "Downloads a prebuilt file for Windows, or compiles one.",
+   "without": "Loads everywhere, and macOS and Linux do not use the file. On Windows it finds no windows.",
    "review": "current",
-   "reviewed": "10.0.0"
+   "reviewed": "10.0.0",
+   "tested": {
+    "result": "works",
+    "version": "10.0.0",
+    "date": "2026-12-31",
+    "node": "22.24.0",
+    "platform": "linux-x64"
+   }
   },
   {
    "name": "react-native-enriched-markdown",
@@ -5372,7 +5733,14 @@
    "does": "Sends IBM a usage report about how your project uses the package.",
    "without": "Nothing changes, and the report is not sent.",
    "review": "current",
-   "reviewed": "11.64.0"
+   "reviewed": "11.64.0",
+   "tested": {
+    "result": "works",
+    "version": "11.64.0",
+    "date": "2026-12-31",
+    "node": "22.24.0",
+    "platform": "linux-x64"
+   }
   }
  ]
 }

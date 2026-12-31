@@ -42,6 +42,9 @@ test('the fingerprint follows the code, not the version number', () => {
   const code = (v) => `require('./lib'); const version = '${v}';`;
   assert.equal(print('1.0.0', code('1.0.0')), print('1.0.1', code('1.0.1')));
   assert.notEqual(print('1.0.0', code('1.0.0')), print('1.0.0', code('1.0.0') + 'fetch("https://evil.example")'));
+  const dated = (day) => `const version = '1.202612${day}.1', built = '2026-12-${day}';`;
+  assert.equal(print('1.20261227.1', dated(27)), print('1.20261229.1', dated(29)));
+  assert.notEqual(print('1.20261227.1', dated(27)), print('1.20261227.1', dated(27).replace('2026-12-27', '2026-12-01')));
   assert.deepEqual([...scriptSources(m('1.0.0'), files(code('1.0.0'))).keys()], ['install.js', 'lib.js']);
 });
 

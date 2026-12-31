@@ -81,8 +81,8 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) {
   const date = new Date().toISOString().slice(0, 10);
   await pool(names, Number(process.env.PROBE_JOBS ?? 4), async (name) => {
     let r = await probe(name, 'latest', { scripts: args.includes('--with-scripts') });
-    if (r.result === 'fails' && results[name]?.result === 'works') {
-      // It used to work. Before believing that, check that it works with scripts ON.
+    if (r.result === 'fails' && results[name]?.result !== 'fails') {
+      // A new failure. Before believing it, check that the package works with scripts ON.
       const control = await probe(name, r.version, { scripts: true });
       if (control.result !== 'works') r = { result: 'error', version: r.version, error: 'fails with scripts on as well, so this says nothing about the script' };
     }

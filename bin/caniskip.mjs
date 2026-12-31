@@ -51,7 +51,7 @@ async function data(name) {
 
 const LOCKFILES = ['pnpm-lock.yaml', 'bun.lock', 'yarn.lock', 'npm-shrinkwrap.json', 'package-lock.json'];
 const LABEL = {
-  allow: ['red', 'ALLOW IT', 'It breaks without its script.'],
+  allow: ['blue', 'ALLOW IT', 'It breaks without its script.'],
   unreviewed: ['magenta', 'NOT REVIEWED', 'We read another version, so we do not approve this one.'],
   depends: ['yellow', 'DEPENDS', 'Read the line and decide.'],
   upgrade: ['cyan', 'UPGRADE', 'A newer version has no script.'],

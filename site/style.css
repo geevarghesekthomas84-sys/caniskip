@@ -11,8 +11,8 @@
   --faint: light-dark(#dbe3e8, #323c42);
   --skip: light-dark(#0a6b4e, #5fd0a8);
   --depends: light-dark(#8a5200, #f0b44c);
-  --allow: light-dark(#b3261a, #ff8d7f);
-  --upgrade: light-dark(#1c4fb4, #8db4ff);
+  --allow: light-dark(#1c4fb4, #8db4ff);
+  --upgrade: light-dark(#8c2f74, #f0a3dc);
   --unsettled: light-dark(#5c5675, #bbb3d9);
   --mono: 'Commit Mono', ui-monospace, monospace;
 }
@@ -22,7 +22,7 @@ html { scroll-padding-top: 1rem; }
 body { margin: 0; background: var(--ground); color: var(--ink); font: 400 1rem/1.5 Archivo, system-ui, sans-serif; }
 a { color: inherit; text-underline-offset: 0.2em; }
 a:hover { text-decoration-thickness: 2px; }
-:focus-visible { outline: 3px solid var(--upgrade); outline-offset: 2px; }
+:focus-visible { outline: 3px solid var(--allow); outline-offset: 2px; }
 svg.icon { width: 1.15em; height: 1.15em; flex: none; vertical-align: -0.2em; }
 code { font-family: var(--mono); font-size: 0.9em; }
 h1, h2, h3, p { margin: 0; }
@@ -57,7 +57,7 @@ button, input { font: inherit; color: inherit; }
 .tools label, .tools .q { display: block; font-weight: 700; margin-bottom: 0.5rem; }
 .field { display: flex; align-items: center; gap: 0.6rem; border: 2px solid var(--rule); border-radius: 8px; padding: 0 0.8rem; height: 3rem; }
 .field input { flex: 1; min-width: 0; border: 0; outline: 0; background: none; height: 100%; }
-.field:focus-within { outline: 3px solid var(--upgrade); outline-offset: 2px; }
+.field:focus-within { outline: 3px solid var(--allow); outline-offset: 2px; }
 .drop { width: 100%; justify-content: center; border-style: dashed; background: none; cursor: pointer; font-weight: 600; }
 .drop:hover, .drop.over { background: var(--faint); }
 .hint { margin-top: 0.5rem; font-size: 0.88rem; color: var(--soft); }
@@ -113,6 +113,7 @@ footer { border-top: 3px solid var(--rule); padding: 1.3rem 0 3rem; display: fle
 .single { padding: 1.8rem 1.4rem; }
 .single .tag { font-size: 1.35rem; }
 .single h1 { font-size: clamp(1.6rem, 1rem + 2.6vw, 2.6rem); line-height: 1.08; font-weight: 800; font-stretch: 108%; letter-spacing: -0.02em; margin-bottom: 1rem; overflow-wrap: anywhere; }
+.single .log { font-size: 1.05rem; }
 .single p { font-size: 1.1rem; max-width: 58ch; margin-top: 0.5rem; }
 .label .more { margin: 0; padding: 1.3rem 1.4rem; border-top: 3px solid var(--rule); }
 

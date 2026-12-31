@@ -35,7 +35,7 @@
   "verdict": "skip",
   "kind": "no-op",
   "does": "Does nothing.",
-  "without": "Nothing changes.",
+  "without": "Nothing changes. It uses keytar, which has a script of its own that you do need.",
   "version": "5.6.5",
   "fingerprint": "b49c6974181964bb"
  },
@@ -131,7 +131,7 @@
   "verdict": "unsettled",
   "kind": "download",
   "does": "Downloads Wasmtime.",
-  "without": "Not tested yet.",
+  "without": "The command starts. Building a project has not been tested.",
   "version": "4.4.2",
   "fingerprint": "f1c20ef4b5a98709"
  },
@@ -144,10 +144,10 @@
   "fingerprint": "059a727ec17ef625"
  },
  "@ffprobe-installer/linux-x64": {
-  "verdict": "unsettled",
+  "verdict": "allow",
   "kind": "setup",
-  "does": "Makes the bundled binary executable.",
-  "without": "Not tested yet.",
+  "does": "Makes the bundled ffprobe executable.",
+  "without": "ffprobe does not start: permission denied.",
   "version": "5.2.0",
   "fingerprint": "14fc1ce3a6bd57d0"
  },
@@ -208,18 +208,18 @@
   "fingerprint": "6bb26b96dc18dba9"
  },
  "@memlab/cli": {
-  "verdict": "skip",
+  "verdict": "depends",
   "kind": "setup",
   "does": "Changes the first line of the command file for some Linux systems.",
-  "without": "The library works. If the command will not start, allow it.",
+  "without": "The memlab command starts on macOS. On some Linux systems it does not start until this has run.",
   "version": "2.0.7",
   "fingerprint": "d4b6299e431f19d7"
  },
  "@modelcontextprotocol/inspector": {
-  "verdict": "allow",
-  "kind": "setup",
-  "does": "Installs the parts of the inspector that ship as separate folders.",
-  "without": "Allow it if you run the inspector.",
+  "verdict": "skip",
+  "kind": "no-op",
+  "does": "Stops at once when the package is installed from npm. It only does work in a copy of the source code.",
+  "without": "Works.",
   "version": "2.21.0",
   "fingerprint": "030f2319996d026e"
  },
@@ -448,10 +448,10 @@
   "fingerprint": "07d9ff3ec7684d9f"
  },
  "@tloncorp/tlon-skill": {
-  "verdict": "unsettled",
+  "verdict": "skip",
   "kind": "setup",
   "does": "Makes a terminal helper executable.",
-  "without": "Not tested yet.",
+  "without": "Works. The helper is executable already.",
   "version": "0.9.2",
   "fingerprint": "68ccd756806505c0"
  },
@@ -672,10 +672,10 @@
   "fingerprint": "cd4b7e29a63040b5"
  },
  "detox": {
-  "verdict": "allow",
+  "verdict": "depends",
   "kind": "setup",
   "does": "Builds the iOS test framework on macOS, and patches Gradle for your React Native version.",
-  "without": "Allow it on machines that run Detox tests.",
+  "without": "Allow it on a machine that runs Detox tests. Elsewhere, such as a server that only builds, skip it.",
   "version": "20.51.4",
   "fingerprint": "a237a3867303f03b"
  },
@@ -792,10 +792,10 @@
   "fingerprint": "56623d9ceedec2af"
  },
  "get-windows": {
-  "verdict": "unsettled",
+  "verdict": "depends",
   "kind": "native build",
-  "does": "Downloads a prebuilt file, or compiles one.",
-  "without": "Not tested yet. Prebuilt files for some systems are already in the package.",
+  "does": "Downloads a prebuilt file for Windows, or compiles one.",
+  "without": "Loads everywhere, and macOS and Linux do not use the file. On Windows it finds no windows.",
   "version": "10.0.0",
   "fingerprint": "8e8f8d0a2f40496f"
  },
@@ -1012,7 +1012,7 @@
   "kind": "download",
   "does": "Installs the Node.js build for your platform.",
   "without": "The command fails: the binary is missing.",
-  "version": "27.0.0-alpha.0.5.0",
+  "version": "27.0.0-alpha.0.6.0",
   "fingerprint": "8c8b6488d360deb4"
  },
  "node-liblzma": {
@@ -1067,7 +1067,7 @@
   "verdict": "unsettled",
   "kind": "setup",
   "does": "Checks your package manager and sets up bundled plugins.",
-  "without": "Not tested yet.",
+  "without": "The command starts. The bundled plugins have not been tested.",
   "version": "2026.12.23",
   "fingerprint": "1fb67fcfc84629a0"
  },
@@ -1392,10 +1392,10 @@
   "fingerprint": "0c9b9af9fd61f3e8"
  },
  "union": {
-  "verdict": "unsettled",
+  "verdict": "skip",
   "kind": "setup",
-  "does": "Runs an old tool that edits your lockfile.",
-  "without": "Not tested yet. It fetches a separate package with npx, so read it before you allow it.",
+  "does": "Fetches and runs a separate package, npm-force-resolutions, that edits your lockfile.",
+  "without": "Works.",
   "version": "0.6.0",
   "fingerprint": "eb9ea90811123d2e"
  },
@@ -1444,8 +1444,8 @@
   "kind": "speed-up",
   "does": "Swaps the small JavaScript launcher for the real binary, so the command starts a little faster.",
   "without": "Works through the launcher, using the binary from the optional dependency.",
-  "version": "1.20261227.1",
-  "fingerprint": "ac6aaff0684bc3c8"
+  "version": "1.20261229.1",
+  "fingerprint": "58ac51c16e68fb93"
  },
  "yarn": {
   "verdict": "skip",

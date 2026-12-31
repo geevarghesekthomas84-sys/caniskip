@@ -20,7 +20,7 @@ Which of these do you need? Approving all of them brings back the risk that npm 
 ## The index
 
 <!-- index:start -->
-**31 December 2026:** 186 of the 20,000 most downloaded npm packages run a script on install. 113 you can skip, 41 you should allow, 24 depend on your setup, 8 are not settled yet.
+**31 December 2026:** 186 of the 20,000 most downloaded npm packages run a script on install. 115 you can skip, 40 you should allow, 27 depend on your setup, 4 are not settled yet.
 
 | Package | Verdict | What the script does | If you skip it |
 | :-- | :-- | :-- | :-- |
@@ -48,7 +48,7 @@ Which of these do you need? Approving all of them brings back the risk that npm 
 | [vue-demi](https://caniskip.vercel.app/p/vue-demi/) | Depends | Points the package at Vue 2 or Vue 3, whichever you have. | Works with Vue 3. On Vue 2, allow it. |
 | [canvas](https://caniskip.vercel.app/p/canvas/) | **Allow** | Downloads a prebuilt file, or compiles one. | Does not load: the compiled file is missing. |
 | [cypress](https://caniskip.vercel.app/p/cypress/) | **Allow** | Downloads the binary. | No Cypress app. "npx cypress install" also fetches it. |
-| [union](https://caniskip.vercel.app/p/union/) | Not settled | Runs an old tool that edits your lockfile. | Not tested yet. It fetches a separate package with npx, so read it before you allow it. |
+| [union](https://caniskip.vercel.app/p/union/) | Skip | Fetches and runs a separate package, npm-force-resolutions, that edits your lockfile. | Works. |
 | [bufferutil](https://caniskip.vercel.app/p/bufferutil/) | Skip | Checks that the compiled file already inside the package loads. Compiles from source only if it does not. | Works from the compiled file in the package. On a platform with no prebuilt file, allow it. |
 | [utf-8-validate](https://caniskip.vercel.app/p/utf-8-validate/) | Skip | Checks that the compiled file already inside the package loads. Compiles from source only if it does not. | Works from the compiled file in the package. On a platform with no prebuilt file, allow it. |
 | [lmdb](https://caniskip.vercel.app/p/lmdb/) | Skip | Checks that the compiled file for your platform arrived as an optional dependency. | Works from the optional dependency. Allow it only if you install with optional dependencies turned off. |
