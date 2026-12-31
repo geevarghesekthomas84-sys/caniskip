@@ -66,7 +66,7 @@ section { margin-bottom: 4rem; }
 section > .intro { max-width: 62ch; margin-top: 0.5rem; color: var(--soft); }
 
 .tag { display: inline-flex; align-items: center; gap: 0.4rem; font-weight: 750; font-stretch: 105%; white-space: nowrap; color: var(--tone); }
-.skip { --tone: var(--skip); } .depends { --tone: var(--depends); } .allow { --tone: var(--allow); } .upgrade { --tone: var(--upgrade); } .unsettled, .unknown { --tone: var(--unsettled); }
+.skip { --tone: var(--skip); } .depends { --tone: var(--depends); } .allow { --tone: var(--allow); } .upgrade { --tone: var(--upgrade); } .unsettled, .unknown, .unreviewed { --tone: var(--unsettled); }
 
 .filters { display: flex; flex-wrap: wrap; gap: 0.5rem; margin: 1.3rem 0 1rem; }
 .filters button { display: inline-flex; align-items: center; gap: 0.45rem; border: 2px solid transparent; border-radius: 99px; background: var(--label); padding: 0.35rem 0.95rem; font-weight: 600; cursor: pointer; }

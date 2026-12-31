@@ -25,6 +25,7 @@
    "does": "Swaps the small JavaScript launcher for the real binary, so the command starts a little faster.",
    "without": "Works through the launcher, using the binary from the optional dependency.",
    "review": "current",
+   "reviewed": "0.28.2",
    "tested": {
     "result": "works",
     "version": "0.28.2",
@@ -57,6 +58,7 @@
    "does": "Links the pnpm binary into place ahead of time.",
    "without": "Works. The binary comes from the optional dependency.",
    "review": "current",
+   "reviewed": "12.31.0",
    "tested": {
     "result": "works",
     "version": "12.31.0",
@@ -86,6 +88,7 @@
    "does": "Prints a thank-you or funding message.",
    "without": "Nothing changes.",
    "review": "current",
+   "reviewed": "3.52.0",
    "tested": {
     "result": "works",
     "version": "3.52.0",
@@ -117,6 +120,7 @@
    "does": "Checks that the compiled file for your platform is there, and falls back to WebAssembly if it is not.",
    "without": "Works from the optional dependency.",
    "review": "current",
+   "reviewed": "1.16.32",
    "tested": {
     "result": "works",
     "version": "1.16.32",
@@ -142,7 +146,8 @@
    "kind": "native build",
    "does": "Compiles the macOS file watcher. A compiled copy is already in the package.",
    "without": "Works from that copy on macOS. It is not used on other systems.",
-   "review": "current"
+   "review": "current",
+   "reviewed": "2.3.3"
   },
   {
    "name": "@parcel/watcher",
@@ -165,6 +170,7 @@
    "does": "Does nothing unless you asked npm to build from source.",
    "without": "Works from the optional dependency.",
    "review": "current",
+   "reviewed": "2.6.0",
    "tested": {
     "result": "works",
     "version": "2.6.0",
@@ -191,6 +197,7 @@
    "does": "Checks that the compiled file for your platform arrived as an optional dependency.",
    "without": "Works from the optional dependency. Allow it only if you install with optional dependencies turned off.",
    "review": "current",
+   "reviewed": "3.0.7",
    "tested": {
     "result": "works",
     "version": "3.0.7",
@@ -222,6 +229,7 @@
    "does": "Swaps the small JavaScript launcher for the real binary, so the command starts a little faster.",
    "without": "Works through the launcher, using the binary from the optional dependency.",
    "review": "changed",
+   "reviewed": "1.20261227.1",
    "tested": {
     "result": "works",
     "version": "1.20261229.1",
@@ -252,6 +260,7 @@
    "does": "Writes your Firebase web config into the package, if FIREBASE_WEBAPP_CONFIG is set.",
    "without": "Works. Allow it only if you use that variable, as Firebase App Hosting does.",
    "review": "current",
+   "reviewed": "1.15.4",
    "tested": {
     "result": "works",
     "version": "1.15.4",
@@ -281,6 +290,7 @@
    "does": "Prints a thank-you or funding message.",
    "without": "Nothing changes.",
    "review": "current",
+   "reviewed": "3.52.0",
    "tested": {
     "result": "works",
     "version": "3.52.0",
@@ -307,6 +317,7 @@
    "does": "Downloads the Prisma schema engine.",
    "without": "The first Prisma command downloads it. Allow it for offline or locked-down builds.",
    "review": "current",
+   "reviewed": "7.10.1",
    "tested": {
     "result": "works",
     "version": "7.10.1",
@@ -333,6 +344,7 @@
    "does": "Prints an anti-war message, only in Russian time zones.",
    "without": "Nothing changes.",
    "review": "current",
+   "reviewed": "0.10.64",
    "tested": {
     "result": "works",
     "version": "0.10.64",
@@ -363,6 +375,7 @@
    "does": "Moves the real binary into place of a placeholder.",
    "without": "The command stops and tells you the install script did not run.",
    "review": "current",
+   "reviewed": "2.1.358",
    "tested": {
     "result": "fails",
     "version": "2.1.358",
@@ -395,6 +408,7 @@
    "does": "Sends install statistics to scarf.sh.",
    "without": "Nothing changes, and the report is not sent.",
    "review": "current",
+   "reviewed": "1.4.0",
    "tested": {
     "result": "works",
     "version": "1.4.0",
@@ -423,6 +437,7 @@
    "does": "Downloads Chrome.",
    "without": "You get no browser. Skip it if you use your own Chrome or run \"npx puppeteer browsers install\".",
    "review": "current",
+   "reviewed": "26.3.0",
    "tested": {
     "result": "fails",
     "version": "26.3.0",
@@ -453,6 +468,7 @@
    "does": "Compiles an optional crypto add-on.",
    "without": "Works with Node's own crypto. Some transfers may be slower.",
    "review": "current",
+   "reviewed": "2.0.0",
    "tested": {
     "result": "works",
     "version": "2.0.0",
@@ -481,6 +497,7 @@
    "does": "Compiles a CPU detection add-on.",
    "without": "Does not load by itself. If it is only here because of ssh2, skip it: ssh2 works without it.",
    "review": "current",
+   "reviewed": "0.0.10",
    "tested": {
     "result": "fails",
     "version": "0.0.10",
@@ -611,6 +628,7 @@
    "does": "Warms up the Nx cache and cloud client for the workspace.",
    "without": "Works. The first command does that work itself.",
    "review": "current",
+   "reviewed": "24.2.1",
    "tested": {
     "result": "works",
     "version": "24.2.1",
@@ -641,6 +659,7 @@
    "does": "Cleans up an older global Yarn before a global install.",
    "without": "Works.",
    "review": "current",
+   "reviewed": "1.22.22",
    "tested": {
     "result": "works",
     "version": "1.22.22",
@@ -668,6 +687,7 @@
    "does": "Prints a deprecation or setup notice.",
    "without": "Nothing changes.",
    "review": "current",
+   "reviewed": "2.1693.0",
    "tested": {
     "result": "works",
     "version": "2.1693.0",
@@ -700,6 +720,7 @@
    "does": "Links the pnpm binary into place ahead of time.",
    "without": "Works. The binary comes from the optional dependency.",
    "review": "current",
+   "reviewed": "12.31.0",
    "tested": {
     "result": "works",
     "version": "12.31.0",
@@ -729,6 +750,7 @@
    "does": "Points the package at Vue 2 or Vue 3, whichever you have.",
    "without": "Works with Vue 3. On Vue 2, allow it.",
    "review": "current",
+   "reviewed": "0.14.10",
    "tested": {
     "result": "works",
     "version": "0.14.10",
@@ -755,6 +777,7 @@
    "does": "Downloads a prebuilt file, or compiles one.",
    "without": "Does not load: the compiled file is missing.",
    "review": "current",
+   "reviewed": "3.2.5",
    "tested": {
     "result": "fails",
     "version": "3.2.5",
@@ -792,6 +815,7 @@
    "does": "Downloads the binary.",
    "without": "No Cypress app. \"npx cypress install\" also fetches it.",
    "review": "current",
+   "reviewed": "16.7.0",
    "tested": {
     "result": "fails",
     "version": "16.7.0",
@@ -816,7 +840,8 @@
    "kind": "setup",
    "does": "Runs an old tool that edits your lockfile.",
    "without": "Not tested yet. It fetches a separate package with npx, so read it before you allow it.",
-   "review": "current"
+   "review": "current",
+   "reviewed": "0.6.0"
   },
   {
    "name": "bufferutil",
@@ -836,6 +861,7 @@
    "does": "Checks that the compiled file already inside the package loads. Compiles from source only if it does not.",
    "without": "Works from the compiled file in the package. On a platform with no prebuilt file, allow it.",
    "review": "current",
+   "reviewed": "4.3.0",
    "tested": {
     "result": "works",
     "version": "4.3.0",
@@ -862,6 +888,7 @@
    "does": "Checks that the compiled file already inside the package loads. Compiles from source only if it does not.",
    "without": "Works from the compiled file in the package. On a platform with no prebuilt file, allow it.",
    "review": "current",
+   "reviewed": "6.2.0",
    "tested": {
     "result": "works",
     "version": "6.2.0",
@@ -888,6 +915,7 @@
    "does": "Checks that the compiled file for your platform arrived as an optional dependency.",
    "without": "Works from the optional dependency. Allow it only if you install with optional dependencies turned off.",
    "review": "current",
+   "reviewed": "3.5.12",
    "tested": {
     "result": "works",
     "version": "3.5.12",
@@ -914,6 +942,7 @@
    "does": "Checks that the compiled file already inside the package loads. Compiles from source only if it does not.",
    "without": "Works from the compiled file in the package. On a platform with no prebuilt file, allow it.",
    "review": "current",
+   "reviewed": "6.0.0",
    "tested": {
     "result": "works",
     "version": "6.0.0",
@@ -948,6 +977,7 @@
    "does": "Downloads GPU libraries on Linux when installed globally or when you ask for them.",
    "without": "CPU use works. Allow it if you need CUDA on Linux.",
    "review": "current",
+   "reviewed": "1.31.1",
    "tested": {
     "result": "works",
     "version": "1.31.1",
@@ -980,6 +1010,7 @@
    "does": "Uses prebuilt files on macOS and Windows. Compiles on Linux.",
    "without": "Works on macOS and Windows. On Linux it does not load.",
    "review": "current",
+   "reviewed": "1.1.0",
    "tested": {
     "result": "fails",
     "version": "1.1.0",
@@ -1007,6 +1038,7 @@
    "does": "Checks that the compiled file already inside the package loads. Compiles from source only if it does not.",
    "without": "Works from the compiled file in the package. On a platform with no prebuilt file, allow it.",
    "review": "current",
+   "reviewed": "0.25.1",
    "tested": {
     "result": "works",
     "version": "0.25.1",
@@ -1033,6 +1065,7 @@
    "does": "Copies the protobufjs command-line folder and checks version ranges.",
    "without": "The library works.",
    "review": "current",
+   "reviewed": "1.2.8",
    "tested": {
     "result": "works",
     "version": "1.2.8",
@@ -1063,6 +1096,7 @@
    "does": "Installs the Git hooks for your repository.",
    "without": "The command works, but your hooks are not set up. Run \"npx lefthook install\" once, or allow it.",
    "review": "current",
+   "reviewed": "2.3.3",
    "tested": {
     "result": "works",
     "version": "2.3.3",
@@ -1095,6 +1129,7 @@
    "does": "Looks for the prebuilt library and compiles it only if missing.",
    "without": "Works from the optional dependency.",
    "review": "current",
+   "reviewed": "3.6.0",
    "tested": {
     "result": "works",
     "version": "3.6.0",
@@ -1123,7 +1158,8 @@
    "kind": "native build",
    "does": "Tries to compile DTrace support.",
    "without": "Falls back to a stub that does nothing.",
-   "review": "current"
+   "review": "current",
+   "reviewed": "0.8.8"
   },
   {
    "name": "unix-dgram",
@@ -1143,6 +1179,7 @@
    "does": "Compiles the add-on on your machine.",
    "without": "Does not load: the compiled file is missing.",
    "review": "current",
+   "reviewed": "2.0.7",
    "tested": {
     "result": "fails",
     "version": "2.0.7",
@@ -1170,6 +1207,7 @@
    "does": "Downloads a prebuilt file, or compiles one.",
    "without": "Does not load: the compiled file is missing.",
    "review": "current",
+   "reviewed": "1.28.0",
    "tested": {
     "result": "fails",
     "version": "1.28.0",
@@ -1197,6 +1235,7 @@
    "does": "Checks that the compiled file already inside the package loads. Compiles from source only if it does not.",
    "without": "Works from the compiled file in the package. On a platform with no prebuilt file, allow it.",
    "review": "current",
+   "reviewed": "0.25.1",
    "tested": {
     "result": "works",
     "version": "0.25.1",
@@ -1228,6 +1267,7 @@
    "does": "Moves the real binary into place of a placeholder.",
    "without": "The command stops and tells you the install script did not run.",
    "review": "current",
+   "reviewed": "1.5.0",
    "tested": {
     "result": "fails",
     "version": "1.5.0",
@@ -1255,6 +1295,7 @@
    "does": "Downloads a prebuilt file, or compiles one.",
    "without": "Does not load: the compiled file is missing.",
    "review": "current",
+   "reviewed": "7.9.0",
    "tested": {
     "result": "fails",
     "version": "7.9.0",
@@ -1296,7 +1337,8 @@
    "kind": "setup",
    "does": "Checks your package manager and sets up bundled plugins.",
    "without": "Not tested yet.",
-   "review": "current"
+   "review": "current",
+   "reviewed": "2026.12.23"
   },
   {
    "name": "electron-winstaller",
@@ -1318,6 +1360,7 @@
    "does": "Copies the right 7-Zip for your CPU into place.",
    "without": "Packaging fails because vendor/7z.exe is missing.",
    "review": "current",
+   "reviewed": "5.4.4",
    "tested": {
     "result": "fails",
     "version": "5.4.4",
@@ -1343,6 +1386,7 @@
    "does": "Prints a thank-you or funding message.",
    "without": "Nothing changes.",
    "review": "current",
+   "reviewed": "7.0.0",
    "tested": {
     "result": "works",
     "version": "7.0.0",
@@ -1369,6 +1413,7 @@
    "does": "Downloads a prebuilt file, or compiles one.",
    "without": "Does not load: the compiled file is missing.",
    "review": "current",
+   "reviewed": "6.0.1",
    "tested": {
     "result": "fails",
     "version": "6.0.1",
@@ -1396,6 +1441,7 @@
    "does": "Prints a thank-you or funding message.",
    "without": "Nothing changes.",
    "review": "current",
+   "reviewed": "1.3.0",
    "tested": {
     "result": "works",
     "version": "1.3.0",
@@ -1425,6 +1471,7 @@
    "does": "Moves the real binary into place of a placeholder.",
    "without": "The command stops and tells you the install script did not run.",
    "review": "current",
+   "reviewed": "1.19.6",
    "tested": {
     "result": "fails",
     "version": "1.19.6",
@@ -1458,6 +1505,7 @@
    "does": "Downloads geckodriver only if you set an auto-install variable.",
    "without": "The driver is downloaded when you first start it.",
    "review": "current",
+   "reviewed": "8.0.0",
    "tested": {
     "result": "works",
     "version": "8.0.0",
@@ -1484,6 +1532,7 @@
    "does": "Checks that the compiled file already inside the package loads. Compiles from source only if it does not.",
    "without": "Works from the compiled file in the package. On a platform with no prebuilt file, allow it.",
    "review": "current",
+   "reviewed": "5.0.2",
    "tested": {
     "result": "works",
     "version": "5.0.2",
@@ -1514,6 +1563,7 @@
    "does": "Swaps the small JavaScript launcher for the real binary, so the command starts a little faster.",
    "without": "Works through the launcher, using the binary from the optional dependency.",
    "review": "current",
+   "reviewed": "1.76.0",
    "tested": {
     "result": "works",
     "version": "1.76.0",
@@ -1547,7 +1597,8 @@
    "kind": "download",
    "does": "Downloads Edge's driver only if you set an auto-install variable.",
    "without": "The driver is downloaded when you first start it.",
-   "review": "current"
+   "review": "current",
+   "reviewed": "8.0.0"
   },
   {
    "name": "argon2",
@@ -1567,6 +1618,7 @@
    "does": "Checks that the compiled file already inside the package loads. Compiles from source only if it does not.",
    "without": "Works from the compiled file in the package. On a platform with no prebuilt file, allow it.",
    "review": "current",
+   "reviewed": "0.45.3",
    "tested": {
     "result": "works",
     "version": "0.45.3",
@@ -1592,7 +1644,8 @@
    "kind": "guard",
    "does": "Checks your Node.js version and stops if it is too old.",
    "without": "Nothing changes on a supported Node.js.",
-   "review": "current"
+   "review": "current",
+   "reviewed": "7.3.1"
   },
   {
    "name": "keccak",
@@ -1612,6 +1665,7 @@
    "does": "Checks that the compiled file already inside the package loads. Compiles from source only if it does not.",
    "without": "Works from the compiled file in the package. On a platform with no prebuilt file, allow it.",
    "review": "current",
+   "reviewed": "3.0.4",
    "tested": {
     "result": "works",
     "version": "3.0.4",
@@ -1640,7 +1694,8 @@
    "kind": "download",
    "does": "Downloads the binary.",
    "without": "The native library is missing.",
-   "review": "current"
+   "review": "current",
+   "reviewed": "0.8.0"
   },
   {
    "name": "mongodb-memory-server",
@@ -1660,6 +1715,7 @@
    "does": "Downloads the MongoDB binary ahead of time.",
    "without": "The binary is downloaded when the first test starts.",
    "review": "current",
+   "reviewed": "12.1.0",
    "tested": {
     "result": "works",
     "version": "12.1.0",
@@ -1687,7 +1743,8 @@
    "kind": "setup",
    "does": "Makes a terminal helper executable.",
    "without": "Not tested yet.",
-   "review": "current"
+   "review": "current",
+   "reviewed": "0.9.2"
   },
   {
    "name": "tldjs",
@@ -1710,6 +1767,7 @@
    "does": "Updates the domain rules only if you set a config flag.",
    "without": "You get the rules as published.",
    "review": "current",
+   "reviewed": "2.3.2",
    "tested": {
     "result": "works",
     "version": "2.3.2",
@@ -1736,6 +1794,7 @@
    "does": "Checks that the compiled file for your platform arrived as an optional dependency.",
    "without": "Works from the optional dependency. Allow it only if you install with optional dependencies turned off.",
    "review": "current",
+   "reviewed": "2.2.3",
    "tested": {
     "result": "works",
     "version": "2.2.3",
@@ -1762,6 +1821,7 @@
    "does": "Downloads a prebuilt file, or compiles one.",
    "without": "Does not load: the compiled file is missing.",
    "review": "current",
+   "reviewed": "8.0.0",
    "tested": {
     "result": "fails",
     "version": "8.0.0",
@@ -1788,7 +1848,8 @@
    "kind": "download",
    "does": "Installs the Node.js build for your platform.",
    "without": "The command fails: the binary is missing.",
-   "review": "current"
+   "review": "current",
+   "reviewed": "27.0.0-alpha.0.5.0"
   },
   {
    "name": "ffmpeg-static",
@@ -1811,6 +1872,7 @@
    "does": "Downloads the binary.",
    "without": "The command fails: the binary is missing.",
    "review": "current",
+   "reviewed": "5.3.0",
    "tested": {
     "result": "fails",
     "version": "5.3.0",
@@ -1840,6 +1902,7 @@
    "does": "Swaps the small JavaScript launcher for the real binary, so the command starts a little faster.",
    "without": "Works through the launcher, using the binary from the optional dependency.",
    "review": "current",
+   "reviewed": "0.51.4",
    "tested": {
     "result": "works",
     "version": "0.51.4",
@@ -1863,7 +1926,8 @@
    "kind": "message",
    "does": "Prints a thank-you or funding message.",
    "without": "Nothing changes.",
-   "review": "current"
+   "review": "current",
+   "reviewed": "2.45.0"
   },
   {
    "name": "serverless",
@@ -1892,7 +1956,8 @@
    "kind": "download",
    "does": "Downloads the Serverless Framework binary.",
    "without": "The first serverless command downloads it instead.",
-   "review": "current"
+   "review": "current",
+   "reviewed": "4.50.0"
   },
   {
    "name": "@reown/appkit",
@@ -1913,7 +1978,8 @@
    "kind": "guard",
    "does": "Looks for packages that clash, then warns you or stops the install.",
    "without": "Works. You only miss the warning.",
-   "review": "current"
+   "review": "current",
+   "reviewed": "2.0.0"
   },
   {
    "name": "@playwright/browser-chromium",
@@ -1932,7 +1998,8 @@
    "kind": "download",
    "does": "Downloads the browser.",
    "without": "You get no browser. Skip it if you run \"npx playwright install\" yourself.",
-   "review": "current"
+   "review": "current",
+   "reviewed": "1.66.1"
   },
   {
    "name": "agent-browser",
@@ -1959,6 +2026,7 @@
    "does": "Links the browser tool's binary ahead of time, or downloads it if the optional dependency is missing.",
    "without": "Works. The launcher does the linking on its first run.",
    "review": "current",
+   "reviewed": "0.45.1",
    "tested": {
     "result": "works",
     "version": "0.45.1",
@@ -1992,6 +2060,7 @@
    "does": "Moves the real binary into place of a placeholder.",
    "without": "The signing tool is missing.",
    "review": "current",
+   "reviewed": "2.1.1",
    "tested": {
     "result": "fails",
     "version": "2.1.1",
@@ -2016,7 +2085,8 @@
    "kind": "guard",
    "does": "Left over from the author's own repository. It insists on pnpm there.",
    "without": "Nothing changes.",
-   "review": "current"
+   "review": "current",
+   "reviewed": "1.0.4"
   },
   {
    "name": "@posthog/cli",
@@ -2043,7 +2113,8 @@
    "kind": "download",
    "does": "Downloads the binary.",
    "without": "The command fails: the binary is missing.",
-   "review": "current"
+   "review": "current",
+   "reviewed": "0.20.3"
   },
   {
    "name": "@newrelic/native-metrics",
@@ -2063,6 +2134,7 @@
    "does": "Checks that the compiled file already inside the package loads. Compiles from source only if it does not.",
    "without": "Works from the compiled file in the package. On a platform with no prebuilt file, allow it.",
    "review": "current",
+   "reviewed": "13.1.0",
    "tested": {
     "result": "works",
     "version": "13.1.0",
@@ -2088,7 +2160,8 @@
    "kind": "native build",
    "does": "Uses a prebuilt file on Node.js 24 and later. Compiles otherwise.",
    "without": "Works where the package holds a build for your Node.js version. Otherwise it does not load.",
-   "review": "current"
+   "review": "current",
+   "reviewed": "7.0.3"
   },
   {
    "name": "node-liblzma",
@@ -2107,7 +2180,8 @@
    "kind": "native check",
    "does": "Checks that the compiled file already inside the package loads. Compiles from source only if it does not.",
    "without": "Works from the compiled file in the package. On a platform with no prebuilt file, allow it.",
-   "review": "current"
+   "review": "current",
+   "reviewed": "5.2.0"
   },
   {
    "name": "tree-sitter-python",
@@ -2127,6 +2201,7 @@
    "does": "Checks that the compiled file already inside the package loads. Compiles from source only if it does not.",
    "without": "Works from the compiled file in the package. On a platform with no prebuilt file, allow it.",
    "review": "current",
+   "reviewed": "0.25.0",
    "tested": {
     "result": "works",
     "version": "0.25.0",
@@ -2156,7 +2231,8 @@
    "kind": "native check",
    "does": "Checks that the compiled file already inside the package loads. Compiles from source only if it does not.",
    "without": "Works from the compiled file in the package. On a platform with no prebuilt file, allow it.",
-   "review": "current"
+   "review": "current",
+   "reviewed": "2.4.1"
   },
   {
    "name": "grpc-tools",
@@ -2176,6 +2252,7 @@
    "does": "Downloads the binary.",
    "without": "The command fails: the binary is missing.",
    "review": "current",
+   "reviewed": "1.13.1",
    "tested": {
     "result": "fails",
     "version": "1.13.1",
@@ -2203,6 +2280,7 @@
    "does": "Checks that the compiled file already inside the package loads. Compiles from source only if it does not.",
    "without": "Works from the compiled file in the package. On a platform with no prebuilt file, allow it.",
    "review": "current",
+   "reviewed": "0.24.8",
    "tested": {
     "result": "works",
     "version": "0.24.8",
@@ -2230,7 +2308,8 @@
    "kind": "setup",
    "does": "Runs your own project's postinstall script again after \"yarn remove\".",
    "without": "Only matters on Yarn 1. That is the package's whole purpose.",
-   "review": "current"
+   "review": "current",
+   "reviewed": "2.1.0"
   },
   {
    "name": "chromedriver",
@@ -2256,6 +2335,7 @@
    "does": "Downloads the binary.",
    "without": "The command fails: the binary is missing.",
    "review": "current",
+   "reviewed": "159.0.4",
    "tested": {
     "result": "fails",
     "version": "159.0.4",
@@ -2283,6 +2363,7 @@
    "does": "Checks that the compiled file already inside the package loads. Compiles from source only if it does not.",
    "without": "Works from the compiled file in the package. On a platform with no prebuilt file, allow it.",
    "review": "current",
+   "reviewed": "1.0.2",
    "tested": {
     "result": "works",
     "version": "1.0.2",
@@ -2313,6 +2394,7 @@
    "does": "Checks that the compiled file already inside the package loads. Compiles from source only if it does not.",
    "without": "Works from the compiled file in the package. On a platform with no prebuilt file, allow it.",
    "review": "current",
+   "reviewed": "2.5.0",
    "tested": {
     "result": "works",
     "version": "2.5.0",
@@ -2338,7 +2420,8 @@
    "kind": "native check",
    "does": "Checks that the compiled file already inside the package loads. Compiles from source only if it does not.",
    "without": "Works from the compiled file in the package. On a platform with no prebuilt file, allow it.",
-   "review": "current"
+   "review": "current",
+   "reviewed": "0.7.1"
   },
   {
    "name": "@pulumi/docker-build",
@@ -2359,7 +2442,8 @@
    "kind": "setup",
    "does": "Runs \"pulumi plugin install\" for this provider.",
    "without": "Pulumi normally fetches a missing plugin when you run it. Allow it for offline builds.",
-   "review": "current"
+   "review": "current",
+   "reviewed": "0.0.23"
   },
   {
    "name": "bigint-buffer",
@@ -2377,6 +2461,7 @@
    "does": "Compiles an optional add-on.",
    "without": "Falls back to plain JavaScript.",
    "review": "current",
+   "reviewed": "1.1.5",
    "tested": {
     "result": "works",
     "version": "1.1.5",
@@ -2415,6 +2500,7 @@
    "does": "Downloads a prebuilt file, or compiles one.",
    "without": "Does not load: the compiled file is missing.",
    "review": "current",
+   "reviewed": "9.0.0",
    "tested": {
     "result": "fails",
     "version": "9.0.0",
@@ -2442,6 +2528,7 @@
    "does": "Checks that the compiled file already inside the package loads. Compiles from source only if it does not.",
    "without": "Works from the compiled file in the package. On a platform with no prebuilt file, allow it.",
    "review": "current",
+   "reviewed": "0.25.0",
    "tested": {
     "result": "works",
     "version": "0.25.0",
@@ -2468,6 +2555,7 @@
    "does": "Compiles the add-on on your machine.",
    "without": "Does not load: the compiled file is missing.",
    "review": "current",
+   "reviewed": "0.6.5",
    "tested": {
     "result": "fails",
     "version": "0.6.5",
@@ -2495,6 +2583,7 @@
    "does": "Downloads a prebuilt file, or compiles one.",
    "without": "Does not load: the compiled file is missing.",
    "review": "current",
+   "reviewed": "1.11.1",
    "tested": {
     "result": "fails",
     "version": "1.11.1",
@@ -2533,6 +2622,7 @@
    "does": "Checks that the compiled file already inside the package loads. Compiles from source only if it does not.",
    "without": "Works from the compiled file in the package. On a platform with no prebuilt file, allow it.",
    "review": "current",
+   "reviewed": "1.33.6",
    "tested": {
     "result": "works",
     "version": "1.33.6",
@@ -2559,6 +2649,7 @@
    "does": "Makes the bundled binary executable.",
    "without": "Worked on Linux without it.",
    "review": "current",
+   "reviewed": "4.1.0",
    "tested": {
     "result": "works",
     "version": "4.1.0",
@@ -2592,6 +2683,7 @@
    "does": "Checks that your platform is supported and prints advice.",
    "without": "Works in the default Thin mode.",
    "review": "current",
+   "reviewed": "26.2.0",
    "tested": {
     "result": "works",
     "version": "26.2.0",
@@ -2769,6 +2861,7 @@
    "does": "Checks the bundled llama.cpp build and downloads or compiles one if none fits.",
    "without": "Works from the optional dependency on common platforms.",
    "review": "current",
+   "reviewed": "3.22.5",
    "tested": {
     "result": "works",
     "version": "3.22.5",
@@ -2796,7 +2889,8 @@
    "kind": "setup",
    "does": "Runs \"pulumi plugin install\" for this provider.",
    "without": "Pulumi normally fetches a missing plugin when you run it. Allow it for offline builds.",
-   "review": "current"
+   "review": "current",
+   "reviewed": "1.3.0"
   },
   {
    "name": "tree-sitter-typescript",
@@ -2816,6 +2910,7 @@
    "does": "Checks that the compiled file already inside the package loads. Compiles from source only if it does not.",
    "without": "Works from the compiled file in the package. On a platform with no prebuilt file, allow it.",
    "review": "current",
+   "reviewed": "0.23.2",
    "tested": {
     "result": "works",
     "version": "0.23.2",
@@ -2851,7 +2946,8 @@
    "kind": "telemetry",
    "does": "Creates anonymous machine and project IDs for MUI X usage telemetry.",
    "without": "No IDs are created at install time.",
-   "review": "current"
+   "review": "current",
+   "reviewed": "9.20.0"
   },
   {
    "name": "leveldown",
@@ -2872,6 +2968,7 @@
    "does": "Checks that the compiled file already inside the package loads. Compiles from source only if it does not.",
    "without": "Works from the compiled file in the package. On a platform with no prebuilt file, allow it.",
    "review": "current",
+   "reviewed": "6.1.1",
    "tested": {
     "result": "works",
     "version": "6.1.1",
@@ -2897,7 +2994,8 @@
    "kind": "native check",
    "does": "Checks that the compiled file already inside the package loads. Compiles from source only if it does not.",
    "without": "Works from the compiled file in the package. On a platform with no prebuilt file, allow it.",
-   "review": "current"
+   "review": "current",
+   "reviewed": "5.1.0"
   },
   {
    "name": "tree-sitter-go",
@@ -2917,6 +3015,7 @@
    "does": "Checks that the compiled file already inside the package loads. Compiles from source only if it does not.",
    "without": "Works from the compiled file in the package. On a platform with no prebuilt file, allow it.",
    "review": "current",
+   "reviewed": "0.25.0",
    "tested": {
     "result": "works",
     "version": "0.25.0",
@@ -2948,7 +3047,8 @@
    "kind": "download",
    "does": "Downloads the Snyk binary.",
    "without": "The first snyk command downloads it instead.",
-   "review": "current"
+   "review": "current",
+   "reviewed": "1.1310.0"
   },
   {
    "name": "simple-git-hooks",
@@ -2973,6 +3073,7 @@
    "does": "Installs the Git hooks for your repository.",
    "without": "The command works, but your hooks are not set up. Run \"npx simple-git-hooks\" once, or allow it.",
    "review": "current",
+   "reviewed": "2.14.0",
    "tested": {
     "result": "works",
     "version": "2.14.0",
@@ -3117,7 +3218,8 @@
    "kind": "setup",
    "does": "Runs \"pulumi plugin install\" for this provider.",
    "without": "Pulumi normally fetches a missing plugin when you run it. Allow it for offline builds.",
-   "review": "current"
+   "review": "current",
+   "reviewed": "4.35.2"
   },
   {
    "name": "yo",
@@ -3134,7 +3236,8 @@
    "kind": "setup",
    "does": "Runs a diagnostic of your Yeoman setup.",
    "without": "Nothing changes.",
-   "review": "current"
+   "review": "current",
+   "reviewed": "8.1.0"
   },
   {
    "name": "@openrouter/sdk",
@@ -3156,6 +3259,7 @@
    "does": "Asks openrouter.ai for the model list and warns if the types look old.",
    "without": "Works. You only miss the warning.",
    "review": "current",
+   "reviewed": "1.5.291",
    "tested": {
     "result": "works",
     "version": "1.5.292",
@@ -3181,7 +3285,8 @@
    "kind": "guard",
    "does": "Left over from the author's own repository. It insists on pnpm there.",
    "without": "Nothing changes.",
-   "review": "current"
+   "review": "current",
+   "reviewed": "0.6.2"
   },
   {
    "name": "react-lottie",
@@ -3202,7 +3307,8 @@
    "kind": "message",
    "does": "Prints a thank-you or funding message.",
    "without": "Nothing changes.",
-   "review": "current"
+   "review": "current",
+   "reviewed": "2.5.12"
   },
   {
    "name": "@datadog/mobile-react-native",
@@ -3223,7 +3329,8 @@
    "kind": "setup",
    "does": "Rewrites one import for React versions older than 16.14.",
    "without": "Works on newer React. Allow it on older React.",
-   "review": "current"
+   "review": "current",
+   "reviewed": "3.14.0"
   },
   {
    "name": "libxmljs2",
@@ -3243,6 +3350,7 @@
    "does": "Downloads a prebuilt file, or compiles one.",
    "without": "Does not load: the compiled file is missing.",
    "review": "current",
+   "reviewed": "0.37.0",
    "tested": {
     "result": "fails",
     "version": "0.37.0",
@@ -3275,6 +3383,7 @@
    "does": "Swaps the small JavaScript launcher for the real binary, so the command starts a little faster.",
    "without": "Works through the launcher, using the binary from the optional dependency.",
    "review": "current",
+   "reviewed": "0.0.1-cli.2.103.56",
    "tested": {
     "result": "works",
     "version": "0.0.1-cli.2.103.56",
@@ -3307,7 +3416,8 @@
    "kind": "download",
    "does": "Downloads Percy's browser, but only if you set PERCY_POSTINSTALL_BROWSER.",
    "without": "The script is off unless you set that variable.",
-   "review": "current"
+   "review": "current",
+   "reviewed": "1.33.2"
   },
   {
    "name": "detox",
@@ -3332,7 +3442,8 @@
    "kind": "setup",
    "does": "Builds the iOS test framework on macOS, and patches Gradle for your React Native version.",
    "without": "Allow it on machines that run Detox tests.",
-   "review": "current"
+   "review": "current",
+   "reviewed": "20.51.4"
   },
   {
    "name": "stream-chat",
@@ -3350,6 +3461,7 @@
    "does": "Looks for a file that is not in the published package, so it does nothing.",
    "without": "Nothing changes.",
    "review": "current",
+   "reviewed": "10.9.0",
    "tested": {
     "result": "works",
     "version": "10.9.0",
@@ -3377,6 +3489,7 @@
    "does": "Fetches or compiles the image tool.",
    "without": "The command fails: the binary is missing.",
    "review": "current",
+   "reviewed": "7.0.1",
    "tested": {
     "result": "fails",
     "version": "7.0.1",
@@ -3408,6 +3521,7 @@
    "does": "Checks for a prebuilt file and compiles with CMake if none fits.",
    "without": "Works from the prebuilt files in the package.",
    "review": "current",
+   "reviewed": "6.8.0",
    "tested": {
     "result": "works",
     "version": "6.8.0",
@@ -3435,6 +3549,7 @@
    "does": "Fetches or compiles the image tool.",
    "without": "The command fails: the binary is missing.",
    "review": "current",
+   "reviewed": "9.0.0",
    "tested": {
     "result": "fails",
     "version": "9.0.0",
@@ -3465,6 +3580,7 @@
    "does": "Checks that the compiled file already inside the package loads. Compiles from source only if it does not.",
    "without": "Works from the compiled file in the package. On a platform with no prebuilt file, allow it.",
    "review": "current",
+   "reviewed": "0.1.33",
    "tested": {
     "result": "works",
     "version": "0.1.33",
@@ -3489,6 +3605,7 @@
    "does": "Prints a deprecation or setup notice.",
    "without": "Nothing changes.",
    "review": "current",
+   "reviewed": "6.0.6",
    "tested": {
     "result": "works",
     "version": "6.0.6",
@@ -3514,7 +3631,8 @@
    "kind": "guard",
    "does": "Checks your Node.js version and stops if it is too old.",
    "without": "Nothing changes on a supported Node.js.",
-   "review": "current"
+   "review": "current",
+   "reviewed": "7.3.1"
   },
   {
    "name": "ttf2woff2",
@@ -3537,6 +3655,7 @@
    "does": "Tries to compile a native converter.",
    "without": "Falls back to WebAssembly or JavaScript.",
    "review": "current",
+   "reviewed": "8.0.1",
    "tested": {
     "result": "works",
     "version": "8.0.1",
@@ -3560,7 +3679,8 @@
    "kind": "no-op",
    "does": "Does nothing.",
    "without": "Nothing changes.",
-   "review": "current"
+   "review": "current",
+   "reviewed": "5.6.5"
   },
   {
    "name": "web3-shh",
@@ -3578,6 +3698,7 @@
    "does": "Prints a deprecation or setup notice.",
    "without": "Nothing changes.",
    "review": "current",
+   "reviewed": "1.10.3",
    "tested": {
     "result": "works",
     "version": "1.10.3",
@@ -3602,6 +3723,7 @@
    "does": "Prints a deprecation or setup notice.",
    "without": "Nothing changes.",
    "review": "current",
+   "reviewed": "1.10.3",
    "tested": {
     "result": "works",
     "version": "1.10.3",
@@ -3630,6 +3752,7 @@
    "does": "Recreates the links between PostgreSQL's library files.",
    "without": "The server cannot find its libraries.",
    "review": "current",
+   "reviewed": "19.0.0-beta.20",
    "tested": {
     "result": "fails",
     "version": "19.0.0-beta.20",
@@ -3664,7 +3787,8 @@
    "kind": "download",
    "does": "Downloads the binary.",
    "without": "The command fails: the binary is missing.",
-   "review": "current"
+   "review": "current",
+   "reviewed": "2.1.16"
   },
   {
    "name": "pprof",
@@ -3684,6 +3808,7 @@
    "does": "Compiles the add-on on your machine.",
    "without": "Does not load: the compiled file is missing.",
    "review": "current",
+   "reviewed": "5.0.0",
    "tested": {
     "result": "fails",
     "version": "5.0.0",
@@ -3712,7 +3837,8 @@
    "kind": "setup",
    "does": "Makes a terminal helper executable.",
    "without": "Not tested yet.",
-   "review": "current"
+   "review": "current",
+   "reviewed": "0.4.0-rc.2"
   },
   {
    "name": "@fastly/js-compute",
@@ -3735,7 +3861,8 @@
    "kind": "download",
    "does": "Downloads Wasmtime.",
    "without": "Not tested yet.",
-   "review": "current"
+   "review": "current",
+   "reviewed": "4.4.2"
   },
   {
    "name": "plyr",
@@ -3753,7 +3880,8 @@
    "kind": "guard",
    "does": "Left over from the author's own repository. It insists on pnpm there.",
    "without": "Nothing changes.",
-   "review": "current"
+   "review": "current",
+   "reviewed": "3.8.5"
   },
   {
    "name": "unicode-animations",
@@ -3774,7 +3902,8 @@
    "kind": "message",
    "does": "Prints a thank-you or funding message.",
    "without": "Nothing changes.",
-   "review": "current"
+   "review": "current",
+   "reviewed": "1.0.3"
   },
   {
    "name": "@zowe/secrets-for-zowe-sdk",
@@ -3793,7 +3922,8 @@
    "kind": "native check",
    "does": "Checks that the compiled file already inside the package loads. Compiles from source only if it does not.",
    "without": "Works from the compiled file in the package. On a platform with no prebuilt file, allow it.",
-   "review": "current"
+   "review": "current",
+   "reviewed": "8.44.3"
   },
   {
    "name": "pre-commit",
@@ -3814,7 +3944,8 @@
    "kind": "git hooks",
    "does": "Installs a pre-commit Git hook.",
    "without": "Your pre-commit hook is not set up.",
-   "review": "current"
+   "review": "current",
+   "reviewed": "2.0.0"
   },
   {
    "name": "yorkie",
@@ -3841,7 +3972,8 @@
    "kind": "git hooks",
    "does": "Installs a pre-commit Git hook.",
    "without": "Your pre-commit hook is not set up.",
-   "review": "current"
+   "review": "current",
+   "reviewed": "2.0.0"
   },
   {
    "name": "@carbon/icon-helpers",
@@ -3858,7 +3990,8 @@
    "kind": "telemetry",
    "does": "Sends IBM a usage report about how your project uses the package.",
    "without": "Nothing changes, and the report is not sent.",
-   "review": "current"
+   "review": "current",
+   "reviewed": "10.87.0"
   },
   {
    "name": "zlib",
@@ -3877,7 +4010,8 @@
    "kind": "native build",
    "does": "Builds with a tool that Node.js dropped years ago.",
    "without": "Not tested. Node.js has zlib built in, so you probably want to remove this package.",
-   "review": "current"
+   "review": "current",
+   "reviewed": "1.0.5"
   },
   {
    "name": "inngest-cli",
@@ -3899,7 +4033,8 @@
    "kind": "download",
    "does": "Downloads the binary.",
    "without": "The command fails: the binary is missing.",
-   "review": "current"
+   "review": "current",
+   "reviewed": "1.60.0"
   },
   {
    "name": "@tsparticles/engine",
@@ -3921,6 +4056,7 @@
    "does": "Looks for packages that clash, then warns you or stops the install.",
    "without": "Works. You only miss the warning.",
    "review": "current",
+   "reviewed": "4.6.0",
    "tested": {
     "result": "works",
     "version": "4.6.0",
@@ -3944,7 +4080,8 @@
    "kind": "telemetry",
    "does": "Sends IBM a usage report about how your project uses the package.",
    "without": "Nothing changes, and the report is not sent.",
-   "review": "current"
+   "review": "current",
+   "reviewed": "11.94.0"
   },
   {
    "name": "@salesforce/cli",
@@ -3965,7 +4102,8 @@
    "kind": "guard",
    "does": "Stops the install if an old Salesforce command line is present.",
    "without": "Nothing changes on a clean machine.",
-   "review": "current"
+   "review": "current",
+   "reviewed": "2.162.7"
   },
   {
    "name": "@livekit/local-inference",
@@ -3982,7 +4120,8 @@
    "kind": "no-op",
    "does": "Does nothing.",
    "without": "Nothing changes.",
-   "review": "current"
+   "review": "current",
+   "reviewed": "0.3.2"
   },
   {
    "name": "@heroui/shared-utils",
@@ -4004,6 +4143,7 @@
    "does": "Swaps in different files if you use React 18 with Next.js older than 15.",
    "without": "Works as published for every other setup. On React 18 with an older Next.js, allow it.",
    "review": "current",
+   "reviewed": "2.1.12",
    "tested": {
     "result": "works",
     "version": "2.1.12",
@@ -4035,6 +4175,7 @@
    "does": "Refreshes the list of domains from the internet.",
    "without": "You get the list as it was published.",
    "review": "current",
+   "reviewed": "1.16.50",
    "tested": {
     "result": "works",
     "version": "1.16.52",
@@ -4062,6 +4203,7 @@
    "does": "Fetches or compiles the image tool.",
    "without": "The command fails: the binary is missing.",
    "review": "current",
+   "reviewed": "7.0.0",
    "tested": {
     "result": "fails",
     "version": "7.0.0",
@@ -4089,6 +4231,7 @@
    "does": "Downloads a prebuilt file, or compiles one.",
    "without": "Does not load: the compiled file is missing.",
    "review": "current",
+   "reviewed": "8.0.0",
    "tested": {
     "result": "fails",
     "version": "8.0.0",
@@ -4115,7 +4258,8 @@
    "kind": "native build",
    "does": "Compiles the add-on on your machine.",
    "without": "Does not load: the compiled file is missing.",
-   "review": "current"
+   "review": "current",
+   "reviewed": "7.0.0"
   },
   {
    "name": "netlify",
@@ -4190,7 +4334,8 @@
    "kind": "message",
    "does": "Prints a welcome message and next steps.",
    "without": "The command line works. You only miss the message.",
-   "review": "current"
+   "review": "current",
+   "reviewed": "27.33.0"
   },
   {
    "name": "@railway/cli",
@@ -4214,6 +4359,7 @@
    "does": "Downloads the binary.",
    "without": "The command fails: the binary is missing.",
    "review": "current",
+   "reviewed": "5.91.2",
    "tested": {
     "result": "fails",
     "version": "5.91.2",
@@ -4240,7 +4386,8 @@
    "kind": "setup",
    "does": "Copies the protobufjs command-line folder and checks version ranges.",
    "without": "The library works.",
-   "review": "current"
+   "review": "current",
+   "reviewed": "7.2.6"
   },
   {
    "name": "@vaadin/vaadin-usage-statistics",
@@ -4263,7 +4410,8 @@
    "kind": "telemetry",
    "does": "Checks whether your project opted out of Vaadin usage statistics, and swaps in an empty file if so.",
    "without": "The opt-out in package.json is not applied. Allow it if you rely on that opt-out.",
-   "review": "current"
+   "review": "current",
+   "reviewed": "2.1.3"
   },
   {
    "name": "netlify-cli",
@@ -4338,7 +4486,8 @@
    "kind": "message",
    "does": "Prints a welcome message and next steps.",
    "without": "The command line works. You only miss the message.",
-   "review": "current"
+   "review": "current",
+   "reviewed": "27.33.0"
   },
   {
    "name": "@playwright/browser-webkit",
@@ -4357,7 +4506,8 @@
    "kind": "download",
    "does": "Downloads the browser.",
    "without": "You get no browser. Skip it if you run \"npx playwright install\" yourself.",
-   "review": "current"
+   "review": "current",
+   "reviewed": "1.66.1"
   },
   {
    "name": "@ibm/plex",
@@ -4374,7 +4524,8 @@
    "kind": "telemetry",
    "does": "Sends IBM a usage report about how your project uses the package.",
    "without": "Nothing changes, and the report is not sent.",
-   "review": "current"
+   "review": "current",
+   "reviewed": "6.4.1"
   },
   {
    "name": "pngquant-bin",
@@ -4395,6 +4546,7 @@
    "does": "Fetches or compiles the image tool.",
    "without": "The command fails: the binary is missing.",
    "review": "current",
+   "reviewed": "9.0.0",
    "tested": {
     "result": "fails",
     "version": "9.0.0",
@@ -4421,7 +4573,8 @@
    "kind": "setup",
    "does": "Makes the bundled binary executable.",
    "without": "Not tested yet.",
-   "review": "current"
+   "review": "current",
+   "reviewed": "5.2.0"
   },
   {
    "name": "gatsby-cli",
@@ -4442,7 +4595,8 @@
    "kind": "message",
    "does": "Prints a thank-you or funding message.",
    "without": "Nothing changes.",
-   "review": "current"
+   "review": "current",
+   "reviewed": "5.16.1"
   },
   {
    "name": "appium-ios-tuntap",
@@ -4461,7 +4615,8 @@
    "kind": "native check",
    "does": "Checks that the compiled file already inside the package loads. Compiles from source only if it does not.",
    "without": "Works from the compiled file in the package. On a platform with no prebuilt file, allow it.",
-   "review": "current"
+   "review": "current",
+   "reviewed": "3.1.3"
   },
   {
    "name": "@aws-amplify/cli",
@@ -4480,7 +4635,8 @@
    "kind": "download",
    "does": "Downloads the binary.",
    "without": "The command fails: the binary is missing.",
-   "review": "current"
+   "review": "current",
+   "reviewed": "14.7.0"
   },
   {
    "name": "mongodb-client-encryption",
@@ -4500,6 +4656,7 @@
    "does": "Downloads a prebuilt file, or compiles one.",
    "without": "Does not load: the compiled file is missing.",
    "review": "current",
+   "reviewed": "8.0.0",
    "tested": {
     "result": "fails",
     "version": "8.0.0",
@@ -4529,7 +4686,8 @@
    "kind": "native build",
    "does": "Copies or compiles the add-on into place.",
    "without": "Does not load until the file is in place.",
-   "review": "current"
+   "review": "current",
+   "reviewed": "7.10.6"
   },
   {
    "name": "gatsby",
@@ -4554,7 +4712,8 @@
    "kind": "download",
    "does": "Refreshes Gatsby's list of APIs and adapters.",
    "without": "You get the list as it was published.",
-   "review": "current"
+   "review": "current",
+   "reviewed": "5.16.2"
   },
   {
    "name": "libpq",
@@ -4574,6 +4733,7 @@
    "does": "Compiles the add-on on your machine.",
    "without": "Does not load: the compiled file is missing.",
    "review": "current",
+   "reviewed": "1.11.0",
    "tested": {
     "result": "fails",
     "version": "1.11.0",
@@ -4602,7 +4762,8 @@
    "kind": "setup",
    "does": "Runs \"pulumi plugin install\" for this provider.",
    "without": "Pulumi normally fetches a missing plugin when you run it. Allow it for offline builds.",
-   "review": "current"
+   "review": "current",
+   "reviewed": "1.89.0"
   },
   {
    "name": "@sap/hana-client",
@@ -4623,7 +4784,8 @@
    "kind": "native check",
    "does": "Checks that the bundled driver loads.",
    "without": "The compiled files are already in the package.",
-   "review": "current"
+   "review": "current",
+   "reviewed": "2.31.22"
   },
   {
    "name": "mozjpeg",
@@ -4644,6 +4806,7 @@
    "does": "Fetches or compiles the image tool.",
    "without": "The command fails: the binary is missing.",
    "review": "current",
+   "reviewed": "8.0.0",
    "tested": {
     "result": "fails",
     "version": "8.0.0",
@@ -4674,7 +4837,8 @@
    "kind": "setup",
    "does": "Installs the parts of the inspector that ship as separate folders.",
    "without": "Allow it if you run the inspector.",
-   "review": "current"
+   "review": "current",
+   "reviewed": "2.21.0"
   },
   {
    "name": "dprint",
@@ -4700,6 +4864,7 @@
    "does": "Swaps the small JavaScript launcher for the real binary, so the command starts a little faster.",
    "without": "Works through the launcher, using the binary from the optional dependency.",
    "review": "current",
+   "reviewed": "0.67.2",
    "tested": {
     "result": "works",
     "version": "0.67.2",
@@ -4725,7 +4890,8 @@
    "kind": "download",
    "does": "Downloads the browser.",
    "without": "You get no browser. Skip it if you run \"npx playwright install\" yourself.",
-   "review": "current"
+   "review": "current",
+   "reviewed": "1.66.1"
   },
   {
    "name": "inferno",
@@ -4743,6 +4909,7 @@
    "does": "Prints a thank-you or funding message.",
    "without": "Nothing changes.",
    "review": "current",
+   "reviewed": "10.0.1",
    "tested": {
     "result": "works",
     "version": "10.0.1",
@@ -4766,7 +4933,8 @@
    "kind": "no-op",
    "does": "Looks for a file that is not in the published package, so it does nothing.",
    "without": "Nothing changes.",
-   "review": "current"
+   "review": "current",
+   "reviewed": "15.3.0"
   },
   {
    "name": "@serialport/bindings-cpp",
@@ -4786,6 +4954,7 @@
    "does": "Checks that the compiled file already inside the package loads. Compiles from source only if it does not.",
    "without": "Works from the compiled file in the package. On a platform with no prebuilt file, allow it.",
    "review": "current",
+   "reviewed": "13.0.1",
    "tested": {
     "result": "works",
     "version": "13.0.1",
@@ -4816,7 +4985,8 @@
    "kind": "setup",
    "does": "Activates your Telerik or Kendo UI licence.",
    "without": "You see licence warnings until you run the activate command yourself.",
-   "review": "current"
+   "review": "current",
+   "reviewed": "1.13.1"
   },
   {
    "name": "tree-sitter-rust",
@@ -4836,6 +5006,7 @@
    "does": "Checks that the compiled file already inside the package loads. Compiles from source only if it does not.",
    "without": "Works from the compiled file in the package. On a platform with no prebuilt file, allow it.",
    "review": "current",
+   "reviewed": "0.24.0",
    "tested": {
     "result": "works",
     "version": "0.24.0",
@@ -4864,7 +5035,8 @@
    "kind": "guard",
    "does": "Sends your licence key to centralicons.com to check it.",
    "without": "The icons are in the package. You still need a licence to use them.",
-   "review": "current"
+   "review": "current",
+   "reviewed": "1.2.119"
   },
   {
    "name": "@contrast/fn-inspect",
@@ -4883,7 +5055,8 @@
    "kind": "native check",
    "does": "Checks that the compiled file already inside the package loads. Compiles from source only if it does not.",
    "without": "Works from the compiled file in the package. On a platform with no prebuilt file, allow it.",
-   "review": "current"
+   "review": "current",
+   "reviewed": "6.0.0"
   },
   {
    "name": "memlab",
@@ -4904,7 +5077,8 @@
    "kind": "setup",
    "does": "Changes the first line of the command file for some Linux systems.",
    "without": "The library works. If the command will not start, allow it.",
-   "review": "current"
+   "review": "current",
+   "reviewed": "2.0.7"
   },
   {
    "name": "blake-hash",
@@ -4923,7 +5097,8 @@
    "kind": "native check",
    "does": "Checks that the compiled file already inside the package loads. Compiles from source only if it does not.",
    "without": "Works from the compiled file in the package. On a platform with no prebuilt file, allow it.",
-   "review": "current"
+   "review": "current",
+   "reviewed": "2.0.0"
   },
   {
    "name": "tree-sitter-java",
@@ -4943,6 +5118,7 @@
    "does": "Checks that the compiled file already inside the package loads. Compiles from source only if it does not.",
    "without": "Works from the compiled file in the package. On a platform with no prebuilt file, allow it.",
    "review": "current",
+   "reviewed": "0.23.5",
    "tested": {
     "result": "works",
     "version": "0.23.5",
@@ -4977,6 +5153,7 @@
    "does": "Fetches Hugo ahead of time.",
    "without": "Works. The binary is fetched on first use.",
    "review": "current",
+   "reviewed": "0.172.2",
    "tested": {
     "result": "works",
     "version": "0.172.2",
@@ -5008,7 +5185,8 @@
    "kind": "native check",
    "does": "Checks that the compiled file already inside the package loads. Compiles from source only if it does not.",
    "without": "Works from the compiled file in the package. On a platform with no prebuilt file, allow it.",
-   "review": "current"
+   "review": "current",
+   "reviewed": "0.5.2"
   },
   {
    "name": "redis-memory-server",
@@ -5030,7 +5208,8 @@
    "kind": "download",
    "does": "Downloads and builds Redis ahead of time.",
    "without": "Redis is built when the first test starts.",
-   "review": "current"
+   "review": "current",
+   "reviewed": "0.18.2"
   },
   {
    "name": "@memlab/cli",
@@ -5051,7 +5230,8 @@
    "kind": "setup",
    "does": "Changes the first line of the command file for some Linux systems.",
    "without": "The library works. If the command will not start, allow it.",
-   "review": "current"
+   "review": "current",
+   "reviewed": "2.0.7"
   },
   {
    "name": "duckdb",
@@ -5071,6 +5251,7 @@
    "does": "Downloads a prebuilt file, or compiles one.",
    "without": "Does not load: the compiled file is missing.",
    "review": "current",
+   "reviewed": "1.4.4",
    "tested": {
     "result": "fails",
     "version": "1.4.4",
@@ -5097,7 +5278,8 @@
    "kind": "native build",
    "does": "Downloads a prebuilt file, or compiles one.",
    "without": "Not tested yet. Prebuilt files for some systems are already in the package.",
-   "review": "current"
+   "review": "current",
+   "reviewed": "10.0.0"
   },
   {
    "name": "react-native-enriched-markdown",
@@ -5119,7 +5301,8 @@
    "kind": "download",
    "does": "Downloads native code for highlighting and maths.",
    "without": "Skip it if you turned both off in package.json. Otherwise allow it.",
-   "review": "current"
+   "review": "current",
+   "reviewed": "1.2.0"
   },
   {
    "name": "exifreader",
@@ -5146,6 +5329,7 @@
    "does": "Builds a smaller copy if your package.json has an exifreader section.",
    "without": "You get the full build. Allow it only if you use a custom build.",
    "review": "current",
+   "reviewed": "4.60.1",
    "tested": {
     "result": "works",
     "version": "4.60.1",
@@ -5169,7 +5353,8 @@
    "kind": "message",
    "does": "Prints a thank-you or funding message.",
    "without": "Nothing changes.",
-   "review": "current"
+   "review": "current",
+   "reviewed": "3.7.1"
   },
   {
    "name": "@carbon/colors",
@@ -5186,7 +5371,8 @@
    "kind": "telemetry",
    "does": "Sends IBM a usage report about how your project uses the package.",
    "without": "Nothing changes, and the report is not sent.",
-   "review": "current"
+   "review": "current",
+   "reviewed": "11.64.0"
   }
  ]
 }

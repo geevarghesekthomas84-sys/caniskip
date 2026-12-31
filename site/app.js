@@ -51,8 +51,8 @@ bars.forEach((bar) => {
   bar.addEventListener('click', () => open(bar.dataset.n));
 });
 
-const LABEL = { allow: 'Allow it', depends: 'Depends', upgrade: 'Upgrade', unsettled: 'Not settled', unknown: 'Not in index', skip: 'Skip it' };
-const ICON = { unknown: 'unsettled' };
+const LABEL = { allow: 'Allow it', unreviewed: 'Not reviewed', depends: 'Depends', upgrade: 'Upgrade', unsettled: 'Not settled', unknown: 'Not in index', skip: 'Skip it' };
+const ICON = { unknown: 'unsettled', unreviewed: 'unsettled' };
 const el = (tag, props = {}, ...children) => {
   const node = Object.assign(document.createElement(tag), props);
   node.append(...children);
@@ -95,6 +95,7 @@ async function checkFile(file) {
         copy.replaceChildren(icon('check'), 'Copied');
       });
       box.append(el('div', { className: 'snippet' }, el('header', {}, el('strong', { textContent: `Add this to ${snippet.file}` }), copy), el('pre', { textContent: snippet.text })));
+      if (snippet.note) box.append(el('p', { className: 'hint', textContent: snippet.note }));
     }
   } catch (error) {
     box.replaceChildren(el('h2', { textContent: 'Could not read that file' }), el('p', { className: 'hint', textContent: error.message }));

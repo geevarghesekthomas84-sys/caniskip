@@ -68,7 +68,7 @@ Which of these do you need? Approving all of them brings back the risk that npm 
 [See all 186 packages](https://geevarghesekthomas84-sys.github.io/caniskip/#list)
 <!-- index:end -->
 
-"Skip" means the package works without its script. "Allow" means it breaks without it. It does not mean the script is safe forever, so pin the version you approve.
+"Skip" means the package works without its script. "Allow" means it breaks without it. It does not mean the script is safe forever, so it counts for the exact version we read and for no other.
 
 ## Check your project
 
@@ -98,7 +98,9 @@ You get each script with its verdict, and the config to paste for your package m
 | `bun.lock` | `trustedDependencies` in package.json |
 | `yarn.lock` | `dependenciesMeta` in package.json (Yarn 2 and later) |
 
-Packages marked "depends" are left out of the config, because that choice is yours. If your lockfile has a script that is not in the index, the tool says so and never hides it.
+An approval is only written for the exact version we read. Any other version of that package is marked "not reviewed" and left out. Packages marked "depends" are left out too, because that choice is yours. If your lockfile has a script that is not in the index, the tool says so and never hides it.
+
+npm, pnpm and Yarn take the version in the approval. Bun takes only the name, so it would also run the script of a later version. Check again when you update.
 
 Bun trusts a built-in list of packages by default. Setting `trustedDependencies` replaces that list.
 

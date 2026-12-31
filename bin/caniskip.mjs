@@ -52,6 +52,7 @@ async function data(name) {
 const LOCKFILES = ['pnpm-lock.yaml', 'bun.lock', 'yarn.lock', 'npm-shrinkwrap.json', 'package-lock.json'];
 const LABEL = {
   allow: ['red', 'ALLOW IT', 'It breaks without its script.'],
+  unreviewed: ['magenta', 'NOT REVIEWED', 'We read another version, so we do not approve this one.'],
   depends: ['yellow', 'DEPENDS', 'Read the line and decide.'],
   upgrade: ['cyan', 'UPGRADE', 'A newer version has no script.'],
   unsettled: ['magenta', 'NOT SETTLED', 'We have not tested this one.'],
@@ -67,7 +68,7 @@ const isPath = positionals.length <= 1 && existsSync(target);
 if (!isPath) {
   const results = positionals.map((name) => {
     const entry = index.packages.find((p) => p.name === name);
-    if (entry) return { name, version: entry.version, verdict: entry.verdict, does: entry.does, without: entry.without };
+    if (entry) return { name, version: entry.reviewed ?? entry.version, verdict: entry.verdict, does: entry.does, without: entry.without, ...(entry.reviewed !== entry.version ? { current: entry.version } : {}) };
     const gone = retired.find((r) => r.name === name);
     if (gone) return { name, verdict: 'skip', does: `Has had no install script since ${gone.first_without}.`, without: 'Nothing to approve on a current version.' };
     return { name, verdict: 'none', does: 'Not in the index: no install script in its current version, or not in the 20,000 most downloaded packages.', without: '' };
@@ -76,7 +77,7 @@ if (!isPath) {
   else {
     for (const r of results) {
       const [color, label] = LABEL[r.verdict] ?? ['gray', 'NO ENTRY'];
-      console.log(`\n${paint(color, label.padEnd(12))} ${r.name}${r.version ? ` ${r.version}` : ''}\n             ${r.does}${r.without ? `\n             Without it: ${r.without}` : ''}`);
+      console.log(`\n${paint(color, label.padEnd(12))} ${r.name}${r.version ? ` ${r.version}` : ''}\n             ${r.does}${r.without ? `\n             Without it: ${r.without}` : ''}${r.current ? `\n             The current version is ${r.current}. We have not read that one.` : ''}`);
     }
     console.log();
   }
@@ -93,7 +94,7 @@ try {
 }
 const results = check(lock.packages, index, retired);
 const snippet = config(results, lock.kind);
-const undecided = results.filter((r) => ['depends', 'unsettled', 'unknown', 'upgrade'].includes(r.verdict));
+const undecided = results.filter((r) => ['unreviewed', 'depends', 'unsettled', 'unknown', 'upgrade'].includes(r.verdict));
 
 if (flags.config) {
   process.stdout.write(snippet.text);
@@ -106,9 +107,11 @@ if (flags.config) {
     const [color, label, meaning] = LABEL[r.verdict];
     if (label !== last) console.log(`\n${paint(color, label)}  ${meaning}`);
     last = label;
-    console.log(`  ${r.name}@${r.version}\n    ${r.does}${r.verdict === 'skip' ? '' : `\n    Without it: ${r.without}`}`);
+    const rest = r.verdict === 'skip' ? '' : r.verdict === 'unreviewed' ? `\n    ${r.without}` : `\n    Without it: ${r.without}`;
+    console.log(`  ${r.name}@${r.version}\n    ${r.does}${rest}`);
   }
   if (results.length) console.log(`\nPut this in ${snippet.file}:\n\n${snippet.text}`);
+  if (snippet.note) console.log(`${snippet.note}\n`);
   if (undecided.length) console.log(`${undecided.length} left out of the config, because the choice is yours: ${[...new Set(undecided.map((r) => r.name))].join(', ')}\n`);
 }
 process.exitCode = undecided.length ? 1 : 0;

@@ -21,7 +21,7 @@ const retired = await load('data/retired.json');
 const changes = await load('data/changes.json');
 const { packages } = index;
 
-const todo = waiting(packages).map((p) => `- ${p.name} ${p.version}: ${p.disputed ? 'the test disagrees with the verdict' : p.review === 'none' ? 'new, not read yet' : 'the script changed since the last review'}`);
+const todo = waiting(packages).map((p) => `- ${p.name} ${p.version}: ${p.disputed ? 'the test disagrees with the verdict' : p.review === 'none' ? 'new, not read yet' : p.review === 'changed' ? 'the script changed since the last review' : `approved for ${p.reviewed} only, this version is not read yet`}`);
 console.log(todo.length ? `Waiting for a review:\n${todo.join('\n')}` : 'Every script in the index has been read.');
 if (process.env.GITHUB_STEP_SUMMARY) await writeFile(process.env.GITHUB_STEP_SUMMARY, `### Waiting for a review\n${todo.join('\n') || 'Nothing.'}\n`, { flag: 'a' });
 
@@ -61,7 +61,7 @@ const basis = (p) => {
 const facts = (p) => `
   <dt>Script</dt><dd>${Object.entries(p.hooks).map(([h, c]) => `${h}: <code>${esc(c)}</code>`).join('<br>')}</dd>
   <dt>How we know</dt><dd>${basis(p)}</dd>
-  <dt>Version read</dt><dd>${esc(p.version)}${p.review === 'changed' ? ' <strong>The script changed since we last read it.</strong>' : ''}</dd>
+  <dt>Version read</dt><dd>${esc(p.reviewed ?? 'None yet')}${p.reviewed && p.reviewed !== p.version ? ` <strong>Not ${esc(p.version)}, the current version${p.review === 'changed' ? ', which changed the script' : ''}.</strong>` : ''}</dd>
   <dt>Downloads</dt><dd>${p.downloads.toLocaleString('en-US')} a month, number ${p.rank.toLocaleString('en-US')} on npm</dd>
   <dt>Read it yourself</dt><dd><a href="https://www.npmjs.com/package/${esc(p.name)}/v/${esc(p.version)}?activeTab=code">Code on npm</a></dd>`;
 const row = (p) => `<li data-v="${p.verdict}" data-n="${esc(p.name)}"><details class="row" id="${esc(p.name)}"><summary><span class="name">${esc(p.name)}</span>${tag(p.verdict)}<span class="say"><b>${esc(p.does)}</b><span>${esc(p.without)}</span></span><span class="plus">${icon('plus')}</span></summary><dl class="more">${facts(p)}<dt>Link</dt><dd><a href="p/${slug(p.name)}/">Page for ${esc(p.name)}</a></dd></dl></details></li>`;

@@ -36,7 +36,7 @@ Edit the entry in `data/reviews.json`:
 | `kind` | what sort of script it is, such as `message`, `download` or `native build` |
 | `does` | what the script does, in one or two plain sentences |
 | `without` | what happens if you skip it |
-| `version`, `fingerprint` | the version you read, copied from `data/packages.json` |
+| `version`, `fingerprint` | the exact version you read, copied from `data/packages.json`. The lockfile check approves this version and no other |
 
 Say in the pull request how you know: the line in the script, or what you ran and on which system.
 

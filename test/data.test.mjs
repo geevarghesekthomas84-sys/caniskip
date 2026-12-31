@@ -22,6 +22,9 @@ test('a failing test overrules the written verdict', () => {
   const facts = [{ name: 'a', fingerprint: 'x' }, { name: 'b', fingerprint: 'new' }, { name: 'c', fingerprint: 'x' }];
   const review = (verdict) => ({ verdict, kind: 'message', does: 'D.', without: 'W.', fingerprint: 'x' });
   const [a, b, c] = mergeReviews(facts, { a: review('skip'), b: review('allow') }, { a: { result: 'fails' }, b: { result: 'fails' } });
+  // The version we read is carried along, never the version of the release.
+  const [read] = mergeReviews([{ name: 'a', version: '2.0.0', reviewed: '2.0.0', fingerprint: 'x' }], { a: { ...review('allow'), version: '1.0.0' } }, {});
+  assert.equal(read.reviewed, '1.0.0');
   assert.deepEqual([a.verdict, a.disputed], ['unsettled', 'skip']);
   assert.deepEqual([b.verdict, b.review], ['allow', 'changed']);
   assert.deepEqual([c.verdict, c.review], ['unsettled', 'none']);
