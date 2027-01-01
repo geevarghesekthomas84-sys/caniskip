@@ -2,7 +2,7 @@
 
 **npm now blocks install scripts and asks you which ones to allow. This is the list that tells you.**
 
-[![caniskip: 186 of npm's 20,000 most downloaded packages run a script when you install them, and most can be skipped](site/preview.png)](https://caniskip.vercel.app/)
+[![caniskip: 186 of npm's 20,000 most downloaded packages run a script when you install them, and most can be skipped](site/preview.png)](https://caniskip.itgg.space/)
 
 You run `npm install` and see this:
 
@@ -15,7 +15,7 @@ npm warn install-scripts   sqlite3@6.0.1 (install: prebuild-install -r napi || n
 
 Which of these do you need? Approving all of them brings back the risk that npm 12 removed. Denying all of them breaks sqlite3. The answer here is: allow sqlite3, skip the other two.
 
-**[Look up a package or check your lockfile on the website](https://caniskip.vercel.app/)**
+**[Look up a package or check your lockfile on the website](https://caniskip.itgg.space/)**
 
 ## The index
 
@@ -24,55 +24,55 @@ Which of these do you need? Approving all of them brings back the risk that npm 
 
 | Package | Verdict | What the script does | If you skip it |
 | :-- | :-- | :-- | :-- |
-| [esbuild](https://caniskip.vercel.app/p/esbuild/) | Skip | Swaps the small JavaScript launcher for the real binary, so the command starts a little faster. | Works through the launcher, using the binary from the optional dependency. |
-| [pnpm](https://caniskip.vercel.app/p/pnpm/) | Skip | Links the pnpm binary into place ahead of time. | Works. The binary comes from the optional dependency. |
-| [core-js](https://caniskip.vercel.app/p/core-js/) | Skip | Prints a thank-you or funding message. | Nothing changes. |
-| [@swc/core](https://caniskip.vercel.app/p/swc-core/) | Skip | Checks that the compiled file for your platform is there, and falls back to WebAssembly if it is not. | Works from the optional dependency. |
-| [fsevents](https://caniskip.vercel.app/p/fsevents/) | Skip | Compiles the macOS file watcher. A compiled copy is already in the package. | Works from that copy on macOS. It is not used on other systems. |
-| [@parcel/watcher](https://caniskip.vercel.app/p/parcel-watcher/) | Skip | Does nothing unless you asked npm to build from source. | Works from the optional dependency. |
-| [msgpackr-extract](https://caniskip.vercel.app/p/msgpackr-extract/) | Skip | Checks that the compiled file for your platform arrived as an optional dependency. | Works from the optional dependency. Allow it only if you install with optional dependencies turned off. |
-| [workerd](https://caniskip.vercel.app/p/workerd/) | Skip | Swaps the small JavaScript launcher for the real binary, so the command starts a little faster. | Works through the launcher, using the binary from the optional dependency. |
-| [@firebase/util](https://caniskip.vercel.app/p/firebase-util/) | Skip | Writes your Firebase web config into the package, if FIREBASE_WEBAPP_CONFIG is set. | Works. Allow it only if you use that variable, as Firebase App Hosting does. |
-| [core-js-pure](https://caniskip.vercel.app/p/core-js-pure/) | Skip | Prints a thank-you or funding message. | Nothing changes. |
-| [@prisma/engines](https://caniskip.vercel.app/p/prisma-engines/) | Depends | Downloads the Prisma schema engine. | The first Prisma command downloads it. Allow it for offline or locked-down builds. |
-| [es5-ext](https://caniskip.vercel.app/p/es5-ext/) | Skip | Prints an anti-war message, only in Russian time zones. | Nothing changes. |
-| [@anthropic-ai/claude-code](https://caniskip.vercel.app/p/anthropic-ai-claude-code/) | **Allow** | Moves the real binary into place of a placeholder. | The command stops and tells you the install script did not run. |
-| [@scarf/scarf](https://caniskip.vercel.app/p/scarf-scarf/) | Skip | Sends install statistics to scarf.sh. | Nothing changes, and the report is not sent. |
-| [puppeteer](https://caniskip.vercel.app/p/puppeteer/) | Depends | Downloads Chrome. | You get no browser. Skip it if you use your own Chrome or run "npx puppeteer browsers install". |
-| [ssh2](https://caniskip.vercel.app/p/ssh2/) | Skip | Compiles an optional crypto add-on. | Works with Node's own crypto. Some transfers may be slower. |
-| [cpu-features](https://caniskip.vercel.app/p/cpu-features/) | Depends | Compiles a CPU detection add-on. | Does not load by itself. If it is only here because of ssh2, skip it: ssh2 works without it. |
-| [nx](https://caniskip.vercel.app/p/nx/) | Skip | Warms up the Nx cache and cloud client for the workspace. | Works. The first command does that work itself. |
-| [yarn](https://caniskip.vercel.app/p/yarn/) | Skip | Cleans up an older global Yarn before a global install. | Works. |
-| [aws-sdk](https://caniskip.vercel.app/p/aws-sdk/) | Skip | Prints a deprecation or setup notice. | Nothing changes. |
-| [@pnpm/exe](https://caniskip.vercel.app/p/pnpm-exe/) | Skip | Links the pnpm binary into place ahead of time. | Works. The binary comes from the optional dependency. |
-| [vue-demi](https://caniskip.vercel.app/p/vue-demi/) | Depends | Points the package at Vue 2 or Vue 3, whichever you have. | Works with Vue 3. On Vue 2, allow it. |
-| [canvas](https://caniskip.vercel.app/p/canvas/) | **Allow** | Downloads a prebuilt file, or compiles one. | Does not load: the compiled file is missing. |
-| [cypress](https://caniskip.vercel.app/p/cypress/) | **Allow** | Downloads the binary. | No Cypress app. "npx cypress install" also fetches it. |
-| [union](https://caniskip.vercel.app/p/union/) | Skip | Fetches and runs a separate package, npm-force-resolutions, that edits your lockfile. | Works. |
-| [bufferutil](https://caniskip.vercel.app/p/bufferutil/) | Skip | Checks that the compiled file already inside the package loads. Compiles from source only if it does not. | Works from the compiled file in the package. On a platform with no prebuilt file, allow it. |
-| [utf-8-validate](https://caniskip.vercel.app/p/utf-8-validate/) | Skip | Checks that the compiled file already inside the package loads. Compiles from source only if it does not. | Works from the compiled file in the package. On a platform with no prebuilt file, allow it. |
-| [lmdb](https://caniskip.vercel.app/p/lmdb/) | Skip | Checks that the compiled file for your platform arrived as an optional dependency. | Works from the optional dependency. Allow it only if you install with optional dependencies turned off. |
-| [bcrypt](https://caniskip.vercel.app/p/bcrypt/) | Skip | Checks that the compiled file already inside the package loads. Compiles from source only if it does not. | Works from the compiled file in the package. On a platform with no prebuilt file, allow it. |
-| [onnxruntime-node](https://caniskip.vercel.app/p/onnxruntime-node/) | Depends | Downloads GPU libraries on Linux when installed globally or when you ask for them. | CPU use works. Allow it if you need CUDA on Linux. |
-| [node-pty](https://caniskip.vercel.app/p/node-pty/) | Depends | Uses prebuilt files on macOS and Windows. Compiles on Linux. | Works on macOS and Windows. On Linux it does not load. |
-| [tree-sitter-bash](https://caniskip.vercel.app/p/tree-sitter-bash/) | Skip | Checks that the compiled file already inside the package loads. Compiles from source only if it does not. | Works from the compiled file in the package. On a platform with no prebuilt file, allow it. |
-| [@apollo/protobufjs](https://caniskip.vercel.app/p/apollo-protobufjs/) | Skip | Copies the protobufjs command-line folder and checks version ranges. | The library works. |
-| [lefthook](https://caniskip.vercel.app/p/lefthook/) | Depends | Installs the Git hooks for your repository. | The command works, but your hooks are not set up. Run "npx lefthook install" once, or allow it. |
-| [koffi](https://caniskip.vercel.app/p/koffi/) | Skip | Looks for the prebuilt library and compiles it only if missing. | Works from the optional dependency. |
-| [dtrace-provider](https://caniskip.vercel.app/p/dtrace-provider/) | Skip | Tries to compile DTrace support. | Falls back to a stub that does nothing. |
-| [unix-dgram](https://caniskip.vercel.app/p/unix-dgram/) | **Allow** | Compiles the add-on on your machine. | Does not load: the compiled file is missing. |
-| [re2](https://caniskip.vercel.app/p/re2/) | **Allow** | Downloads a prebuilt file, or compiles one. | Does not load: the compiled file is missing. |
-| [tree-sitter](https://caniskip.vercel.app/p/tree-sitter/) | Skip | Checks that the compiled file already inside the package loads. Compiles from source only if it does not. | Works from the compiled file in the package. On a platform with no prebuilt file, allow it. |
-| [bun](https://caniskip.vercel.app/p/bun/) | **Allow** | Moves the real binary into place of a placeholder. | The command stops and tells you the install script did not run. |
+| [esbuild](https://caniskip.itgg.space/p/esbuild/) | Skip | Swaps the small JavaScript launcher for the real binary, so the command starts a little faster. | Works through the launcher, using the binary from the optional dependency. |
+| [pnpm](https://caniskip.itgg.space/p/pnpm/) | Skip | Links the pnpm binary into place ahead of time. | Works. The binary comes from the optional dependency. |
+| [core-js](https://caniskip.itgg.space/p/core-js/) | Skip | Prints a thank-you or funding message. | Nothing changes. |
+| [@swc/core](https://caniskip.itgg.space/p/swc-core/) | Skip | Checks that the compiled file for your platform is there, and falls back to WebAssembly if it is not. | Works from the optional dependency. |
+| [fsevents](https://caniskip.itgg.space/p/fsevents/) | Skip | Compiles the macOS file watcher. A compiled copy is already in the package. | Works from that copy on macOS. It is not used on other systems. |
+| [@parcel/watcher](https://caniskip.itgg.space/p/parcel-watcher/) | Skip | Does nothing unless you asked npm to build from source. | Works from the optional dependency. |
+| [msgpackr-extract](https://caniskip.itgg.space/p/msgpackr-extract/) | Skip | Checks that the compiled file for your platform arrived as an optional dependency. | Works from the optional dependency. Allow it only if you install with optional dependencies turned off. |
+| [workerd](https://caniskip.itgg.space/p/workerd/) | Skip | Swaps the small JavaScript launcher for the real binary, so the command starts a little faster. | Works through the launcher, using the binary from the optional dependency. |
+| [@firebase/util](https://caniskip.itgg.space/p/firebase-util/) | Skip | Writes your Firebase web config into the package, if FIREBASE_WEBAPP_CONFIG is set. | Works. Allow it only if you use that variable, as Firebase App Hosting does. |
+| [core-js-pure](https://caniskip.itgg.space/p/core-js-pure/) | Skip | Prints a thank-you or funding message. | Nothing changes. |
+| [@prisma/engines](https://caniskip.itgg.space/p/prisma-engines/) | Depends | Downloads the Prisma schema engine. | The first Prisma command downloads it. Allow it for offline or locked-down builds. |
+| [es5-ext](https://caniskip.itgg.space/p/es5-ext/) | Skip | Prints an anti-war message, only in Russian time zones. | Nothing changes. |
+| [@anthropic-ai/claude-code](https://caniskip.itgg.space/p/anthropic-ai-claude-code/) | **Allow** | Moves the real binary into place of a placeholder. | The command stops and tells you the install script did not run. |
+| [@scarf/scarf](https://caniskip.itgg.space/p/scarf-scarf/) | Skip | Sends install statistics to scarf.sh. | Nothing changes, and the report is not sent. |
+| [puppeteer](https://caniskip.itgg.space/p/puppeteer/) | Depends | Downloads Chrome. | You get no browser. Skip it if you use your own Chrome or run "npx puppeteer browsers install". |
+| [ssh2](https://caniskip.itgg.space/p/ssh2/) | Skip | Compiles an optional crypto add-on. | Works with Node's own crypto. Some transfers may be slower. |
+| [cpu-features](https://caniskip.itgg.space/p/cpu-features/) | Depends | Compiles a CPU detection add-on. | Does not load by itself. If it is only here because of ssh2, skip it: ssh2 works without it. |
+| [nx](https://caniskip.itgg.space/p/nx/) | Skip | Warms up the Nx cache and cloud client for the workspace. | Works. The first command does that work itself. |
+| [yarn](https://caniskip.itgg.space/p/yarn/) | Skip | Cleans up an older global Yarn before a global install. | Works. |
+| [aws-sdk](https://caniskip.itgg.space/p/aws-sdk/) | Skip | Prints a deprecation or setup notice. | Nothing changes. |
+| [@pnpm/exe](https://caniskip.itgg.space/p/pnpm-exe/) | Skip | Links the pnpm binary into place ahead of time. | Works. The binary comes from the optional dependency. |
+| [vue-demi](https://caniskip.itgg.space/p/vue-demi/) | Depends | Points the package at Vue 2 or Vue 3, whichever you have. | Works with Vue 3. On Vue 2, allow it. |
+| [canvas](https://caniskip.itgg.space/p/canvas/) | **Allow** | Downloads a prebuilt file, or compiles one. | Does not load: the compiled file is missing. |
+| [cypress](https://caniskip.itgg.space/p/cypress/) | **Allow** | Downloads the binary. | No Cypress app. "npx cypress install" also fetches it. |
+| [union](https://caniskip.itgg.space/p/union/) | Skip | Fetches and runs a separate package, npm-force-resolutions, that edits your lockfile. | Works. |
+| [bufferutil](https://caniskip.itgg.space/p/bufferutil/) | Skip | Checks that the compiled file already inside the package loads. Compiles from source only if it does not. | Works from the compiled file in the package. On a platform with no prebuilt file, allow it. |
+| [utf-8-validate](https://caniskip.itgg.space/p/utf-8-validate/) | Skip | Checks that the compiled file already inside the package loads. Compiles from source only if it does not. | Works from the compiled file in the package. On a platform with no prebuilt file, allow it. |
+| [lmdb](https://caniskip.itgg.space/p/lmdb/) | Skip | Checks that the compiled file for your platform arrived as an optional dependency. | Works from the optional dependency. Allow it only if you install with optional dependencies turned off. |
+| [bcrypt](https://caniskip.itgg.space/p/bcrypt/) | Skip | Checks that the compiled file already inside the package loads. Compiles from source only if it does not. | Works from the compiled file in the package. On a platform with no prebuilt file, allow it. |
+| [onnxruntime-node](https://caniskip.itgg.space/p/onnxruntime-node/) | Depends | Downloads GPU libraries on Linux when installed globally or when you ask for them. | CPU use works. Allow it if you need CUDA on Linux. |
+| [node-pty](https://caniskip.itgg.space/p/node-pty/) | Depends | Uses prebuilt files on macOS and Windows. Compiles on Linux. | Works on macOS and Windows. On Linux it does not load. |
+| [tree-sitter-bash](https://caniskip.itgg.space/p/tree-sitter-bash/) | Skip | Checks that the compiled file already inside the package loads. Compiles from source only if it does not. | Works from the compiled file in the package. On a platform with no prebuilt file, allow it. |
+| [@apollo/protobufjs](https://caniskip.itgg.space/p/apollo-protobufjs/) | Skip | Copies the protobufjs command-line folder and checks version ranges. | The library works. |
+| [lefthook](https://caniskip.itgg.space/p/lefthook/) | Depends | Installs the Git hooks for your repository. | The command works, but your hooks are not set up. Run "npx lefthook install" once, or allow it. |
+| [koffi](https://caniskip.itgg.space/p/koffi/) | Skip | Looks for the prebuilt library and compiles it only if missing. | Works from the optional dependency. |
+| [dtrace-provider](https://caniskip.itgg.space/p/dtrace-provider/) | Skip | Tries to compile DTrace support. | Falls back to a stub that does nothing. |
+| [unix-dgram](https://caniskip.itgg.space/p/unix-dgram/) | **Allow** | Compiles the add-on on your machine. | Does not load: the compiled file is missing. |
+| [re2](https://caniskip.itgg.space/p/re2/) | **Allow** | Downloads a prebuilt file, or compiles one. | Does not load: the compiled file is missing. |
+| [tree-sitter](https://caniskip.itgg.space/p/tree-sitter/) | Skip | Checks that the compiled file already inside the package loads. Compiles from source only if it does not. | Works from the compiled file in the package. On a platform with no prebuilt file, allow it. |
+| [bun](https://caniskip.itgg.space/p/bun/) | **Allow** | Moves the real binary into place of a placeholder. | The command stops and tells you the install script did not run. |
 
-[See all 186 packages](https://caniskip.vercel.app/#list)
+[See all 186 packages](https://caniskip.itgg.space/#list)
 <!-- index:end -->
 
 "Skip" means the package works without its script. "Allow" means it breaks without it. It does not mean the script is safe forever, so it counts for the exact version we read and for no other.
 
 ## Check your project
 
-Drop your lockfile on the [website](https://caniskip.vercel.app/). It is read in your browser and never uploaded. Or use the command line, which has no dependencies and works offline:
+Drop your lockfile on the [website](https://caniskip.itgg.space/). It is read in your browser and never uploaded. Or use the command line, which has no dependencies and works offline:
 
 ```sh
 git clone https://github.com/geevarghesekthomas84-sys/caniskip
@@ -160,8 +160,8 @@ Each page on the website says whether a verdict was tested or only read, on whic
 
 ## Use the data
 
-- [`packages.json`](https://caniskip.vercel.app/data/packages.json): every package, script, verdict and test result
-- [`changes.xml`](https://caniskip.vercel.app/changes.xml): a feed of popular packages that add, drop or edit an install script. A script that appears out of nowhere is worth a look.
+- [`packages.json`](https://caniskip.itgg.space/data/packages.json): every package, script, verdict and test result
+- [`changes.xml`](https://caniskip.itgg.space/changes.xml): a feed of popular packages that add, drop or edit an install script. A script that appears out of nowhere is worth a look.
 
 ## Help out
 

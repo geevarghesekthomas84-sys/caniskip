@@ -1,7 +1,9 @@
 name: Daily update
 on:
   schedule:
-    - cron: '23 3 * * *'
+    # Twice a day, because GitHub can start a scheduled run many hours late.
+    - cron: '17 19 * * *'
+    - cron: '23 1 * * *'
   workflow_dispatch:
     inputs:
       full:

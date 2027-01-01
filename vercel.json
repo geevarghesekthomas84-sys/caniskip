@@ -4,5 +4,18 @@
   "installCommand": "",
   "buildCommand": "node scripts/build.mjs",
   "outputDirectory": "dist",
-  "trailingSlash": true
+  "trailingSlash": true,
+  "redirects": [
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "caniskip.vercel.app"
+        }
+      ],
+      "destination": "https://caniskip.itgg.space/:path*",
+      "permanent": true
+    }
+  ]
 }
