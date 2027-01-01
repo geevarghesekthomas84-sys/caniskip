@@ -361,9 +361,9 @@
   "platform": "linux-x64"
  },
  "@whiskeysockets/baileys": {
-  "version": "7.3.1",
+  "version": "7.4.0",
   "result": "works",
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "node": "24.24.0",
   "platform": "linux-x64"
  },
@@ -410,9 +410,9 @@
   "platform": "linux-x64"
  },
  "baileys": {
-  "version": "7.3.1",
+  "version": "7.4.0",
   "result": "works",
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "node": "24.24.0",
   "platform": "linux-x64"
  },
@@ -542,9 +542,9 @@
   "platform": "linux-x64"
  },
  "edgedriver": {
-  "version": "8.0.0",
+  "version": "8.1.0",
   "result": "works",
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "node": "24.24.0",
   "platform": "linux-x64"
  },
@@ -593,9 +593,9 @@
   "platform": "linux-x64"
  },
  "gatsby": {
-  "version": "5.16.3",
+  "version": "5.16.5",
   "result": "works",
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "node": "24.24.0",
   "platform": "linux-x64"
  },
@@ -607,9 +607,9 @@
   "platform": "linux-x64"
  },
  "geckodriver": {
-  "version": "8.0.0",
+  "version": "8.1.0",
   "result": "works",
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "node": "24.24.0",
   "platform": "linux-x64"
  },
@@ -851,9 +851,9 @@
   "platform": "linux-x64"
  },
  "openclaw": {
-  "version": "2026.12.24",
+  "version": "2026.12.25",
   "result": "works",
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "node": "24.24.0",
   "platform": "linux-x64"
  },

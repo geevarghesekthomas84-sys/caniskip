@@ -20,7 +20,7 @@ Which of these do you need? Approving all of them brings back the risk that npm 
 ## The index
 
 <!-- index:start -->
-**31 December 2026:** 186 of the 20,000 most downloaded npm packages run a script on install. 117 you can skip, 38 you should allow, 27 depend on your setup, 4 are not settled yet.
+**1 January 2027:** 186 of the 20,000 most downloaded npm packages run a script on install. 117 you can skip, 38 you should allow, 27 depend on your setup, 4 are not settled yet.
 
 | Package | Verdict | What the script does | If you skip it |
 | :-- | :-- | :-- | :-- |

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T11:48:30.563Z",
+ "updated": "2027-01-01T04:49:57.487Z",
  "checked": 20000,
  "packages": [
   {
@@ -1321,7 +1321,7 @@
   },
   {
    "name": "openclaw",
-   "version": "2026.12.24",
+   "version": "2026.12.25",
    "rank": 6206,
    "downloads": 12140050,
    "hooks": {
@@ -1355,8 +1355,8 @@
    "reviewed": "2026.12.23",
    "tested": {
     "result": "works",
-    "version": "2026.12.24",
-    "date": "2026-12-31",
+    "version": "2026.12.25",
+    "date": "2027-01-01",
     "node": "24.24.0",
     "platform": "linux-x64"
    }
@@ -1504,7 +1504,7 @@
   },
   {
    "name": "geckodriver",
-   "version": "8.0.0",
+   "version": "8.1.0",
    "rank": 6774,
    "downloads": 9914642,
    "hooks": {
@@ -1529,8 +1529,8 @@
    "reviewed": "8.0.0",
    "tested": {
     "result": "works",
-    "version": "8.0.0",
-    "date": "2026-12-31",
+    "version": "8.1.0",
+    "date": "2027-01-01",
     "node": "24.24.0",
     "platform": "linux-x64"
    }
@@ -1595,7 +1595,7 @@
   },
   {
    "name": "edgedriver",
-   "version": "8.0.0",
+   "version": "8.1.0",
    "rank": 7250,
    "downloads": 8629401,
    "hooks": {
@@ -1622,8 +1622,8 @@
    "reviewed": "8.0.0",
    "tested": {
     "result": "works",
-    "version": "8.0.0",
-    "date": "2026-12-31",
+    "version": "8.1.0",
+    "date": "2027-01-01",
     "node": "24.24.0",
     "platform": "linux-x64"
    }
@@ -1657,7 +1657,7 @@
   },
   {
    "name": "baileys",
-   "version": "7.3.1",
+   "version": "7.4.0",
    "rank": 7503,
    "downloads": 8059428,
    "hooks": {
@@ -1676,8 +1676,8 @@
    "reviewed": "7.3.1",
    "tested": {
     "result": "works",
-    "version": "7.3.1",
-    "date": "2026-12-31",
+    "version": "7.4.0",
+    "date": "2027-01-01",
     "node": "24.24.0",
     "platform": "linux-x64"
    }
@@ -3758,7 +3758,7 @@
   },
   {
    "name": "@whiskeysockets/baileys",
-   "version": "7.3.1",
+   "version": "7.4.0",
    "rank": 14228,
    "downloads": 1995223,
    "hooks": {
@@ -3777,8 +3777,8 @@
    "reviewed": "7.3.1",
    "tested": {
     "result": "works",
-    "version": "7.3.1",
-    "date": "2026-12-31",
+    "version": "7.4.0",
+    "date": "2027-01-01",
     "node": "24.24.0",
     "platform": "linux-x64"
    }
@@ -3815,7 +3815,7 @@
   },
   {
    "name": "@azure/msal-node-extensions",
-   "version": "5.6.5",
+   "version": "5.6.6",
    "rank": 14469,
    "downloads": 1922715,
    "hooks": {
@@ -4971,7 +4971,7 @@
   },
   {
    "name": "gatsby",
-   "version": "5.16.3",
+   "version": "5.16.5",
    "rank": 17471,
    "downloads": 1209260,
    "hooks": {
@@ -4996,8 +4996,8 @@
    "reviewed": "5.16.2",
    "tested": {
     "result": "works",
-    "version": "5.16.3",
-    "date": "2026-12-31",
+    "version": "5.16.5",
+    "date": "2027-01-01",
     "node": "24.24.0",
     "platform": "linux-x64"
    }
