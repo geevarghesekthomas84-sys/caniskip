@@ -7,14 +7,14 @@
   "trailingSlash": true,
   "redirects": [
     {
-      "source": "/:path*",
+      "source": "/(.*)",
       "has": [
         {
           "type": "host",
           "value": "caniskip.vercel.app"
         }
       ],
-      "destination": "https://caniskip.itgg.space/:path*",
+      "destination": "https://caniskip.itgg.space/$1",
       "permanent": true
     }
   ]
