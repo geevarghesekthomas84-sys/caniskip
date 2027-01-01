@@ -1,6 +1,6 @@
 {
   "name": "caniskip",
-  "version": "0.1.0",
+  "version": "1.0.0",
   "description": "Which npm install scripts can you skip? Read, tested and re-checked every day.",
   "type": "module",
   "bin": { "caniskip": "bin/caniskip.mjs" },

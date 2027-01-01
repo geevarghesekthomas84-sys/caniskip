@@ -1,0 +1,37 @@
+name: Release
+# Publishing a release tests the code, attaches the packed tool to the release,
+# and publishes the same file to GitHub Packages.
+on:
+  release:
+    types: [published]
+permissions: {}
+jobs:
+  package:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+      packages: write
+    env:
+      GH_TOKEN: ${{ github.token }}
+      NODE_AUTH_TOKEN: ${{ github.token }}
+      TAG: ${{ github.event.release.tag_name }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 24
+          registry-url: https://npm.pkg.github.com
+      - name: The tag and package.json must name the same version
+        run: test "$TAG" = "v$(node -p 'require("./package.json").version')"
+      - run: npm test
+      - name: Attach the packed tool to the release
+        run: |
+          npm pack
+          gh release upload "$TAG" caniskip-*.tgz --clobber --repo "$GITHUB_REPOSITORY"
+      - name: Publish to GitHub Packages
+        run: |
+          npm pkg set name="@$GITHUB_REPOSITORY_OWNER/caniskip"
+          npm publish
