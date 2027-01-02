@@ -79,9 +79,9 @@
   "platform": "linux-x64"
  },
  "@depot/cli": {
-  "version": "0.0.1-cli.2.103.56",
+  "version": "0.0.1-cli.2.103.57",
   "result": "works",
-  "date": "2026-12-31",
+  "date": "2027-01-02",
   "node": "24.24.0",
   "platform": "linux-x64"
  },
@@ -167,9 +167,9 @@
   "platform": "linux-x64"
  },
  "@modelcontextprotocol/inspector": {
-  "version": "2.21.0",
+  "version": "2.22.0",
   "result": "works",
-  "date": "2026-12-31",
+  "date": "2027-01-02",
   "node": "24.24.0",
   "platform": "linux-x64"
  },
@@ -203,9 +203,9 @@
   "platform": "linux-x64"
  },
  "@openrouter/sdk": {
-  "version": "1.5.292",
+  "version": "1.5.294",
   "result": "works",
-  "date": "2026-12-31",
+  "date": "2027-01-02",
   "node": "24.24.0",
   "platform": "linux-x64"
  },
@@ -586,9 +586,9 @@
   "platform": "linux-x64"
  },
  "free-email-domains": {
-  "version": "1.16.52",
+  "version": "1.16.53",
   "result": "works",
-  "date": "2026-12-31",
+  "date": "2027-01-02",
   "node": "24.24.0",
   "platform": "linux-x64"
  },
@@ -851,9 +851,9 @@
   "platform": "linux-x64"
  },
  "openclaw": {
-  "version": "2026.12.25",
+  "version": "2026.12.27",
   "result": "works",
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "node": "24.24.0",
   "platform": "linux-x64"
  },

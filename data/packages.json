@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T04:49:57.487Z",
+ "updated": "2027-01-02T00:42:41.341Z",
  "checked": 20000,
  "packages": [
   {
@@ -1321,7 +1321,7 @@
   },
   {
    "name": "openclaw",
-   "version": "2026.12.25",
+   "version": "2026.12.27",
    "rank": 6206,
    "downloads": 12140050,
    "hooks": {
@@ -1355,8 +1355,8 @@
    "reviewed": "2026.12.23",
    "tested": {
     "result": "works",
-    "version": "2026.12.25",
-    "date": "2027-01-01",
+    "version": "2026.12.27",
+    "date": "2027-01-02",
     "node": "24.24.0",
     "platform": "linux-x64"
    }
@@ -3362,7 +3362,7 @@
   },
   {
    "name": "@openrouter/sdk",
-   "version": "1.5.292",
+   "version": "1.5.294",
    "rank": 12737,
    "downloads": 2587703,
    "hooks": {
@@ -3383,8 +3383,8 @@
    "reviewed": "1.5.291",
    "tested": {
     "result": "works",
-    "version": "1.5.292",
-    "date": "2026-12-31",
+    "version": "1.5.294",
+    "date": "2027-01-02",
     "node": "24.24.0",
     "platform": "linux-x64"
    }
@@ -3497,7 +3497,7 @@
   },
   {
    "name": "@depot/cli",
-   "version": "0.0.1-cli.2.103.56",
+   "version": "0.0.1-cli.2.103.57",
    "rank": 13499,
    "downloads": 2255630,
    "hooks": {
@@ -3521,8 +3521,8 @@
    "reviewed": "0.0.1-cli.2.103.56",
    "tested": {
     "result": "works",
-    "version": "0.0.1-cli.2.103.56",
-    "date": "2026-12-31",
+    "version": "0.0.1-cli.2.103.57",
+    "date": "2027-01-02",
     "node": "24.24.0",
     "platform": "linux-x64"
    }
@@ -4361,7 +4361,7 @@
   },
   {
    "name": "free-email-domains",
-   "version": "1.16.52",
+   "version": "1.16.53",
    "rank": 16394,
    "downloads": 1427648,
    "hooks": {
@@ -4385,8 +4385,8 @@
    "reviewed": "1.16.50",
    "tested": {
     "result": "works",
-    "version": "1.16.52",
-    "date": "2026-12-31",
+    "version": "1.16.53",
+    "date": "2027-01-02",
     "node": "24.24.0",
     "platform": "linux-x64"
    }
@@ -5112,7 +5112,7 @@
   },
   {
    "name": "@modelcontextprotocol/inspector",
-   "version": "2.21.0",
+   "version": "2.22.0",
    "rank": 18165,
    "downloads": 1093328,
    "hooks": {
@@ -5135,8 +5135,8 @@
    "reviewed": "2.21.0",
    "tested": {
     "result": "works",
-    "version": "2.21.0",
-    "date": "2026-12-31",
+    "version": "2.22.0",
+    "date": "2027-01-02",
     "node": "24.24.0",
     "platform": "linux-x64"
    }
