@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T00:42:41.341Z",
+ "updated": "2027-01-02T07:49:41.978Z",
  "checked": 20000,
  "packages": [
   {
@@ -2608,7 +2608,15 @@
    "does": "Downloads a prebuilt file, or compiles one.",
    "without": "Does not load: the compiled file is missing.",
    "review": "current",
-   "reviewed": "9.0.0"
+   "reviewed": "9.0.0",
+   "tested": {
+    "result": "fails",
+    "version": "9.0.0",
+    "date": "2027-01-02",
+    "node": "24.24.0",
+    "platform": "linux-x64",
+    "error": "Error: Node Sass does not yet support your current environment: Linux 64-bit with Unsupported runtime (137)"
+   }
   },
   {
    "name": "tree-sitter-javascript",
@@ -4361,7 +4369,7 @@
   },
   {
    "name": "free-email-domains",
-   "version": "1.16.53",
+   "version": "1.16.54",
    "rank": 16394,
    "downloads": 1427648,
    "hooks": {
@@ -4385,7 +4393,7 @@
    "reviewed": "1.16.50",
    "tested": {
     "result": "works",
-    "version": "1.16.53",
+    "version": "1.16.54",
     "date": "2027-01-02",
     "node": "24.24.0",
     "platform": "linux-x64"
